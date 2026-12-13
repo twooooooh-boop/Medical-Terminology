@@ -1,0 +1,127 @@
+name: Build APK and Release
+
+on:
+  push:
+    branches: [main, master]
+    paths-ignore:
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  NTFY_TOPIC: medicalexplorer-7f3a91c2d04e
+  LOVE_ANDROID_TAG: 11.5a
+  NDK_VERSION: 25.2.9519653
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Fetch LOVE native sources
+        shell: bash
+        run: |
+          git clone --branch "$LOVE_ANDROID_TAG" --recurse-submodules https://github.com/love2d/love-android.git _upstream 2>&1 | tail -n 5
+          rm -rf love/src/jni
+          cp -r _upstream/love/src/jni love/src/jni
+          rm -rf _upstream
+          ls love/src/jni | head -30
+          test -f love/src/jni/Android.mk
+
+      - name: Install NDK
+        shell: bash
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null 2>&1 || true
+          "$SDKM" --install "ndk;$NDK_VERSION" 2>&1 | tail -n 3 || true
+
+      - name: Build release APK
+        shell: bash
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleEmbedNoRecordRelease --no-daemon 2>&1 | tee build.log
+
+      - name: Show errors in the run summary
+        if: failure()
+        shell: bash
+        run: |
+          {
+            echo "## Build errors"
+            echo '```'
+            grep -E "^e: |What went wrong|Execution failed|Could not resolve|Could not find|error:|AAPT|Manifest merger|R8:|Duplicate class|ndk-build|make: \*\*\*" build.log | head -60 | sed 's#file:///home/runner/work/[^/]*/[^/]*/##' || true
+            echo '```'
+            echo "## Last lines of the log"
+            echo '```'
+            tail -n 50 build.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload build log
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+
+      - name: Rename APK
+        shell: bash
+        run: |
+          APK=$(find app/build/outputs/apk -name "*.apk" | head -n 1)
+          echo "Found: $APK"
+          cp "$APK" MedicalExplorer-build-${{ github.run_number }}.apk
+
+      - name: Upload APK as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MedicalExplorer-apk
+          path: MedicalExplorer-build-${{ github.run_number }}.apk
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
+          name: Medical Explorer build ${{ github.run_number }}
+          body: Release build (signed) from commit ${{ github.sha }}
+          files: MedicalExplorer-build-${{ github.run_number }}.apk
+
+      - name: Notify phone
+        if: always()
+        shell: bash
+        run: |
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          REL_URL="${{ github.server_url }}/${{ github.repository }}/releases/latest"
+          if [ "${{ job.status }}" = "success" ]; then
+            curl -s \
+              -H "Title: Medical Explorer build ${{ github.run_number }} succeeded" \
+              -H "Tags: white_check_mark" \
+              -H "Click: $REL_URL" \
+              -d "The APK is ready in Releases. Tap to open." \
+              "https://ntfy.sh/$NTFY_TOPIC"
+          else
+            ERRORS=""
+            if [ -f build.log ]; then
+              ERRORS=$(grep -E "^e: |What went wrong|error:|Execution failed|make: \*\*\*" build.log | head -8 | cut -c1-300 | sed 's#file:///home/runner/work/[^/]*/[^/]*/##')
+            fi
+            if [ -z "$ERRORS" ]; then ERRORS="Open the run to see details."; fi
+            curl -s \
+              -H "Title: Medical Explorer build ${{ github.run_number }} FAILED" \
+              -H "Priority: high" \
+              -H "Tags: x" \
+              -H "Click: $RUN_URL" \
+              -d "$ERRORS" \
+              "https://ntfy.sh/$NTFY_TOPIC"
+          fi
