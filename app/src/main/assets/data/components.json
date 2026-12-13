@@ -1,0 +1,6884 @@
+{
+ "schema": 1,
+ "description": "Word components: prefixes, roots and suffixes. Order matters: when two entries share a form, the first one is used by the translator.",
+ "entries": [
+  {
+   "id": "prefix-a",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "a-",
+    "an-"
+   ],
+   "meaning": "without, lacking"
+  },
+  {
+   "id": "prefix-hyper",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hyper-"
+   ],
+   "meaning": "excessive, above normal"
+  },
+  {
+   "id": "prefix-hypo",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hypo-"
+   ],
+   "meaning": "deficient, below normal"
+  },
+  {
+   "id": "prefix-eu",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "eu-"
+   ],
+   "meaning": "normal, good, true"
+  },
+  {
+   "id": "prefix-pan",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "pan-"
+   ],
+   "meaning": "all, entire"
+  },
+  {
+   "id": "prefix-poly",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "poly-"
+   ],
+   "meaning": "many, much"
+  },
+  {
+   "id": "prefix-oligo",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "oligo-"
+   ],
+   "meaning": "few, scanty"
+  },
+  {
+   "id": "prefix-mono",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "mono-"
+   ],
+   "meaning": "one, single"
+  },
+  {
+   "id": "prefix-uni",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "uni-"
+   ],
+   "meaning": "one, single"
+  },
+  {
+   "id": "prefix-bi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "bi-"
+   ],
+   "meaning": "two"
+  },
+  {
+   "id": "prefix-di",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "di-"
+   ],
+   "meaning": "two, double"
+  },
+  {
+   "id": "prefix-tri",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "tri-"
+   ],
+   "meaning": "three"
+  },
+  {
+   "id": "prefix-quadri",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "quadri-"
+   ],
+   "meaning": "four"
+  },
+  {
+   "id": "prefix-tetra",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "tetra-"
+   ],
+   "meaning": "four"
+  },
+  {
+   "id": "prefix-penta",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "penta-"
+   ],
+   "meaning": "five"
+  },
+  {
+   "id": "prefix-hexa",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hexa-"
+   ],
+   "meaning": "six"
+  },
+  {
+   "id": "prefix-hepta",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hepta-"
+   ],
+   "meaning": "seven"
+  },
+  {
+   "id": "prefix-octa",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "octa-"
+   ],
+   "meaning": "eight"
+  },
+  {
+   "id": "prefix-nona",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "nona-"
+   ],
+   "meaning": "nine"
+  },
+  {
+   "id": "prefix-deca",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "deca-"
+   ],
+   "meaning": "ten"
+  },
+  {
+   "id": "prefix-dodeca",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "dodeca-"
+   ],
+   "meaning": "twelve"
+  },
+  {
+   "id": "prefix-hemi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hemi-"
+   ],
+   "meaning": "half"
+  },
+  {
+   "id": "prefix-semi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "semi-"
+   ],
+   "meaning": "half, partial"
+  },
+  {
+   "id": "prefix-demi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "demi-"
+   ],
+   "meaning": "half"
+  },
+  {
+   "id": "prefix-nulli",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "nulli-"
+   ],
+   "meaning": "none, zero"
+  },
+  {
+   "id": "prefix-omni",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "omni-"
+   ],
+   "meaning": "all"
+  },
+  {
+   "id": "prefix-multi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "multi-"
+   ],
+   "meaning": "many"
+  },
+  {
+   "id": "prefix-micro",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "micro-"
+   ],
+   "meaning": "small, one-millionth"
+  },
+  {
+   "id": "prefix-macro",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "macro-"
+   ],
+   "meaning": "large, long"
+  },
+  {
+   "id": "prefix-mega",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "mega-"
+   ],
+   "meaning": "large, great"
+  },
+  {
+   "id": "prefix-nano",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "nano-"
+   ],
+   "meaning": "very small, one-billionth"
+  },
+  {
+   "id": "prefix-pico",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "pico-"
+   ],
+   "meaning": "extremely small, one-trillionth"
+  },
+  {
+   "id": "prefix-centi",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "centi-"
+   ],
+   "meaning": "one-hundredth"
+  },
+  {
+   "id": "prefix-milli",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "milli-"
+   ],
+   "meaning": "one-thousandth"
+  },
+  {
+   "id": "prefix-deci",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "deci-"
+   ],
+   "meaning": "one-tenth"
+  },
+  {
+   "id": "prefix-hecto",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "hecto-"
+   ],
+   "meaning": "hundred"
+  },
+  {
+   "id": "prefix-kilo",
+   "type": "prefix",
+   "category": "Quantity / Degree",
+   "forms": [
+    "kilo-"
+   ],
+   "meaning": "thousand"
+  },
+  {
+   "id": "prefix-tachy",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "tachy-"
+   ],
+   "meaning": "fast, rapid"
+  },
+  {
+   "id": "prefix-brady",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "brady-"
+   ],
+   "meaning": "slow"
+  },
+  {
+   "id": "prefix-chrono",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "chrono-"
+   ],
+   "meaning": "time"
+  },
+  {
+   "id": "prefix-ante",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "ante-"
+   ],
+   "meaning": "before (time)"
+  },
+  {
+   "id": "prefix-post",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "post-"
+   ],
+   "meaning": "after (time)"
+  },
+  {
+   "id": "prefix-pre",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "pre-"
+   ],
+   "meaning": "before (time or place)"
+  },
+  {
+   "id": "prefix-neo",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "neo-"
+   ],
+   "meaning": "new, recent"
+  },
+  {
+   "id": "prefix-paleo",
+   "type": "prefix",
+   "category": "Speed / Time",
+   "forms": [
+    "paleo-"
+   ],
+   "meaning": "ancient, old"
+  },
+  {
+   "id": "prefix-epi",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "epi-"
+   ],
+   "meaning": "upon, above, over"
+  },
+  {
+   "id": "prefix-peri",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "peri-"
+   ],
+   "meaning": "around, surrounding"
+  },
+  {
+   "id": "prefix-endo",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "endo-"
+   ],
+   "meaning": "within, inner"
+  },
+  {
+   "id": "prefix-ecto",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "ecto-"
+   ],
+   "meaning": "outside, outer"
+  },
+  {
+   "id": "prefix-exo",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "exo-"
+   ],
+   "meaning": "outside, external"
+  },
+  {
+   "id": "prefix-intra",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "intra-"
+   ],
+   "meaning": "within, inside"
+  },
+  {
+   "id": "prefix-inter",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "inter-"
+   ],
+   "meaning": "between, among"
+  },
+  {
+   "id": "prefix-sub",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "sub-"
+   ],
+   "meaning": "below, under"
+  },
+  {
+   "id": "prefix-supra",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "supra-"
+   ],
+   "meaning": "above, over"
+  },
+  {
+   "id": "prefix-trans",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "trans-"
+   ],
+   "meaning": "across, through"
+  },
+  {
+   "id": "prefix-para",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "para-"
+   ],
+   "meaning": "beside, near, abnormal"
+  },
+  {
+   "id": "prefix-meta",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "meta-"
+   ],
+   "meaning": "beyond, change, after"
+  },
+  {
+   "id": "prefix-meso",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "meso-"
+   ],
+   "meaning": "middle"
+  },
+  {
+   "id": "prefix-juxta",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "juxta-"
+   ],
+   "meaning": "near, next to"
+  },
+  {
+   "id": "prefix-circum",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "circum-"
+   ],
+   "meaning": "around, surrounding"
+  },
+  {
+   "id": "prefix-infra",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "infra-"
+   ],
+   "meaning": "beneath, below"
+  },
+  {
+   "id": "prefix-super",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "super-"
+   ],
+   "meaning": "above, over, excess"
+  },
+  {
+   "id": "prefix-ipsi",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "ipsi-"
+   ],
+   "meaning": "same side"
+  },
+  {
+   "id": "prefix-contra",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "contra-"
+   ],
+   "meaning": "opposite, against"
+  },
+  {
+   "id": "prefix-medi",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "medi-"
+   ],
+   "meaning": "middle, median"
+  },
+  {
+   "id": "prefix-latero",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "latero-"
+   ],
+   "meaning": "to the side"
+  },
+  {
+   "id": "prefix-ventro",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "ventro-"
+   ],
+   "meaning": "belly side, anterior"
+  },
+  {
+   "id": "prefix-dorso",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "dorso-"
+   ],
+   "meaning": "back side, posterior"
+  },
+  {
+   "id": "prefix-proxim",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "proxim-"
+   ],
+   "meaning": "near, close to origin"
+  },
+  {
+   "id": "prefix-dist",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "dist-"
+   ],
+   "meaning": "far from origin"
+  },
+  {
+   "id": "prefix-cephal",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "cephal-"
+   ],
+   "meaning": "toward the head"
+  },
+  {
+   "id": "prefix-caudal",
+   "type": "prefix",
+   "category": "Position",
+   "forms": [
+    "caudal-"
+   ],
+   "meaning": "toward the tail / inferior"
+  },
+  {
+   "id": "prefix-ab",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "ab-"
+   ],
+   "meaning": "away from"
+  },
+  {
+   "id": "prefix-ad",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "ad-"
+   ],
+   "meaning": "toward, near"
+  },
+  {
+   "id": "prefix-retro",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "retro-"
+   ],
+   "meaning": "backward, behind"
+  },
+  {
+   "id": "prefix-de",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "de-"
+   ],
+   "meaning": "down, away, removal"
+  },
+  {
+   "id": "prefix-re",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "re-"
+   ],
+   "meaning": "again, back"
+  },
+  {
+   "id": "prefix-dia",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "dia-"
+   ],
+   "meaning": "through, across, complete"
+  },
+  {
+   "id": "prefix-per",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "per-"
+   ],
+   "meaning": "through, throughout"
+  },
+  {
+   "id": "prefix-ultra",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "ultra-"
+   ],
+   "meaning": "beyond, excess"
+  },
+  {
+   "id": "prefix-ob",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "ob-"
+   ],
+   "meaning": "toward, against"
+  },
+  {
+   "id": "prefix-intro",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "intro-"
+   ],
+   "meaning": "inward"
+  },
+  {
+   "id": "prefix-extro",
+   "type": "prefix",
+   "category": "Direction",
+   "forms": [
+    "extro-"
+   ],
+   "meaning": "outward"
+  },
+  {
+   "id": "prefix-dys",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "dys-"
+   ],
+   "meaning": "abnormal, difficult, painful"
+  },
+  {
+   "id": "prefix-mal",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "mal-"
+   ],
+   "meaning": "bad, abnormal"
+  },
+  {
+   "id": "prefix-pseudo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "pseudo-"
+   ],
+   "meaning": "false, resembling"
+  },
+  {
+   "id": "prefix-homo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "homo-"
+   ],
+   "meaning": "same, alike"
+  },
+  {
+   "id": "prefix-hetero",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "hetero-"
+   ],
+   "meaning": "different, other"
+  },
+  {
+   "id": "prefix-idio",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "idio-"
+   ],
+   "meaning": "one's own, peculiar to the individual"
+  },
+  {
+   "id": "prefix-crypto",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "crypto-"
+   ],
+   "meaning": "hidden, concealed"
+  },
+  {
+   "id": "prefix-ortho",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "ortho-"
+   ],
+   "meaning": "straight, correct, normal"
+  },
+  {
+   "id": "prefix-allo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "allo-"
+   ],
+   "meaning": "other, different"
+  },
+  {
+   "id": "prefix-iso",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "iso-"
+   ],
+   "meaning": "equal, same"
+  },
+  {
+   "id": "prefix-aniso",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "aniso-"
+   ],
+   "meaning": "unequal, dissimilar"
+  },
+  {
+   "id": "prefix-auto",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "auto-"
+   ],
+   "meaning": "self"
+  },
+  {
+   "id": "prefix-xeno",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "xeno-"
+   ],
+   "meaning": "foreign, strange"
+  },
+  {
+   "id": "prefix-thermo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "thermo-"
+   ],
+   "meaning": "heat"
+  },
+  {
+   "id": "prefix-photo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "photo-"
+   ],
+   "meaning": "light"
+  },
+  {
+   "id": "prefix-chemo",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "chemo-"
+   ],
+   "meaning": "chemical"
+  },
+  {
+   "id": "prefix-anti",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "anti-"
+   ],
+   "meaning": "against, opposing"
+  },
+  {
+   "id": "prefix-ana",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "ana-"
+   ],
+   "meaning": "up, apart, again, back"
+  },
+  {
+   "id": "prefix-syn",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "syn-",
+    "sym-"
+   ],
+   "meaning": "together, with, joined"
+  },
+  {
+   "id": "prefix-tele",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "tele-"
+   ],
+   "meaning": "distant, far"
+  },
+  {
+   "id": "prefix-patho",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "patho-"
+   ],
+   "meaning": "disease, suffering"
+  },
+  {
+   "id": "prefix-noso",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "noso-"
+   ],
+   "meaning": "disease"
+  },
+  {
+   "id": "prefix-eu-2",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "eu-"
+   ],
+   "meaning": "good, normal, well"
+  },
+  {
+   "id": "prefix-cata",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "cata-"
+   ],
+   "meaning": "down, against, completely"
+  },
+  {
+   "id": "prefix-amphi",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "amphi-"
+   ],
+   "meaning": "both, on both sides"
+  },
+  {
+   "id": "prefix-ampho",
+   "type": "prefix",
+   "category": "Quality",
+   "forms": [
+    "ampho-"
+   ],
+   "meaning": "both, around"
+  },
+  {
+   "id": "suffix-itis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-itis"
+   ],
+   "meaning": "inflammation of"
+  },
+  {
+   "id": "suffix-osis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-osis"
+   ],
+   "meaning": "abnormal condition or process"
+  },
+  {
+   "id": "suffix-iasis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-iasis"
+   ],
+   "meaning": "pathological condition, infestation"
+  },
+  {
+   "id": "suffix-oma",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-oma"
+   ],
+   "meaning": "tumor, mass, swelling"
+  },
+  {
+   "id": "suffix-pathy",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-pathy"
+   ],
+   "meaning": "disease, disorder of"
+  },
+  {
+   "id": "suffix-emia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-emia"
+   ],
+   "meaning": "blood condition"
+  },
+  {
+   "id": "suffix-uria",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-uria"
+   ],
+   "meaning": "urine condition"
+  },
+  {
+   "id": "suffix-algia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-algia"
+   ],
+   "meaning": "pain"
+  },
+  {
+   "id": "suffix-dynia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-dynia"
+   ],
+   "meaning": "pain"
+  },
+  {
+   "id": "suffix-spasm",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-spasm"
+   ],
+   "meaning": "sudden involuntary contraction"
+  },
+  {
+   "id": "suffix-plegia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-plegia"
+   ],
+   "meaning": "paralysis"
+  },
+  {
+   "id": "suffix-paresis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-paresis"
+   ],
+   "meaning": "partial paralysis, weakness"
+  },
+  {
+   "id": "suffix-stenosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-stenosis"
+   ],
+   "meaning": "narrowing, stricture"
+  },
+  {
+   "id": "suffix-cele",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-cele"
+   ],
+   "meaning": "hernia, protrusion, swelling"
+  },
+  {
+   "id": "suffix-lith",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-lith"
+   ],
+   "meaning": "stone, calculus"
+  },
+  {
+   "id": "suffix-malacia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-malacia"
+   ],
+   "meaning": "softening"
+  },
+  {
+   "id": "suffix-megaly",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-megaly"
+   ],
+   "meaning": "enlargement"
+  },
+  {
+   "id": "suffix-penia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-penia"
+   ],
+   "meaning": "deficiency, decrease"
+  },
+  {
+   "id": "suffix-ptosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-ptosis"
+   ],
+   "meaning": "drooping, prolapse"
+  },
+  {
+   "id": "suffix-rrhage-rrhagia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-rrhage — -rrhagia"
+   ],
+   "meaning": "bursting forth, excessive flow"
+  },
+  {
+   "id": "suffix-rrhagia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-rrhagia"
+   ],
+   "meaning": "bursting forth, profuse discharge"
+  },
+  {
+   "id": "suffix-sclerosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-sclerosis"
+   ],
+   "meaning": "hardening"
+  },
+  {
+   "id": "suffix-necrosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-necrosis"
+   ],
+   "meaning": "tissue death"
+  },
+  {
+   "id": "suffix-asthenia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-asthenia"
+   ],
+   "meaning": "weakness, lack of strength"
+  },
+  {
+   "id": "suffix-phobia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-phobia"
+   ],
+   "meaning": "abnormal fear"
+  },
+  {
+   "id": "suffix-philia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-philia"
+   ],
+   "meaning": "abnormal attraction, affinity for"
+  },
+  {
+   "id": "suffix-cytosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-cytosis"
+   ],
+   "meaning": "increase in cell numbers"
+  },
+  {
+   "id": "suffix-ectasis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-ectasis",
+    "-ectasia"
+   ],
+   "meaning": "dilation, expansion"
+  },
+  {
+   "id": "suffix-lepsy",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-lepsy"
+   ],
+   "meaning": "seizure, attack"
+  },
+  {
+   "id": "suffix-kinesia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-kinesia"
+   ],
+   "meaning": "movement condition"
+  },
+  {
+   "id": "suffix-taxia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-taxia"
+   ],
+   "meaning": "coordination condition"
+  },
+  {
+   "id": "suffix-pnea",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-pnea"
+   ],
+   "meaning": "breathing condition"
+  },
+  {
+   "id": "suffix-orexia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-orexia"
+   ],
+   "meaning": "appetite condition"
+  },
+  {
+   "id": "suffix-phasia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-phasia"
+   ],
+   "meaning": "speech condition"
+  },
+  {
+   "id": "suffix-esthesia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-esthesia"
+   ],
+   "meaning": "sensation condition"
+  },
+  {
+   "id": "suffix-acusis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-acusis"
+   ],
+   "meaning": "hearing condition"
+  },
+  {
+   "id": "suffix-opia-opsia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-opia — -opsia"
+   ],
+   "meaning": "vision condition"
+  },
+  {
+   "id": "suffix-rrhea",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-rrhea"
+   ],
+   "meaning": "flow, discharge"
+  },
+  {
+   "id": "suffix-rrhexis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-rrhexis"
+   ],
+   "meaning": "rupture"
+  },
+  {
+   "id": "suffix-toxicosis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-toxicosis"
+   ],
+   "meaning": "poisoning condition"
+  },
+  {
+   "id": "suffix-trophy",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-trophy"
+   ],
+   "meaning": "nourishment / development condition"
+  },
+  {
+   "id": "suffix-plasia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-plasia"
+   ],
+   "meaning": "formation, development condition"
+  },
+  {
+   "id": "suffix-desis",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-desis"
+   ],
+   "meaning": "binding, fixation (also surgical)"
+  },
+  {
+   "id": "suffix-cyte-suffix-cytopenia",
+   "type": "suffix",
+   "category": "Diseases & Conditions",
+   "forms": [
+    "-cyte suffix: -cytopenia"
+   ],
+   "meaning": "deficiency of specific cells"
+  },
+  {
+   "id": "suffix-logy",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-logy"
+   ],
+   "meaning": "study of, science of"
+  },
+  {
+   "id": "suffix-logist",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-logist"
+   ],
+   "meaning": "specialist in the study of"
+  },
+  {
+   "id": "suffix-iatry",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-iatry"
+   ],
+   "meaning": "medical treatment of"
+  },
+  {
+   "id": "suffix-iatrist",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-iatrist"
+   ],
+   "meaning": "physician who treats"
+  },
+  {
+   "id": "suffix-iatric",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-iatric"
+   ],
+   "meaning": "pertaining to medical treatment"
+  },
+  {
+   "id": "suffix-nomy",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-nomy"
+   ],
+   "meaning": "system of rules or laws"
+  },
+  {
+   "id": "suffix-ologist",
+   "type": "suffix",
+   "category": "Study & Specialists",
+   "forms": [
+    "-ologist"
+   ],
+   "meaning": "specialist (variant of -logist)"
+  },
+  {
+   "id": "suffix-ectomy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-ectomy"
+   ],
+   "meaning": "surgical removal, excision"
+  },
+  {
+   "id": "suffix-otomy-tomy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-otomy — -tomy"
+   ],
+   "meaning": "surgical incision, cutting"
+  },
+  {
+   "id": "suffix-ostomy-stomy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-ostomy — -stomy"
+   ],
+   "meaning": "surgical creation of an opening"
+  },
+  {
+   "id": "suffix-plasty",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-plasty"
+   ],
+   "meaning": "surgical reconstruction, repair"
+  },
+  {
+   "id": "suffix-pexy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-pexy"
+   ],
+   "meaning": "surgical fixation"
+  },
+  {
+   "id": "suffix-centesis",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-centesis"
+   ],
+   "meaning": "surgical puncture to remove fluid"
+  },
+  {
+   "id": "suffix-scopy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-scopy"
+   ],
+   "meaning": "visual examination"
+  },
+  {
+   "id": "suffix-graphy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-graphy"
+   ],
+   "meaning": "process of recording"
+  },
+  {
+   "id": "suffix-gram",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-gram"
+   ],
+   "meaning": "record, image produced"
+  },
+  {
+   "id": "suffix-tripsy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-tripsy"
+   ],
+   "meaning": "crushing, destruction by pressure"
+  },
+  {
+   "id": "suffix-lysis",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-lysis"
+   ],
+   "meaning": "dissolution, breakdown, destruction"
+  },
+  {
+   "id": "suffix-rrhaphy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-rrhaphy"
+   ],
+   "meaning": "surgical suturing, repair"
+  },
+  {
+   "id": "suffix-therapy",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-therapy"
+   ],
+   "meaning": "treatment"
+  },
+  {
+   "id": "suffix-apheresis",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-apheresis"
+   ],
+   "meaning": "removal from blood"
+  },
+  {
+   "id": "suffix-clasis",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-clasis"
+   ],
+   "meaning": "surgical breaking"
+  },
+  {
+   "id": "suffix-resection",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-resection"
+   ],
+   "meaning": "cutting out, surgical removal"
+  },
+  {
+   "id": "suffix-anastomosis",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-anastomosis"
+   ],
+   "meaning": "surgical connection of two structures"
+  },
+  {
+   "id": "suffix-version",
+   "type": "suffix",
+   "category": "Procedures",
+   "forms": [
+    "-version"
+   ],
+   "meaning": "turning (e.g. cardioversion)"
+  },
+  {
+   "id": "suffix-cyte",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-cyte"
+   ],
+   "meaning": "cell (mature)"
+  },
+  {
+   "id": "suffix-blast",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-blast"
+   ],
+   "meaning": "immature cell, precursor cell"
+  },
+  {
+   "id": "suffix-clast",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-clast"
+   ],
+   "meaning": "cell that breaks down tissue"
+  },
+  {
+   "id": "suffix-phil-phile",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-phil — -phile"
+   ],
+   "meaning": "attraction for, affinity"
+  },
+  {
+   "id": "suffix-phobe",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-phobe"
+   ],
+   "meaning": "aversion to, lacking affinity"
+  },
+  {
+   "id": "suffix-gen",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-gen"
+   ],
+   "meaning": "producer, precursor"
+  },
+  {
+   "id": "suffix-genesis",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-genesis"
+   ],
+   "meaning": "origin, formation, production"
+  },
+  {
+   "id": "suffix-poiesis",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-poiesis"
+   ],
+   "meaning": "formation, production (of cells)"
+  },
+  {
+   "id": "suffix-troph-trophy",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-troph — -trophy"
+   ],
+   "meaning": "nourishment, development"
+  },
+  {
+   "id": "suffix-oid",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-oid"
+   ],
+   "meaning": "resembling, like"
+  },
+  {
+   "id": "suffix-form",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-form"
+   ],
+   "meaning": "shaped like"
+  },
+  {
+   "id": "suffix-lemma",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-lemma"
+   ],
+   "meaning": "sheath, husk"
+  },
+  {
+   "id": "suffix-some",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-some"
+   ],
+   "meaning": "body, structure"
+  },
+  {
+   "id": "suffix-ium",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-ium"
+   ],
+   "meaning": "structure, tissue, lining (anatomical)"
+  },
+  {
+   "id": "suffix-coel-coele",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-coel — -coele"
+   ],
+   "meaning": "cavity, hollow space"
+  },
+  {
+   "id": "suffix-ula",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-ula",
+    "-ule"
+   ],
+   "meaning": "small, diminutive"
+  },
+  {
+   "id": "suffix-icle",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-icle"
+   ],
+   "meaning": "small structure, diminutive"
+  },
+  {
+   "id": "suffix-plasm",
+   "type": "suffix",
+   "category": "Cells & Structures",
+   "forms": [
+    "-plasm"
+   ],
+   "meaning": "formed material, substance"
+  },
+  {
+   "id": "suffix-meter",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-meter"
+   ],
+   "meaning": "measuring instrument"
+  },
+  {
+   "id": "suffix-metry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-metry"
+   ],
+   "meaning": "process of measurement"
+  },
+  {
+   "id": "suffix-scope",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-scope"
+   ],
+   "meaning": "instrument for viewing"
+  },
+  {
+   "id": "suffix-graph",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-graph"
+   ],
+   "meaning": "instrument for recording"
+  },
+  {
+   "id": "suffix-stat",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-stat"
+   ],
+   "meaning": "agent that maintains steady state"
+  },
+  {
+   "id": "suffix-tonometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-tonometry"
+   ],
+   "meaning": "measurement of pressure"
+  },
+  {
+   "id": "suffix-audiometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-audiometry"
+   ],
+   "meaning": "measurement of hearing"
+  },
+  {
+   "id": "suffix-spirometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-spirometry"
+   ],
+   "meaning": "measurement of breathing"
+  },
+  {
+   "id": "suffix-oximetry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-oximetry"
+   ],
+   "meaning": "measurement of oxygen saturation"
+  },
+  {
+   "id": "suffix-densitometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-densitometry"
+   ],
+   "meaning": "measurement of density"
+  },
+  {
+   "id": "suffix-spectrometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-spectrometry"
+   ],
+   "meaning": "measurement using light spectrum"
+  },
+  {
+   "id": "suffix-manometry",
+   "type": "suffix",
+   "category": "Measurements & Instruments",
+   "forms": [
+    "-manometry"
+   ],
+   "meaning": "measurement of pressure in vessels"
+  },
+  {
+   "id": "root-hem",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "hem-",
+    "hemat-"
+   ],
+   "meaning": "blood"
+  },
+  {
+   "id": "root-erythr",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "erythr-"
+   ],
+   "meaning": "red (red blood cells)"
+  },
+  {
+   "id": "root-leuk",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "leuk-"
+   ],
+   "meaning": "white (white blood cells)"
+  },
+  {
+   "id": "root-thromb",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "thromb-"
+   ],
+   "meaning": "clot, coagulation"
+  },
+  {
+   "id": "root-coagul",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "coagul-"
+   ],
+   "meaning": "clotting, coagulation"
+  },
+  {
+   "id": "root-plasm",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "plasm-"
+   ],
+   "meaning": "plasma, formed substance"
+  },
+  {
+   "id": "root-sider",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "sider-"
+   ],
+   "meaning": "iron"
+  },
+  {
+   "id": "root-ferr",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "ferr-"
+   ],
+   "meaning": "iron"
+  },
+  {
+   "id": "root-chrom",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "chrom-"
+   ],
+   "meaning": "color, staining"
+  },
+  {
+   "id": "root-immun",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "immun-"
+   ],
+   "meaning": "immunity, protection"
+  },
+  {
+   "id": "root-ser",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "ser-"
+   ],
+   "meaning": "serum"
+  },
+  {
+   "id": "root-globul",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "globul-"
+   ],
+   "meaning": "globule, protein sphere"
+  },
+  {
+   "id": "root-lymph",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "lymph-"
+   ],
+   "meaning": "lymph fluid"
+  },
+  {
+   "id": "root-splen",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "splen-"
+   ],
+   "meaning": "spleen"
+  },
+  {
+   "id": "root-fibrin",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "fibrin-"
+   ],
+   "meaning": "fibrin, clotting protein"
+  },
+  {
+   "id": "root-agglutin",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "agglutin-"
+   ],
+   "meaning": "clumping together"
+  },
+  {
+   "id": "root-hemostasis",
+   "type": "root",
+   "category": "Blood",
+   "forms": [
+    "hemostasis-"
+   ],
+   "meaning": "arrest of bleeding"
+  },
+  {
+   "id": "root-cardi",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "cardi-"
+   ],
+   "meaning": "heart"
+  },
+  {
+   "id": "root-angi",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "angi-"
+   ],
+   "meaning": "vessel, blood vessel"
+  },
+  {
+   "id": "root-vas",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "vas-"
+   ],
+   "meaning": "vessel, duct"
+  },
+  {
+   "id": "root-phleb",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "phleb-"
+   ],
+   "meaning": "vein"
+  },
+  {
+   "id": "root-arteri",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "arteri-"
+   ],
+   "meaning": "artery"
+  },
+  {
+   "id": "root-aort",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "aort-"
+   ],
+   "meaning": "aorta"
+  },
+  {
+   "id": "root-coron",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "coron-"
+   ],
+   "meaning": "crown, coronary (of heart)"
+  },
+  {
+   "id": "root-valv",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "valv-"
+   ],
+   "meaning": "valve"
+  },
+  {
+   "id": "root-sphygm",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "sphygm-"
+   ],
+   "meaning": "pulse"
+  },
+  {
+   "id": "root-endocard",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "endocard-"
+   ],
+   "meaning": "inner lining of heart"
+  },
+  {
+   "id": "root-myocard",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "myocard-"
+   ],
+   "meaning": "heart muscle"
+  },
+  {
+   "id": "root-pericard",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "pericard-"
+   ],
+   "meaning": "pericardium, heart sac"
+  },
+  {
+   "id": "root-ather",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "ather-"
+   ],
+   "meaning": "fatty deposit, plaque"
+  },
+  {
+   "id": "root-steth",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "steth-"
+   ],
+   "meaning": "chest"
+  },
+  {
+   "id": "root-capillar",
+   "type": "root",
+   "category": "Heart & Vessels",
+   "forms": [
+    "capillar-"
+   ],
+   "meaning": "capillary, small vessel"
+  },
+  {
+   "id": "root-pneum",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "pneum-",
+    "pneumo-"
+   ],
+   "meaning": "lung, air"
+  },
+  {
+   "id": "root-pulmon",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "pulmon-"
+   ],
+   "meaning": "lung"
+  },
+  {
+   "id": "root-bronch",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "bronch-",
+    "bronchi-"
+   ],
+   "meaning": "bronchus, airway branch"
+  },
+  {
+   "id": "root-rhin",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "rhin-"
+   ],
+   "meaning": "nose"
+  },
+  {
+   "id": "root-laryng",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "laryng-"
+   ],
+   "meaning": "larynx, voice box"
+  },
+  {
+   "id": "root-trache",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "trache-"
+   ],
+   "meaning": "trachea, windpipe"
+  },
+  {
+   "id": "root-alveol",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "alveol-"
+   ],
+   "meaning": "alveolus, air sac"
+  },
+  {
+   "id": "root-thorac",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "thorac-"
+   ],
+   "meaning": "chest, thorax"
+  },
+  {
+   "id": "root-pleur",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "pleur-"
+   ],
+   "meaning": "pleura, lung lining"
+  },
+  {
+   "id": "root-respir",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "respir-"
+   ],
+   "meaning": "breathing"
+  },
+  {
+   "id": "root-sinus",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "sinus-"
+   ],
+   "meaning": "sinus, cavity"
+  },
+  {
+   "id": "root-nas",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "nas-"
+   ],
+   "meaning": "nose"
+  },
+  {
+   "id": "root-pharyng",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "pharyng-"
+   ],
+   "meaning": "throat"
+  },
+  {
+   "id": "root-tonsill",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "tonsill-"
+   ],
+   "meaning": "tonsil"
+  },
+  {
+   "id": "root-diaphragmat",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "diaphragmat-"
+   ],
+   "meaning": "diaphragm"
+  },
+  {
+   "id": "root-epiglott",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "epiglott-"
+   ],
+   "meaning": "epiglottis"
+  },
+  {
+   "id": "root-spir",
+   "type": "root",
+   "category": "Respiratory",
+   "forms": [
+    "spir-"
+   ],
+   "meaning": "breathe, breathing"
+  },
+  {
+   "id": "root-gastr",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "gastr-"
+   ],
+   "meaning": "stomach"
+  },
+  {
+   "id": "root-enter",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "enter-"
+   ],
+   "meaning": "intestine (small intestine)"
+  },
+  {
+   "id": "root-hepat",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "hepat-"
+   ],
+   "meaning": "liver"
+  },
+  {
+   "id": "root-chol",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "chol-"
+   ],
+   "meaning": "bile, gall"
+  },
+  {
+   "id": "root-pancreat",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "pancreat-"
+   ],
+   "meaning": "pancreas"
+  },
+  {
+   "id": "root-proct",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "proct-"
+   ],
+   "meaning": "rectum, anus"
+  },
+  {
+   "id": "root-odont",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "odont-"
+   ],
+   "meaning": "tooth"
+  },
+  {
+   "id": "root-gloss",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "gloss-"
+   ],
+   "meaning": "tongue"
+  },
+  {
+   "id": "root-esophag",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "esophag-"
+   ],
+   "meaning": "esophagus"
+  },
+  {
+   "id": "root-duoden",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "duoden-"
+   ],
+   "meaning": "duodenum (first part of small intestine)"
+  },
+  {
+   "id": "root-jejun",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "jejun-"
+   ],
+   "meaning": "jejunum (middle small intestine)"
+  },
+  {
+   "id": "root-ile",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "ile-"
+   ],
+   "meaning": "ileum (last small intestine)"
+  },
+  {
+   "id": "root-col",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "col-"
+   ],
+   "meaning": "colon"
+  },
+  {
+   "id": "root-stomat",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "stomat-"
+   ],
+   "meaning": "mouth"
+  },
+  {
+   "id": "root-sial",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "sial-"
+   ],
+   "meaning": "saliva, salivary gland"
+  },
+  {
+   "id": "root-gingiv",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "gingiv-"
+   ],
+   "meaning": "gum (gingiva)"
+  },
+  {
+   "id": "root-palat",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "palat-"
+   ],
+   "meaning": "palate"
+  },
+  {
+   "id": "root-cheil",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "cheil-"
+   ],
+   "meaning": "lip"
+  },
+  {
+   "id": "root-lingu",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "lingu-"
+   ],
+   "meaning": "tongue"
+  },
+  {
+   "id": "root-appendic",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "appendic-"
+   ],
+   "meaning": "appendix"
+  },
+  {
+   "id": "root-sigmoid",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "sigmoid-"
+   ],
+   "meaning": "sigmoid colon"
+  },
+  {
+   "id": "root-rect",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "rect-"
+   ],
+   "meaning": "rectum"
+  },
+  {
+   "id": "root-cholecyst",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "cholecyst-"
+   ],
+   "meaning": "gallbladder"
+  },
+  {
+   "id": "root-lapar",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "lapar-"
+   ],
+   "meaning": "abdomen, abdominal wall"
+  },
+  {
+   "id": "root-periton",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "periton-"
+   ],
+   "meaning": "peritoneum"
+  },
+  {
+   "id": "root-pylor",
+   "type": "root",
+   "category": "Digestive",
+   "forms": [
+    "pylor-"
+   ],
+   "meaning": "pylorus, gastric outlet"
+  },
+  {
+   "id": "root-nephr",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "nephr-"
+   ],
+   "meaning": "kidney"
+  },
+  {
+   "id": "root-ren",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "ren-"
+   ],
+   "meaning": "kidney"
+  },
+  {
+   "id": "root-cyst",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "cyst-"
+   ],
+   "meaning": "bladder, sac"
+  },
+  {
+   "id": "root-ureter",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "ureter-"
+   ],
+   "meaning": "ureter"
+  },
+  {
+   "id": "root-urethr",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "urethr-"
+   ],
+   "meaning": "urethra"
+  },
+  {
+   "id": "root-pyel",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "pyel-"
+   ],
+   "meaning": "renal pelvis"
+  },
+  {
+   "id": "root-lith",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "lith-"
+   ],
+   "meaning": "stone, calculus"
+  },
+  {
+   "id": "root-ur",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "ur-"
+   ],
+   "meaning": "urine, urinary tract"
+  },
+  {
+   "id": "root-vesic",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "vesic-"
+   ],
+   "meaning": "bladder, vesicle"
+  },
+  {
+   "id": "root-calic",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "calic-"
+   ],
+   "meaning": "calyx of kidney"
+  },
+  {
+   "id": "root-glomerul",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "glomerul-"
+   ],
+   "meaning": "glomerulus"
+  },
+  {
+   "id": "root-tubul",
+   "type": "root",
+   "category": "Urinary",
+   "forms": [
+    "tubul-"
+   ],
+   "meaning": "tubule, small tube"
+  },
+  {
+   "id": "root-neur",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "neur-"
+   ],
+   "meaning": "nerve"
+  },
+  {
+   "id": "root-encephal",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "encephal-"
+   ],
+   "meaning": "brain"
+  },
+  {
+   "id": "root-cerebr",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "cerebr-"
+   ],
+   "meaning": "cerebrum, brain"
+  },
+  {
+   "id": "root-myel",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "myel-"
+   ],
+   "meaning": "spinal cord; bone marrow"
+  },
+  {
+   "id": "root-psych",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "psych-"
+   ],
+   "meaning": "mind, mental"
+  },
+  {
+   "id": "root-gli",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "gli-"
+   ],
+   "meaning": "neuroglia, glue cells"
+  },
+  {
+   "id": "root-mening",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "mening-"
+   ],
+   "meaning": "meninges, brain/spinal membranes"
+  },
+  {
+   "id": "root-gangli",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "gangli-"
+   ],
+   "meaning": "ganglion, nerve knot"
+  },
+  {
+   "id": "root-thalam",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "thalam-"
+   ],
+   "meaning": "thalamus"
+  },
+  {
+   "id": "root-hypothalam",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "hypothalam-"
+   ],
+   "meaning": "hypothalamus"
+  },
+  {
+   "id": "root-cerebell",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "cerebell-"
+   ],
+   "meaning": "cerebellum"
+  },
+  {
+   "id": "root-medull",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "medull-"
+   ],
+   "meaning": "medulla (inner part)"
+  },
+  {
+   "id": "root-nocicept",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "nocicept-"
+   ],
+   "meaning": "pain receptor"
+  },
+  {
+   "id": "root-axon",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "axon-"
+   ],
+   "meaning": "axon, nerve fiber"
+  },
+  {
+   "id": "root-synaps",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "synaps-"
+   ],
+   "meaning": "synapse, junction"
+  },
+  {
+   "id": "root-dendr",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "dendr-"
+   ],
+   "meaning": "dendrite, branching process"
+  },
+  {
+   "id": "root-cort",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "cort-"
+   ],
+   "meaning": "cortex, outer layer"
+  },
+  {
+   "id": "root-vagal",
+   "type": "root",
+   "category": "Nervous System",
+   "forms": [
+    "vagal-"
+   ],
+   "meaning": "vagus nerve"
+  },
+  {
+   "id": "root-oste",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "oste-"
+   ],
+   "meaning": "bone"
+  },
+  {
+   "id": "root-my",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "my-"
+   ],
+   "meaning": "muscle"
+  },
+  {
+   "id": "root-arthr",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "arthr-"
+   ],
+   "meaning": "joint"
+  },
+  {
+   "id": "root-chondr",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "chondr-"
+   ],
+   "meaning": "cartilage"
+  },
+  {
+   "id": "root-crani",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "crani-"
+   ],
+   "meaning": "skull, cranium"
+  },
+  {
+   "id": "root-cost",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "cost-"
+   ],
+   "meaning": "rib"
+  },
+  {
+   "id": "root-vertebr",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "vertebr-"
+   ],
+   "meaning": "vertebra"
+  },
+  {
+   "id": "root-tendin",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "tendin-"
+   ],
+   "meaning": "tendon"
+  },
+  {
+   "id": "root-ligament",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "ligament-"
+   ],
+   "meaning": "ligament"
+  },
+  {
+   "id": "root-fasci",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "fasci-"
+   ],
+   "meaning": "fascia, band of tissue"
+  },
+  {
+   "id": "root-burs",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "burs-"
+   ],
+   "meaning": "bursa, fluid sac"
+  },
+  {
+   "id": "root-patell",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "patell-"
+   ],
+   "meaning": "patella, kneecap"
+  },
+  {
+   "id": "root-clavicul",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "clavicul-"
+   ],
+   "meaning": "clavicle, collarbone"
+  },
+  {
+   "id": "root-scapul",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "scapul-"
+   ],
+   "meaning": "scapula, shoulder blade"
+  },
+  {
+   "id": "root-humer",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "humer-"
+   ],
+   "meaning": "humerus, upper arm bone"
+  },
+  {
+   "id": "root-femor",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "femor-"
+   ],
+   "meaning": "femur, thigh bone"
+  },
+  {
+   "id": "root-tibi",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "tibi-"
+   ],
+   "meaning": "tibia, shin bone"
+  },
+  {
+   "id": "root-fibul",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "fibul-"
+   ],
+   "meaning": "fibula, calf bone"
+  },
+  {
+   "id": "root-calcane",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "calcane-"
+   ],
+   "meaning": "calcaneus, heel bone"
+  },
+  {
+   "id": "root-carp",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "carp-"
+   ],
+   "meaning": "carpus, wrist bones"
+  },
+  {
+   "id": "root-tars",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "tars-"
+   ],
+   "meaning": "tarsus, ankle bones"
+  },
+  {
+   "id": "root-kyph",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "kyph-"
+   ],
+   "meaning": "kyphosis, hump of spine"
+  },
+  {
+   "id": "root-lord",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "lord-"
+   ],
+   "meaning": "lordosis, inward spinal curve"
+  },
+  {
+   "id": "root-scoli",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "scoli-"
+   ],
+   "meaning": "scoliosis, lateral spinal curve"
+  },
+  {
+   "id": "root-synovi",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "synovi-"
+   ],
+   "meaning": "synovial membrane"
+  },
+  {
+   "id": "root-myofibr",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "myofibr-"
+   ],
+   "meaning": "muscle fiber"
+  },
+  {
+   "id": "root-sacr",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "sacr-"
+   ],
+   "meaning": "sacrum"
+  },
+  {
+   "id": "root-pelv",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "pelv-"
+   ],
+   "meaning": "pelvis"
+  },
+  {
+   "id": "root-stern",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "stern-"
+   ],
+   "meaning": "sternum, breastbone"
+  },
+  {
+   "id": "root-cleid",
+   "type": "root",
+   "category": "Muscles & Bones",
+   "forms": [
+    "cleid-"
+   ],
+   "meaning": "clavicle (Greek variant)"
+  },
+  {
+   "id": "root-derm",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "derm-",
+    "dermat-"
+   ],
+   "meaning": "skin"
+  },
+  {
+   "id": "root-cutane",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "cutane-"
+   ],
+   "meaning": "skin"
+  },
+  {
+   "id": "root-trich",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "trich-"
+   ],
+   "meaning": "hair"
+  },
+  {
+   "id": "root-onych",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "onych-"
+   ],
+   "meaning": "nail (finger or toe)"
+  },
+  {
+   "id": "root-seb",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "seb-"
+   ],
+   "meaning": "sebum, oil"
+  },
+  {
+   "id": "root-kerat",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "kerat-"
+   ],
+   "meaning": "keratin, horny tissue; also cornea"
+  },
+  {
+   "id": "root-pil",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "pil-"
+   ],
+   "meaning": "hair (Latin variant)"
+  },
+  {
+   "id": "root-sudor",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "sudor-"
+   ],
+   "meaning": "sweat"
+  },
+  {
+   "id": "root-hidr",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "hidr-"
+   ],
+   "meaning": "sweat (Greek variant)"
+  },
+  {
+   "id": "root-melanocyt",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "melanocyt-"
+   ],
+   "meaning": "melanocyte, pigment cell"
+  },
+  {
+   "id": "root-epiderm",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "epiderm-"
+   ],
+   "meaning": "epidermis, outer skin layer"
+  },
+  {
+   "id": "root-corium",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "corium-"
+   ],
+   "meaning": "dermis, true skin"
+  },
+  {
+   "id": "root-ichthy",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "ichthy-"
+   ],
+   "meaning": "scaly (fish-like)"
+  },
+  {
+   "id": "root-prurit",
+   "type": "root",
+   "category": "Skin",
+   "forms": [
+    "prurit-"
+   ],
+   "meaning": "itching"
+  },
+  {
+   "id": "root-gonad",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "gonad-"
+   ],
+   "meaning": "gonad, sex gland"
+  },
+  {
+   "id": "root-orch",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "orch-",
+    "orchi-"
+   ],
+   "meaning": "testis"
+  },
+  {
+   "id": "root-test",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "test-"
+   ],
+   "meaning": "testis (Latin variant)"
+  },
+  {
+   "id": "root-oophor",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "oophor-"
+   ],
+   "meaning": "ovary"
+  },
+  {
+   "id": "root-hyster",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "hyster-"
+   ],
+   "meaning": "uterus"
+  },
+  {
+   "id": "root-metr",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "metr-"
+   ],
+   "meaning": "uterus (Greek variant)"
+  },
+  {
+   "id": "root-prostat",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "prostat-"
+   ],
+   "meaning": "prostate gland"
+  },
+  {
+   "id": "root-cervic",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "cervic-"
+   ],
+   "meaning": "cervix, neck of uterus"
+  },
+  {
+   "id": "root-vagin",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "vagin-"
+   ],
+   "meaning": "vagina"
+  },
+  {
+   "id": "root-vulv",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "vulv-"
+   ],
+   "meaning": "vulva"
+  },
+  {
+   "id": "root-semin",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "semin-"
+   ],
+   "meaning": "semen, seed"
+  },
+  {
+   "id": "root-sperm",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "sperm-",
+    "spermat-"
+   ],
+   "meaning": "sperm, spermatozoa"
+  },
+  {
+   "id": "root-placent",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "placent-"
+   ],
+   "meaning": "placenta"
+  },
+  {
+   "id": "root-lact",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "lact-"
+   ],
+   "meaning": "milk, lactation"
+  },
+  {
+   "id": "root-galact",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "galact-"
+   ],
+   "meaning": "milk (Greek variant)"
+  },
+  {
+   "id": "root-mamm",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "mamm-"
+   ],
+   "meaning": "breast, mammary gland"
+  },
+  {
+   "id": "root-mast",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "mast-"
+   ],
+   "meaning": "breast (Greek variant)"
+  },
+  {
+   "id": "root-epididym",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "epididym-"
+   ],
+   "meaning": "epididymis"
+  },
+  {
+   "id": "root-salping",
+   "type": "root",
+   "category": "Reproduction",
+   "forms": [
+    "salping-"
+   ],
+   "meaning": "fallopian tube"
+  },
+  {
+   "id": "root-ophthalm",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "ophthalm-"
+   ],
+   "meaning": "eye"
+  },
+  {
+   "id": "root-opt",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "opt-"
+   ],
+   "meaning": "vision, sight"
+  },
+  {
+   "id": "root-irid",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "irid-"
+   ],
+   "meaning": "iris of eye"
+  },
+  {
+   "id": "root-ot",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "ot-"
+   ],
+   "meaning": "ear"
+  },
+  {
+   "id": "root-acoust",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "acoust-"
+   ],
+   "meaning": "hearing, sound"
+  },
+  {
+   "id": "root-retin",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "retin-"
+   ],
+   "meaning": "retina"
+  },
+  {
+   "id": "root-corne",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "corne-"
+   ],
+   "meaning": "cornea"
+  },
+  {
+   "id": "root-pupill",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "pupill-"
+   ],
+   "meaning": "pupil of eye"
+  },
+  {
+   "id": "root-blephar",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "blephar-"
+   ],
+   "meaning": "eyelid"
+  },
+  {
+   "id": "root-dacry",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "dacry-"
+   ],
+   "meaning": "tear, lacrimal"
+  },
+  {
+   "id": "root-cochle",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "cochle-"
+   ],
+   "meaning": "cochlea (hearing organ)"
+  },
+  {
+   "id": "root-vestibul",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "vestibul-"
+   ],
+   "meaning": "vestibule, balance organ of inner ear"
+  },
+  {
+   "id": "root-audi",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "audi-"
+   ],
+   "meaning": "hearing"
+  },
+  {
+   "id": "root-gust",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "gust-"
+   ],
+   "meaning": "taste"
+  },
+  {
+   "id": "root-olfact",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "olfact-"
+   ],
+   "meaning": "smell, olfaction"
+  },
+  {
+   "id": "root-scler",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "scler-"
+   ],
+   "meaning": "sclera, white of eye"
+  },
+  {
+   "id": "root-lacrim",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "lacrim-"
+   ],
+   "meaning": "tear, lacrimal gland"
+  },
+  {
+   "id": "root-conjunctiv",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "conjunctiv-"
+   ],
+   "meaning": "conjunctiva"
+  },
+  {
+   "id": "root-vitre",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "vitre-"
+   ],
+   "meaning": "vitreous body of eye"
+  },
+  {
+   "id": "root-phak",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "phak-"
+   ],
+   "meaning": "lens of eye"
+  },
+  {
+   "id": "root-choroid",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "choroid-"
+   ],
+   "meaning": "choroid layer of eye"
+  },
+  {
+   "id": "root-myring",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "myring-"
+   ],
+   "meaning": "tympanic membrane, eardrum"
+  },
+  {
+   "id": "root-tympan",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "tympan-"
+   ],
+   "meaning": "tympanum, eardrum"
+  },
+  {
+   "id": "root-staped",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "staped-"
+   ],
+   "meaning": "stapes (ear bone)"
+  },
+  {
+   "id": "root-malle",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "malle-"
+   ],
+   "meaning": "malleus (ear bone)"
+  },
+  {
+   "id": "root-incud",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "incud-"
+   ],
+   "meaning": "incus (ear bone)"
+  },
+  {
+   "id": "root-labyrinth",
+   "type": "root",
+   "category": "Senses",
+   "forms": [
+    "labyrinth-"
+   ],
+   "meaning": "labyrinth, inner ear"
+  },
+  {
+   "id": "root-thyroid",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "thyroid-"
+   ],
+   "meaning": "thyroid gland"
+  },
+  {
+   "id": "root-parathyroid",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "parathyroid-"
+   ],
+   "meaning": "parathyroid glands"
+  },
+  {
+   "id": "root-pituitar",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "pituitar-"
+   ],
+   "meaning": "pituitary gland"
+  },
+  {
+   "id": "root-adrenal",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "adrenal-"
+   ],
+   "meaning": "adrenal gland"
+  },
+  {
+   "id": "root-endocrin",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "endocrin-"
+   ],
+   "meaning": "endocrine, internal secretion"
+  },
+  {
+   "id": "root-insulin",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "insulin-"
+   ],
+   "meaning": "insulin"
+  },
+  {
+   "id": "root-gluc",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "gluc-"
+   ],
+   "meaning": "glucose, sugar"
+  },
+  {
+   "id": "root-glyc",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "glyc-"
+   ],
+   "meaning": "glycogen, sugar"
+  },
+  {
+   "id": "root-thym",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "thym-"
+   ],
+   "meaning": "thymus gland"
+  },
+  {
+   "id": "root-gonadotrop",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "gonadotrop-"
+   ],
+   "meaning": "gonadotropin hormone"
+  },
+  {
+   "id": "root-corticosteroid",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "corticosteroid-"
+   ],
+   "meaning": "corticosteroid hormone"
+  },
+  {
+   "id": "root-estrogen",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "estrogen-"
+   ],
+   "meaning": "estrogen"
+  },
+  {
+   "id": "root-androgen",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "androgen-"
+   ],
+   "meaning": "androgen (male hormone)"
+  },
+  {
+   "id": "root-melatonin",
+   "type": "root",
+   "category": "Endocrine",
+   "forms": [
+    "melatonin-"
+   ],
+   "meaning": "melatonin"
+  },
+  {
+   "id": "root-gen",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "gen-"
+   ],
+   "meaning": "origin, production, gene"
+  },
+  {
+   "id": "root-kary",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "kary-"
+   ],
+   "meaning": "nucleus, cell nucleus"
+  },
+  {
+   "id": "root-chromosom",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "chromosom-"
+   ],
+   "meaning": "chromosome"
+  },
+  {
+   "id": "root-nucle",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "nucle-"
+   ],
+   "meaning": "nucleus"
+  },
+  {
+   "id": "root-mut",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "mut-"
+   ],
+   "meaning": "mutation, change"
+  },
+  {
+   "id": "root-hered",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "hered-"
+   ],
+   "meaning": "heredity, inheritance"
+  },
+  {
+   "id": "root-allel",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "allel-"
+   ],
+   "meaning": "allele, gene variant"
+  },
+  {
+   "id": "root-phenotyp",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "phenotyp-"
+   ],
+   "meaning": "phenotype, observable trait"
+  },
+  {
+   "id": "root-genotyp",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "genotyp-"
+   ],
+   "meaning": "genotype, genetic makeup"
+  },
+  {
+   "id": "root-haplo",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "haplo-"
+   ],
+   "meaning": "haploid, single set"
+  },
+  {
+   "id": "root-diploid",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "diploid-"
+   ],
+   "meaning": "diploid, double set"
+  },
+  {
+   "id": "root-telomer",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "telomer-"
+   ],
+   "meaning": "telomere"
+  },
+  {
+   "id": "root-epigenet",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "epigenet-"
+   ],
+   "meaning": "epigenetics"
+  },
+  {
+   "id": "root-transcript",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "transcript-"
+   ],
+   "meaning": "transcription (gene to RNA)"
+  },
+  {
+   "id": "root-translat",
+   "type": "root",
+   "category": "Genetics",
+   "forms": [
+    "translat-"
+   ],
+   "meaning": "translation (RNA to protein)"
+  },
+  {
+   "id": "root-antigen",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "antigen-"
+   ],
+   "meaning": "antigen, immune target"
+  },
+  {
+   "id": "root-antibod",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "antibod-"
+   ],
+   "meaning": "antibody, immune protein"
+  },
+  {
+   "id": "root-vaccin",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "vaccin-"
+   ],
+   "meaning": "vaccine"
+  },
+  {
+   "id": "root-allerg",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "allerg-"
+   ],
+   "meaning": "allergy, hypersensitivity"
+  },
+  {
+   "id": "root-histamin",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "histamin-"
+   ],
+   "meaning": "histamine"
+  },
+  {
+   "id": "root-cytokin",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "cytokin-"
+   ],
+   "meaning": "cytokine, signaling protein"
+  },
+  {
+   "id": "root-macrophag",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "macrophag-"
+   ],
+   "meaning": "macrophage, large phagocyte"
+  },
+  {
+   "id": "root-lymphocyt",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "lymphocyt-"
+   ],
+   "meaning": "lymphocyte, lymph cell"
+  },
+  {
+   "id": "root-phagocyt",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "phagocyt-"
+   ],
+   "meaning": "cell that engulfs pathogens"
+  },
+  {
+   "id": "root-complement",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "complement-"
+   ],
+   "meaning": "complement system"
+  },
+  {
+   "id": "root-interferon",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "interferon-"
+   ],
+   "meaning": "interferon"
+  },
+  {
+   "id": "root-interleukin",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "interleukin-"
+   ],
+   "meaning": "interleukin, immune signaling molecule"
+  },
+  {
+   "id": "root-autoimmun",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "autoimmun-"
+   ],
+   "meaning": "autoimmunity"
+  },
+  {
+   "id": "root-toleran",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "toleran-"
+   ],
+   "meaning": "immune tolerance"
+  },
+  {
+   "id": "root-opsonin",
+   "type": "root",
+   "category": "Immunology",
+   "forms": [
+    "opsonin-"
+   ],
+   "meaning": "opsonin, enhances phagocytosis"
+  },
+  {
+   "id": "root-bacteri",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "bacteri-"
+   ],
+   "meaning": "bacterium"
+  },
+  {
+   "id": "root-myc",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "myc-"
+   ],
+   "meaning": "fungus"
+  },
+  {
+   "id": "root-vir",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "vir-"
+   ],
+   "meaning": "virus"
+  },
+  {
+   "id": "root-parasit",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "parasit-"
+   ],
+   "meaning": "parasite"
+  },
+  {
+   "id": "root-helminth",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "helminth-"
+   ],
+   "meaning": "worm, helminth"
+  },
+  {
+   "id": "root-protozo",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "protozo-"
+   ],
+   "meaning": "protozoa, single-celled animal"
+  },
+  {
+   "id": "root-spirochet",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "spirochet-"
+   ],
+   "meaning": "spirochete, spiral bacterium"
+  },
+  {
+   "id": "root-cocc",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "cocc-"
+   ],
+   "meaning": "coccus, spherical bacterium"
+  },
+  {
+   "id": "root-bacill",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "bacill-"
+   ],
+   "meaning": "bacillus, rod-shaped bacterium"
+  },
+  {
+   "id": "root-vibri",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "vibri-"
+   ],
+   "meaning": "vibrio, curved bacterium"
+  },
+  {
+   "id": "root-rickettsi",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "rickettsi-"
+   ],
+   "meaning": "rickettsia, intracellular bacterium"
+  },
+  {
+   "id": "root-prion",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "prion-"
+   ],
+   "meaning": "infectious misfolded protein"
+  },
+  {
+   "id": "root-microbi",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "microbi-"
+   ],
+   "meaning": "microorganism, microscopic life"
+  },
+  {
+   "id": "root-pathogen",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "pathogen-"
+   ],
+   "meaning": "disease-causing agent"
+  },
+  {
+   "id": "root-antibiotic",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "antibiotic-"
+   ],
+   "meaning": "antibiotic"
+  },
+  {
+   "id": "root-spor",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "spor-"
+   ],
+   "meaning": "spore"
+  },
+  {
+   "id": "root-biofilm",
+   "type": "root",
+   "category": "Microbiology",
+   "forms": [
+    "biofilm-"
+   ],
+   "meaning": "biofilm"
+  },
+  {
+   "id": "root-carcin",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "carcin-"
+   ],
+   "meaning": "carcinoma, cancer of epithelium"
+  },
+  {
+   "id": "root-sarc",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "sarc-"
+   ],
+   "meaning": "sarcoma, cancer of connective tissue"
+  },
+  {
+   "id": "root-onc",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "onc-"
+   ],
+   "meaning": "tumor, mass"
+  },
+  {
+   "id": "root-metast",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "metast-"
+   ],
+   "meaning": "metastasis, spread of cancer"
+  },
+  {
+   "id": "root-neoplas",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "neoplas-"
+   ],
+   "meaning": "neoplasm, new abnormal growth"
+  },
+  {
+   "id": "root-dysplas",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "dysplas-"
+   ],
+   "meaning": "dysplasia, abnormal cell development"
+  },
+  {
+   "id": "root-anaplas",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "anaplas-"
+   ],
+   "meaning": "anaplasia, loss of differentiation"
+  },
+  {
+   "id": "root-leukemi",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "leukemi-"
+   ],
+   "meaning": "leukemia, blood cancer"
+  },
+  {
+   "id": "root-lymphom",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "lymphom-"
+   ],
+   "meaning": "lymphoma, lymphatic cancer"
+  },
+  {
+   "id": "root-melanom",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "melanom-"
+   ],
+   "meaning": "melanoma, skin cancer from melanocytes"
+  },
+  {
+   "id": "root-benign",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "benign-"
+   ],
+   "meaning": "benign, non-cancerous"
+  },
+  {
+   "id": "root-malignan",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "malignan-"
+   ],
+   "meaning": "malignant, cancerous"
+  },
+  {
+   "id": "root-chemotherap",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "chemotherap-"
+   ],
+   "meaning": "chemotherapy"
+  },
+  {
+   "id": "root-radiat",
+   "type": "root",
+   "category": "Oncology",
+   "forms": [
+    "radiat-"
+   ],
+   "meaning": "radiation therapy"
+  },
+  {
+   "id": "root-cyt",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "cyt-"
+   ],
+   "meaning": "cell"
+  },
+  {
+   "id": "root-hist",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "hist-"
+   ],
+   "meaning": "tissue"
+  },
+  {
+   "id": "root-organ",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "organ-"
+   ],
+   "meaning": "organ"
+  },
+  {
+   "id": "root-physi",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "physi-"
+   ],
+   "meaning": "nature, function, physiology"
+  },
+  {
+   "id": "root-homeo",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "homeo-"
+   ],
+   "meaning": "similarity, stability (as in homeostasis)"
+  },
+  {
+   "id": "root-phag",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "phag-"
+   ],
+   "meaning": "eat, engulf"
+  },
+  {
+   "id": "root-mitot",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "mitot-"
+   ],
+   "meaning": "mitosis, cell division"
+  },
+  {
+   "id": "root-meiot",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "meiot-"
+   ],
+   "meaning": "meiosis, reduction division"
+  },
+  {
+   "id": "root-nucleol",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "nucleol-"
+   ],
+   "meaning": "nucleolus"
+  },
+  {
+   "id": "root-chromat",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "chromat-"
+   ],
+   "meaning": "chromatin, stainable material"
+  },
+  {
+   "id": "root-lysosom",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "lysosom-"
+   ],
+   "meaning": "lysosome"
+  },
+  {
+   "id": "root-ribosom",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "ribosom-"
+   ],
+   "meaning": "ribosome"
+  },
+  {
+   "id": "root-mitochondri",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "mitochondri-"
+   ],
+   "meaning": "mitochondrion"
+  },
+  {
+   "id": "root-vacuol",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "vacuol-"
+   ],
+   "meaning": "vacuole"
+  },
+  {
+   "id": "root-membran",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "membran-"
+   ],
+   "meaning": "membrane"
+  },
+  {
+   "id": "root-receptor",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "receptor-"
+   ],
+   "meaning": "receptor, binding site"
+  },
+  {
+   "id": "root-ligand",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "ligand-"
+   ],
+   "meaning": "ligand, binding molecule"
+  },
+  {
+   "id": "root-endosom",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "endosom-"
+   ],
+   "meaning": "endosome"
+  },
+  {
+   "id": "root-peroxisom",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "peroxisom-"
+   ],
+   "meaning": "peroxisome"
+  },
+  {
+   "id": "root-cytoskelet",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "cytoskelet-"
+   ],
+   "meaning": "cytoskeleton"
+  },
+  {
+   "id": "root-microtubul",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "microtubul-"
+   ],
+   "meaning": "microtubule"
+  },
+  {
+   "id": "root-actin",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "actin-"
+   ],
+   "meaning": "actin, cytoskeletal protein"
+  },
+  {
+   "id": "root-apoptot",
+   "type": "root",
+   "category": "Cell Biology",
+   "forms": [
+    "apoptot-"
+   ],
+   "meaning": "apoptosis, programmed cell death"
+  },
+  {
+   "id": "root-py",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "py-"
+   ],
+   "meaning": "pus"
+  },
+  {
+   "id": "root-pyret",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "pyret-"
+   ],
+   "meaning": "fever"
+  },
+  {
+   "id": "root-seps",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "seps-"
+   ],
+   "meaning": "infection, putrefaction"
+  },
+  {
+   "id": "root-necr",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "necr-"
+   ],
+   "meaning": "death, necrosis"
+  },
+  {
+   "id": "root-suppur",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "suppur-"
+   ],
+   "meaning": "suppuration, pus formation"
+  },
+  {
+   "id": "root-ulcer",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "ulcer-"
+   ],
+   "meaning": "ulcer"
+  },
+  {
+   "id": "root-oedemat",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "oedemat-"
+   ],
+   "meaning": "edema, swelling"
+  },
+  {
+   "id": "root-granul",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "granul-"
+   ],
+   "meaning": "granule, small grain"
+  },
+  {
+   "id": "root-abcess",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "abcess-"
+   ],
+   "meaning": "abscess"
+  },
+  {
+   "id": "root-infarct",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "infarct-"
+   ],
+   "meaning": "infarction, tissue death from ischemia"
+  },
+  {
+   "id": "root-isch",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "isch-"
+   ],
+   "meaning": "ischemia, insufficient blood supply"
+  },
+  {
+   "id": "root-embol",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "embol-"
+   ],
+   "meaning": "embolism, plug in vessel"
+  },
+  {
+   "id": "root-thrombol",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "thrombol-"
+   ],
+   "meaning": "thrombolysis, clot dissolution"
+  },
+  {
+   "id": "root-fibrosis",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "fibrosis-"
+   ],
+   "meaning": "fibrosis, excess fibrous tissue"
+  },
+  {
+   "id": "root-atrop",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "atrop-"
+   ],
+   "meaning": "atrophy, wasting"
+  },
+  {
+   "id": "root-hypertroph",
+   "type": "root",
+   "category": "Pathology",
+   "forms": [
+    "hypertroph-"
+   ],
+   "meaning": "hypertrophy, overgrowth"
+  },
+  {
+   "id": "root-electr",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "electr-"
+   ],
+   "meaning": "electricity"
+  },
+  {
+   "id": "root-epilept",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "epilept-"
+   ],
+   "meaning": "epilepsy, seizure"
+  },
+  {
+   "id": "root-somn",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "somn-"
+   ],
+   "meaning": "sleep"
+  },
+  {
+   "id": "root-hypnot",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "hypnot-"
+   ],
+   "meaning": "sleep-inducing"
+  },
+  {
+   "id": "root-aphas",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "aphas-"
+   ],
+   "meaning": "loss of speech"
+  },
+  {
+   "id": "root-atax",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "atax-"
+   ],
+   "meaning": "lack of coordination"
+  },
+  {
+   "id": "root-kines",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "kines-"
+   ],
+   "meaning": "movement"
+  },
+  {
+   "id": "root-narco",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "narco-"
+   ],
+   "meaning": "numbness, stupor"
+  },
+  {
+   "id": "root-propriocept",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "propriocept-"
+   ],
+   "meaning": "self-position sense"
+  },
+  {
+   "id": "root-vestibulocochle",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "vestibulocochle-"
+   ],
+   "meaning": "balance & hearing nerve"
+  },
+  {
+   "id": "root-cerebrovascul",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "cerebrovascul-"
+   ],
+   "meaning": "cerebrovascular"
+  },
+  {
+   "id": "root-dementi",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "dementi-"
+   ],
+   "meaning": "dementia, cognitive decline"
+  },
+  {
+   "id": "root-neuropath",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "neuropath-"
+   ],
+   "meaning": "nerve disease"
+  },
+  {
+   "id": "root-myastheni",
+   "type": "root",
+   "category": "Neurology",
+   "forms": [
+    "myastheni-"
+   ],
+   "meaning": "muscle weakness"
+  },
+  {
+   "id": "root-acr",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "acr-"
+   ],
+   "meaning": "extremity, tip, top"
+  },
+  {
+   "id": "root-aden",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "aden-"
+   ],
+   "meaning": "gland"
+  },
+  {
+   "id": "root-adenoid",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "adenoid-"
+   ],
+   "meaning": "gland-like tissue"
+  },
+  {
+   "id": "root-amni",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "amni-"
+   ],
+   "meaning": "amnion (embryonic membrane)"
+  },
+  {
+   "id": "root-anter",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "anter-"
+   ],
+   "meaning": "anterior, front"
+  },
+  {
+   "id": "root-antr",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "antr-"
+   ],
+   "meaning": "cavity"
+  },
+  {
+   "id": "root-brachi",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "brachi-"
+   ],
+   "meaning": "arm"
+  },
+  {
+   "id": "root-bucc",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "bucc-"
+   ],
+   "meaning": "cheek"
+  },
+  {
+   "id": "root-capit",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "capit-"
+   ],
+   "meaning": "head (of a bone)"
+  },
+  {
+   "id": "root-caud",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "caud-"
+   ],
+   "meaning": "tail, inferior end"
+  },
+  {
+   "id": "root-celi",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "celi-"
+   ],
+   "meaning": "abdomen, celiac"
+  },
+  {
+   "id": "root-colp",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "colp-"
+   ],
+   "meaning": "vagina (Greek variant)"
+  },
+  {
+   "id": "root-cortic",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "cortic-"
+   ],
+   "meaning": "cortex, outer layer"
+  },
+  {
+   "id": "root-crypt",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "crypt-"
+   ],
+   "meaning": "hidden pit"
+  },
+  {
+   "id": "root-cubit",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "cubit-"
+   ],
+   "meaning": "elbow"
+  },
+  {
+   "id": "root-dactyl",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "dactyl-"
+   ],
+   "meaning": "finger or toe"
+  },
+  {
+   "id": "root-digit",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "digit-"
+   ],
+   "meaning": "finger or toe (Latin variant)"
+  },
+  {
+   "id": "root-follicul",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "follicul-"
+   ],
+   "meaning": "follicle"
+  },
+  {
+   "id": "root-fund",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "fund-"
+   ],
+   "meaning": "base or bottom"
+  },
+  {
+   "id": "root-glute",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "glute-"
+   ],
+   "meaning": "buttock"
+  },
+  {
+   "id": "root-inguin",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "inguin-"
+   ],
+   "meaning": "groin"
+  },
+  {
+   "id": "root-ischi",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "ischi-"
+   ],
+   "meaning": "ischium"
+  },
+  {
+   "id": "root-labi",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "labi-"
+   ],
+   "meaning": "lip"
+  },
+  {
+   "id": "root-lamin",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "lamin-"
+   ],
+   "meaning": "thin plate or layer"
+  },
+  {
+   "id": "root-lob",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "lob-"
+   ],
+   "meaning": "lobe"
+  },
+  {
+   "id": "root-mandibul",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "mandibul-"
+   ],
+   "meaning": "lower jaw"
+  },
+  {
+   "id": "root-maxill",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "maxill-"
+   ],
+   "meaning": "upper jaw"
+  },
+  {
+   "id": "root-mediastin",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "mediastin-"
+   ],
+   "meaning": "mediastinum"
+  },
+  {
+   "id": "root-mesenter",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "mesenter-"
+   ],
+   "meaning": "mesentery"
+  },
+  {
+   "id": "root-nuch",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "nuch-"
+   ],
+   "meaning": "nape of neck"
+  },
+  {
+   "id": "root-omphal",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "omphal-"
+   ],
+   "meaning": "navel"
+  },
+  {
+   "id": "root-orbit",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "orbit-"
+   ],
+   "meaning": "eye socket"
+  },
+  {
+   "id": "root-peritone",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "peritone-"
+   ],
+   "meaning": "peritoneum"
+  },
+  {
+   "id": "root-poplite",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "poplite-"
+   ],
+   "meaning": "back of knee"
+  },
+  {
+   "id": "root-pub",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "pub-"
+   ],
+   "meaning": "pubis"
+  },
+  {
+   "id": "root-sept",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "sept-"
+   ],
+   "meaning": "partition, wall"
+  },
+  {
+   "id": "root-tempor",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "tempor-"
+   ],
+   "meaning": "temple"
+  },
+  {
+   "id": "root-umbilic",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "umbilic-"
+   ],
+   "meaning": "navel (Latin variant)"
+  },
+  {
+   "id": "root-uvul",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "uvul-"
+   ],
+   "meaning": "uvula"
+  },
+  {
+   "id": "root-axill",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "axill-"
+   ],
+   "meaning": "armpit"
+  },
+  {
+   "id": "root-foss",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "foss-"
+   ],
+   "meaning": "pit or depression"
+  },
+  {
+   "id": "root-meatus",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "meatus-"
+   ],
+   "meaning": "opening or passage"
+  },
+  {
+   "id": "root-sulc",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "sulc-"
+   ],
+   "meaning": "groove or furrow"
+  },
+  {
+   "id": "root-gyri",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "gyri-"
+   ],
+   "meaning": "convolution of brain"
+  },
+  {
+   "id": "root-fissur",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "fissur-"
+   ],
+   "meaning": "cleft"
+  },
+  {
+   "id": "root-foramen",
+   "type": "root",
+   "category": "Anatomy",
+   "forms": [
+    "foramen-"
+   ],
+   "meaning": "hole or opening in bone"
+  },
+  {
+   "id": "root-calc",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "calc-"
+   ],
+   "meaning": "calcium"
+  },
+  {
+   "id": "root-kali",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "kali-"
+   ],
+   "meaning": "potassium (kalium)"
+  },
+  {
+   "id": "root-natr",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "natr-"
+   ],
+   "meaning": "sodium (natrium)"
+  },
+  {
+   "id": "root-cupr",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "cupr-"
+   ],
+   "meaning": "copper"
+  },
+  {
+   "id": "root-hydr",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "hydr-"
+   ],
+   "meaning": "water, hydrogen"
+  },
+  {
+   "id": "root-nitr",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "nitr-"
+   ],
+   "meaning": "nitrogen"
+  },
+  {
+   "id": "root-phosph",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "phosph-"
+   ],
+   "meaning": "phosphorus"
+  },
+  {
+   "id": "root-sulfur",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "sulfur-"
+   ],
+   "meaning": "sulfur"
+  },
+  {
+   "id": "root-lip",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "lip-"
+   ],
+   "meaning": "fat, lipid"
+  },
+  {
+   "id": "root-sterol",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "sterol-"
+   ],
+   "meaning": "steroid nucleus"
+  },
+  {
+   "id": "root-protein",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "protein-"
+   ],
+   "meaning": "protein"
+  },
+  {
+   "id": "root-amino",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "amino-"
+   ],
+   "meaning": "amino group"
+  },
+  {
+   "id": "root-enzym",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "enzym-"
+   ],
+   "meaning": "enzyme"
+  },
+  {
+   "id": "root-cataly",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "cataly-"
+   ],
+   "meaning": "catalysis"
+  },
+  {
+   "id": "root-oxidat",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "oxidat-"
+   ],
+   "meaning": "oxidation"
+  },
+  {
+   "id": "root-reduct",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "reduct-"
+   ],
+   "meaning": "reduction"
+  },
+  {
+   "id": "root-glycogen",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "glycogen-"
+   ],
+   "meaning": "stored glucose"
+  },
+  {
+   "id": "root-atp",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "ATP-"
+   ],
+   "meaning": "energy currency"
+  },
+  {
+   "id": "root-ph",
+   "type": "root",
+   "category": "Chemistry & Biochemistry",
+   "forms": [
+    "pH-"
+   ],
+   "meaning": "acidity measure"
+  },
+  {
+   "id": "root-zyg",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "zyg-"
+   ],
+   "meaning": "zygote, joined cell"
+  },
+  {
+   "id": "root-embry",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "embry-"
+   ],
+   "meaning": "embryo, early development"
+  },
+  {
+   "id": "root-fet",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "fet-"
+   ],
+   "meaning": "fetus"
+  },
+  {
+   "id": "root-morph",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "morph-"
+   ],
+   "meaning": "form, shape"
+  },
+  {
+   "id": "root-blast",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "blast-"
+   ],
+   "meaning": "bud, germ, immature form"
+  },
+  {
+   "id": "root-gastrulat",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "gastrulat-"
+   ],
+   "meaning": "formation of germ layers"
+  },
+  {
+   "id": "root-somit",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "somit-"
+   ],
+   "meaning": "mesodermal segment"
+  },
+  {
+   "id": "root-neurulat",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "neurulat-"
+   ],
+   "meaning": "neural tube formation"
+  },
+  {
+   "id": "root-trophoblast",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "trophoblast-"
+   ],
+   "meaning": "placental cells"
+  },
+  {
+   "id": "root-mesoderm",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "mesoderm-"
+   ],
+   "meaning": "middle germ layer"
+  },
+  {
+   "id": "root-ectoderm",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "ectoderm-"
+   ],
+   "meaning": "outer germ layer"
+  },
+  {
+   "id": "root-endoderm",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "endoderm-"
+   ],
+   "meaning": "inner germ layer"
+  },
+  {
+   "id": "root-organogen",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "organogen-"
+   ],
+   "meaning": "organ formation"
+  },
+  {
+   "id": "root-differentiat",
+   "type": "root",
+   "category": "Embryology",
+   "forms": [
+    "differentiat-"
+   ],
+   "meaning": "cell specialization"
+  },
+  {
+   "id": "root-leuk-2",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "leuk-"
+   ],
+   "meaning": "white"
+  },
+  {
+   "id": "root-erythr-2",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "erythr-"
+   ],
+   "meaning": "red"
+  },
+  {
+   "id": "root-melan",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "melan-"
+   ],
+   "meaning": "black, dark"
+  },
+  {
+   "id": "root-xanth",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "xanth-"
+   ],
+   "meaning": "yellow"
+  },
+  {
+   "id": "root-cyan",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "cyan-"
+   ],
+   "meaning": "blue"
+  },
+  {
+   "id": "root-chlor",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "chlor-"
+   ],
+   "meaning": "green"
+  },
+  {
+   "id": "root-polio",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "polio-"
+   ],
+   "meaning": "gray"
+  },
+  {
+   "id": "root-cirrh",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "cirrh-"
+   ],
+   "meaning": "yellow-orange (tawny)"
+  },
+  {
+   "id": "root-rhod",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "rhod-"
+   ],
+   "meaning": "rose, pink"
+  },
+  {
+   "id": "root-purpur",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "purpur-"
+   ],
+   "meaning": "purple"
+  },
+  {
+   "id": "root-alb",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "alb-"
+   ],
+   "meaning": "white"
+  },
+  {
+   "id": "root-rube",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "rube-"
+   ],
+   "meaning": "red (Latin variant)"
+  },
+  {
+   "id": "root-virid",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "virid-"
+   ],
+   "meaning": "green (Latin variant)"
+  },
+  {
+   "id": "root-lute",
+   "type": "root",
+   "category": "Color",
+   "forms": [
+    "lute-"
+   ],
+   "meaning": "yellow (Latin variant)"
+  },
+  {
+   "id": "root-spher",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "spher-"
+   ],
+   "meaning": "sphere"
+  },
+  {
+   "id": "root-cylindr",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "cylindr-"
+   ],
+   "meaning": "cylinder"
+  },
+  {
+   "id": "root-morph-2",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "morph-"
+   ],
+   "meaning": "form"
+  },
+  {
+   "id": "root-dendr-2",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "dendr-"
+   ],
+   "meaning": "tree-like"
+  },
+  {
+   "id": "root-pod",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "pod-"
+   ],
+   "meaning": "foot"
+  },
+  {
+   "id": "root-cephal",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "cephal-"
+   ],
+   "meaning": "head"
+  },
+  {
+   "id": "root-fusiform",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "fusiform-"
+   ],
+   "meaning": "spindle-shaped"
+  },
+  {
+   "id": "root-lenticular",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "lenticular-"
+   ],
+   "meaning": "lens-shaped"
+  },
+  {
+   "id": "root-annul",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "annul-"
+   ],
+   "meaning": "ring-shaped"
+  },
+  {
+   "id": "root-sigmoid-2",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "sigmoid-"
+   ],
+   "meaning": "S-shaped"
+  },
+  {
+   "id": "root-bifurcat",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "bifurcat-"
+   ],
+   "meaning": "Y-shaped"
+  },
+  {
+   "id": "root-lobul",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "lobul-"
+   ],
+   "meaning": "small lobe"
+  },
+  {
+   "id": "root-papill",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "papill-"
+   ],
+   "meaning": "nipple-like projection"
+  },
+  {
+   "id": "root-villus",
+   "type": "root",
+   "category": "Shape & Form",
+   "forms": [
+    "villus-"
+   ],
+   "meaning": "finger-like projection"
+  },
+  {
+   "id": "root-alveol-2",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "alveol-"
+   ],
+   "meaning": "tooth socket"
+  },
+  {
+   "id": "root-dentin",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "dentin-"
+   ],
+   "meaning": "tooth substance"
+  },
+  {
+   "id": "root-enamel",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "enamel-"
+   ],
+   "meaning": "outer tooth layer"
+  },
+  {
+   "id": "root-periodont",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "periodont-"
+   ],
+   "meaning": "tissues around tooth"
+  },
+  {
+   "id": "root-pulp",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "pulp-"
+   ],
+   "meaning": "tooth pulp"
+  },
+  {
+   "id": "root-cement",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "cement-"
+   ],
+   "meaning": "root covering"
+  },
+  {
+   "id": "root-occlus",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "occlus-"
+   ],
+   "meaning": "dental bite"
+  },
+  {
+   "id": "root-gingiv-2",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "gingiv-"
+   ],
+   "meaning": "gum"
+  },
+  {
+   "id": "root-dent",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "dent-",
+    "odont-"
+   ],
+   "meaning": "tooth"
+  },
+  {
+   "id": "root-maxillofaci",
+   "type": "root",
+   "category": "Dentistry",
+   "forms": [
+    "maxillofaci-"
+   ],
+   "meaning": "jaw and face"
+  },
+  {
+   "id": "root-pharmac",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "pharmac-"
+   ],
+   "meaning": "drug, medicine"
+  },
+  {
+   "id": "root-toxic",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "toxic-"
+   ],
+   "meaning": "poison, toxin"
+  },
+  {
+   "id": "root-analges",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "analges-"
+   ],
+   "meaning": "pain relief"
+  },
+  {
+   "id": "root-agonist",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "agonist-"
+   ],
+   "meaning": "activates receptor"
+  },
+  {
+   "id": "root-antagonist",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "antagonist-"
+   ],
+   "meaning": "blocks receptor"
+  },
+  {
+   "id": "root-sedativ",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "sedativ-"
+   ],
+   "meaning": "calming drug"
+  },
+  {
+   "id": "root-narcot",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "narcot-"
+   ],
+   "meaning": "numbing drug"
+  },
+  {
+   "id": "root-diuret",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "diuret-"
+   ],
+   "meaning": "increases urine output"
+  },
+  {
+   "id": "root-anticoagul",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "anticoagul-"
+   ],
+   "meaning": "prevents clotting"
+  },
+  {
+   "id": "root-vasodilat",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "vasodilat-"
+   ],
+   "meaning": "widens vessels"
+  },
+  {
+   "id": "root-vasoconstrict",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "vasoconstrict-"
+   ],
+   "meaning": "narrows vessels"
+  },
+  {
+   "id": "root-immunosuppress",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "immunosuppress-"
+   ],
+   "meaning": "immunosuppressant"
+  },
+  {
+   "id": "root-steroid",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "steroid-"
+   ],
+   "meaning": "steroid drug"
+  },
+  {
+   "id": "root-antivir",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "antivir-"
+   ],
+   "meaning": "antiviral"
+  },
+  {
+   "id": "root-antifung",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "antifung-"
+   ],
+   "meaning": "antifungal"
+  },
+  {
+   "id": "root-bronchodilat",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "bronchodilat-"
+   ],
+   "meaning": "bronchodilator"
+  },
+  {
+   "id": "root-antipyret",
+   "type": "root",
+   "category": "Pharmacology",
+   "forms": [
+    "antipyret-"
+   ],
+   "meaning": "fever-reducing"
+  },
+  {
+   "id": "root-homeostas",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "homeostas-"
+   ],
+   "meaning": "internal balance"
+  },
+  {
+   "id": "root-metabol",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "metabol-"
+   ],
+   "meaning": "chemical change"
+  },
+  {
+   "id": "root-osmos",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "osmos-"
+   ],
+   "meaning": "osmosis"
+  },
+  {
+   "id": "root-diffus",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "diffus-"
+   ],
+   "meaning": "passive movement"
+  },
+  {
+   "id": "root-osmol",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "osmol-"
+   ],
+   "meaning": "osmolality / osmolarity"
+  },
+  {
+   "id": "root-absorpt",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "absorpt-"
+   ],
+   "meaning": "absorption"
+  },
+  {
+   "id": "root-secret",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "secret-"
+   ],
+   "meaning": "release of substance"
+  },
+  {
+   "id": "root-excret",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "excret-"
+   ],
+   "meaning": "elimination of waste"
+  },
+  {
+   "id": "root-regulat",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "regulat-"
+   ],
+   "meaning": "control"
+  },
+  {
+   "id": "root-feedback",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "feedback-"
+   ],
+   "meaning": "feedback mechanism"
+  },
+  {
+   "id": "root-contractil",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "contractil-"
+   ],
+   "meaning": "ability to contract"
+  },
+  {
+   "id": "root-permeabil",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "permeabil-"
+   ],
+   "meaning": "passage through membrane"
+  },
+  {
+   "id": "root-potenti",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "potenti-"
+   ],
+   "meaning": "potential"
+  },
+  {
+   "id": "root-depolariz",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "depolariz-"
+   ],
+   "meaning": "depolarization"
+  },
+  {
+   "id": "root-repolariz",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "repolariz-"
+   ],
+   "meaning": "repolarization"
+  },
+  {
+   "id": "root-peristalsis",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "peristalsis-"
+   ],
+   "meaning": "wave-like movement"
+  },
+  {
+   "id": "root-reflex",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "reflex-"
+   ],
+   "meaning": "reflex arc"
+  },
+  {
+   "id": "root-trophism",
+   "type": "root",
+   "category": "Physiology",
+   "forms": [
+    "trophism-"
+   ],
+   "meaning": "response to stimulus"
+  },
+  {
+   "id": "root-bio",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "bio-"
+   ],
+   "meaning": "life"
+  },
+  {
+   "id": "root-ec",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "ec-"
+   ],
+   "meaning": "environment"
+  },
+  {
+   "id": "root-troph",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "troph-"
+   ],
+   "meaning": "nutrition"
+  },
+  {
+   "id": "root-kinet",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "kinet-"
+   ],
+   "meaning": "movement"
+  },
+  {
+   "id": "root-tax",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "tax-"
+   ],
+   "meaning": "arrangement"
+  },
+  {
+   "id": "root-top",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "top-"
+   ],
+   "meaning": "place"
+  },
+  {
+   "id": "root-somat",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "somat-"
+   ],
+   "meaning": "body"
+  },
+  {
+   "id": "root-alg",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "alg-"
+   ],
+   "meaning": "pain"
+  },
+  {
+   "id": "root-chron",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "chron-"
+   ],
+   "meaning": "time"
+  },
+  {
+   "id": "root-esthesi",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "esthesi-"
+   ],
+   "meaning": "sensation"
+  },
+  {
+   "id": "root-phren",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "phren-"
+   ],
+   "meaning": "mind; diaphragm"
+  },
+  {
+   "id": "root-lexi",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "lexi-"
+   ],
+   "meaning": "word, speech"
+  },
+  {
+   "id": "root-genesi",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "genesi-"
+   ],
+   "meaning": "origin"
+  },
+  {
+   "id": "root-symbiosi",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "symbiosi-"
+   ],
+   "meaning": "living together"
+  },
+  {
+   "id": "root-parasitism",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "parasitism-"
+   ],
+   "meaning": "parasitism"
+  },
+  {
+   "id": "root-mutualism",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "mutualism-"
+   ],
+   "meaning": "mutual benefit"
+  },
+  {
+   "id": "root-commensalism",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "commensalism-"
+   ],
+   "meaning": "one benefits, one neutral"
+  },
+  {
+   "id": "root-evolut",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "evolut-"
+   ],
+   "meaning": "gradual change"
+  },
+  {
+   "id": "root-phylogen",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "phylogen-"
+   ],
+   "meaning": "evolutionary history"
+  },
+  {
+   "id": "root-ontogen",
+   "type": "root",
+   "category": "General Biology",
+   "forms": [
+    "ontogen-"
+   ],
+   "meaning": "individual development"
+  },
+  {
+   "id": "root-psych-2",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "psych-"
+   ],
+   "meaning": "mind, mental processes"
+  },
+  {
+   "id": "root-ment",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "ment-"
+   ],
+   "meaning": "mind"
+  },
+  {
+   "id": "root-cogni",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "cogni-"
+   ],
+   "meaning": "cognition"
+  },
+  {
+   "id": "root-affect",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "affect-"
+   ],
+   "meaning": "emotion"
+  },
+  {
+   "id": "root-anxiet",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "anxiet-"
+   ],
+   "meaning": "anxiety"
+  },
+  {
+   "id": "root-depress",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "depress-"
+   ],
+   "meaning": "depression"
+  },
+  {
+   "id": "root-mani",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "mani-"
+   ],
+   "meaning": "mania"
+  },
+  {
+   "id": "root-schizophreni",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "schizophreni-"
+   ],
+   "meaning": "schizophrenia"
+  },
+  {
+   "id": "root-phob",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "phob-"
+   ],
+   "meaning": "irrational fear"
+  },
+  {
+   "id": "root-hallucin",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "hallucin-"
+   ],
+   "meaning": "hallucination"
+  },
+  {
+   "id": "root-delus",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "delus-"
+   ],
+   "meaning": "delusion"
+  },
+  {
+   "id": "root-compuls",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "compuls-"
+   ],
+   "meaning": "compulsion"
+  },
+  {
+   "id": "root-obsess",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "obsess-"
+   ],
+   "meaning": "obsession"
+  },
+  {
+   "id": "root-traumat",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "traumat-"
+   ],
+   "meaning": "trauma"
+  },
+  {
+   "id": "root-dissociat",
+   "type": "root",
+   "category": "Psychiatry & Psychology",
+   "forms": [
+    "dissociat-"
+   ],
+   "meaning": "dissociation"
+  },
+  {
+   "id": "root-radi",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "radi-"
+   ],
+   "meaning": "radiation, ray"
+  },
+  {
+   "id": "root-roentgen",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "roentgen-"
+   ],
+   "meaning": "X-ray (after Wilhelm Röntgen)"
+  },
+  {
+   "id": "root-fluoro",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "fluoro-"
+   ],
+   "meaning": "fluoroscopy"
+  },
+  {
+   "id": "root-sonograph",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "sonograph-"
+   ],
+   "meaning": "ultrasound imaging"
+  },
+  {
+   "id": "root-echograph",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "echograph-"
+   ],
+   "meaning": "echocardiography"
+  },
+  {
+   "id": "root-tomograph",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "tomograph-"
+   ],
+   "meaning": "cross-section imaging"
+  },
+  {
+   "id": "root-scintigraph",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "scintigraph-"
+   ],
+   "meaning": "nuclear imaging"
+  },
+  {
+   "id": "root-contrast",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "contrast-"
+   ],
+   "meaning": "contrast agent"
+  },
+  {
+   "id": "root-isotop",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "isotop-"
+   ],
+   "meaning": "nuclear medicine"
+  },
+  {
+   "id": "root-dosimetr",
+   "type": "root",
+   "category": "Radiology & Imaging",
+   "forms": [
+    "dosimetr-"
+   ],
+   "meaning": "radiation dose measurement"
+  },
+  {
+   "id": "root-laparoscop",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "laparoscop-"
+   ],
+   "meaning": "laparoscopy"
+  },
+  {
+   "id": "root-endoscop",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "endoscop-"
+   ],
+   "meaning": "endoscopy"
+  },
+  {
+   "id": "root-arthroscop",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "arthroscop-"
+   ],
+   "meaning": "joint viewing"
+  },
+  {
+   "id": "root-hemostasis-2",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "hemostasis-"
+   ],
+   "meaning": "stopping bleeding"
+  },
+  {
+   "id": "root-anastomos",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "anastomos-"
+   ],
+   "meaning": "surgical connection"
+  },
+  {
+   "id": "root-prosthes",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "prosthes-"
+   ],
+   "meaning": "artificial replacement"
+  },
+  {
+   "id": "root-transplant",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "transplant-"
+   ],
+   "meaning": "transplantation"
+  },
+  {
+   "id": "root-graft",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "graft-"
+   ],
+   "meaning": "tissue transfer"
+  },
+  {
+   "id": "root-sutur",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "sutur-"
+   ],
+   "meaning": "stitching"
+  },
+  {
+   "id": "root-ligat",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "ligat-"
+   ],
+   "meaning": "tying off"
+  },
+  {
+   "id": "root-cauteriz",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "cauteriz-"
+   ],
+   "meaning": "burning tissue"
+  },
+  {
+   "id": "root-debridement",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "debridement-"
+   ],
+   "meaning": "removal of dead tissue"
+  },
+  {
+   "id": "root-biopsy",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "biopsy-"
+   ],
+   "meaning": "tissue sampling"
+  },
+  {
+   "id": "root-aspirat",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "aspirat-"
+   ],
+   "meaning": "drawing out fluid"
+  },
+  {
+   "id": "root-irrigat",
+   "type": "root",
+   "category": "Surgery",
+   "forms": [
+    "irrigat-"
+   ],
+   "meaning": "washing out"
+  },
+  {
+   "id": "root-temperatur",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "temperatur-"
+   ],
+   "meaning": "temperature"
+  },
+  {
+   "id": "root-pressur",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "pressur-"
+   ],
+   "meaning": "pressure"
+  },
+  {
+   "id": "root-auscult",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "auscult-"
+   ],
+   "meaning": "listening"
+  },
+  {
+   "id": "root-percuss",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "percuss-"
+   ],
+   "meaning": "tapping"
+  },
+  {
+   "id": "root-palp",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "palp-"
+   ],
+   "meaning": "feeling"
+  },
+  {
+   "id": "root-inspect",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "inspect-"
+   ],
+   "meaning": "visual examination"
+  },
+  {
+   "id": "root-diagnost",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "diagnost-"
+   ],
+   "meaning": "diagnosis"
+  },
+  {
+   "id": "root-prognos",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "prognos-"
+   ],
+   "meaning": "predicted outcome"
+  },
+  {
+   "id": "root-symptom",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "symptom-"
+   ],
+   "meaning": "subjective complaint"
+  },
+  {
+   "id": "root-sign",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "sign-"
+   ],
+   "meaning": "objective finding"
+  },
+  {
+   "id": "root-syndrom",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "syndrom-"
+   ],
+   "meaning": "cluster of symptoms"
+  },
+  {
+   "id": "root-etiol",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "etiol-"
+   ],
+   "meaning": "cause of disease"
+  },
+  {
+   "id": "root-epidemiol",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "epidemiol-"
+   ],
+   "meaning": "disease distribution"
+  },
+  {
+   "id": "root-inciden",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "inciden-"
+   ],
+   "meaning": "new case rate"
+  },
+  {
+   "id": "root-prevalen",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "prevalen-"
+   ],
+   "meaning": "existing case rate"
+  },
+  {
+   "id": "root-mortalit",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "mortalit-"
+   ],
+   "meaning": "death rate"
+  },
+  {
+   "id": "root-morbidit",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "morbidit-"
+   ],
+   "meaning": "disease rate"
+  },
+  {
+   "id": "root-prophylax",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "prophylax-"
+   ],
+   "meaning": "prevention"
+  },
+  {
+   "id": "root-rehabilitat",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "rehabilitat-"
+   ],
+   "meaning": "rehabilitation"
+  },
+  {
+   "id": "root-palliativ",
+   "type": "root",
+   "category": "Clinical Medicine",
+   "forms": [
+    "palliativ-"
+   ],
+   "meaning": "symptom relief"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "description": "Rules the translator checks when it splits a word into components.",
+ "vowels": "aeiou",
+ "maxComponentLength": 14,
+ "structure": {
+  "minRoots": 1,
+  "maxPrefixes": 1,
+  "maxSuffixes": 1,
+  "prefixMustBeFirst": true,
+  "suffixMustBeLast": true
+ },
+ "combiningVowel": {
+  "rootToRoot": true,
+  "rootToConsonantSuffix": true,
+  "maxPerJoint": 1
+ },
+ "messages": {
+  "noRoot": "Word must contain at least one root",
+  "manyPrefixes": "Only one prefix is allowed",
+  "manySuffixes": "Only one suffix is allowed",
+  "prefixFirst": "Prefix must be the first component",
+  "suffixLast": "Suffix must be the last component",
+  "needVowelRootRoot": "Root-to-root connection requires exactly one combining vowel",
+  "needVowelRootSuffix": "Root-to-suffix connection requires exactly one combining vowel",
+  "extraVowels": "More than one combining vowel found between components",
+  "unrecognized": "Unrecognized character(s)"
+ }
+}

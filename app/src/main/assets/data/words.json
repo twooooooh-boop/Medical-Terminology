@@ -1,0 +1,3758 @@
+{
+ "schema": 1,
+ "description": "Medical words and their meanings.",
+ "entries": [
+  {
+   "id": "root-chordata",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Chordata",
+   "meaning": "animal phylum with spinal cord"
+  },
+  {
+   "id": "root-urochordata",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Urochordata",
+   "meaning": "tunicates / sea squirts group"
+  },
+  {
+   "id": "root-porifera",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Porifera",
+   "meaning": "sponges phylum"
+  },
+  {
+   "id": "root-annelida",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Annelida",
+   "meaning": "segmented worms"
+  },
+  {
+   "id": "root-arthropoda",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Arthropoda",
+   "meaning": "jointed-legged animals"
+  },
+  {
+   "id": "root-mollusca",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Mollusca",
+   "meaning": "soft-bodied animals"
+  },
+  {
+   "id": "root-echinodermata",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Echinodermata",
+   "meaning": "spiny-skinned marine animals"
+  },
+  {
+   "id": "root-cnidaria",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Cnidaria",
+   "meaning": "stinging aquatic animals"
+  },
+  {
+   "id": "root-nematoda",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Nematoda",
+   "meaning": "roundworms"
+  },
+  {
+   "id": "root-platyhelminthes",
+   "kind": "root",
+   "category": "Biology",
+   "term": "Platyhelminthes",
+   "meaning": "flatworms"
+  },
+  {
+   "id": "derived-anemia",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "anemia",
+   "meaning": "blood condition: low healthy red blood cells"
+  },
+  {
+   "id": "derived-leukemia",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "leukemia",
+   "meaning": "white blood cell cancer (blood disorder)"
+  },
+  {
+   "id": "derived-hematuria",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "hematuria",
+   "meaning": "blood in urine condition"
+  },
+  {
+   "id": "derived-hematoma",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "hematoma",
+   "meaning": "blood clot-based swelling"
+  },
+  {
+   "id": "derived-hyperemia",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "hyperemia",
+   "meaning": "excess blood in tissues"
+  },
+  {
+   "id": "derived-hypoemia",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "hypoemia",
+   "meaning": "low blood volume condition"
+  },
+  {
+   "id": "derived-coagulopathy",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "coagulopathy",
+   "meaning": "blood clotting disorder"
+  },
+  {
+   "id": "derived-thrombosis",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "thrombosis",
+   "meaning": "abnormal clot formation in vessels"
+  },
+  {
+   "id": "derived-bacteremia",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "bacteremia",
+   "meaning": "bacteria in bloodstream condition"
+  },
+  {
+   "id": "derived-plasmapheresis",
+   "kind": "derived",
+   "category": "Blood",
+   "term": "plasmapheresis",
+   "meaning": "blood plasma removal process"
+  },
+  {
+   "id": "derived-tachycardia",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "tachycardia",
+   "meaning": "fast heart rate condition"
+  },
+  {
+   "id": "derived-bradycardia",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "bradycardia",
+   "meaning": "slow heart rate condition"
+  },
+  {
+   "id": "derived-cardiology",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "cardiology",
+   "meaning": "study of heart"
+  },
+  {
+   "id": "derived-cardiologist",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "cardiologist",
+   "meaning": "heart specialist physician"
+  },
+  {
+   "id": "derived-angioplasty",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "angioplasty",
+   "meaning": "blood vessel reconstruction procedure"
+  },
+  {
+   "id": "derived-phlebitis",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "phlebitis",
+   "meaning": "vein inflammation"
+  },
+  {
+   "id": "derived-arteritis",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "arteritis",
+   "meaning": "artery inflammation"
+  },
+  {
+   "id": "derived-vasospasm",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "vasospasm",
+   "meaning": "blood vessel spasm"
+  },
+  {
+   "id": "derived-pericarditis",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "pericarditis",
+   "meaning": "heart outer membrane inflammation"
+  },
+  {
+   "id": "derived-cardiomegaly",
+   "kind": "derived",
+   "category": "Heart & Vessels",
+   "term": "cardiomegaly",
+   "meaning": "enlarged heart condition"
+  },
+  {
+   "id": "derived-rhinitis",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "rhinitis",
+   "meaning": "nose inflammation"
+  },
+  {
+   "id": "derived-laryngitis",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "laryngitis",
+   "meaning": "larynx inflammation"
+  },
+  {
+   "id": "derived-tracheitis",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "tracheitis",
+   "meaning": "trachea inflammation"
+  },
+  {
+   "id": "derived-bronchitis",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "bronchitis",
+   "meaning": "bronchial inflammation"
+  },
+  {
+   "id": "derived-pneumonia",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "pneumonia",
+   "meaning": "lung infection/inflammation"
+  },
+  {
+   "id": "derived-pulmonology",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "pulmonology",
+   "meaning": "lung study field"
+  },
+  {
+   "id": "derived-pneumothorax",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "pneumothorax",
+   "meaning": "air in chest cavity"
+  },
+  {
+   "id": "derived-rhinoplasty",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "rhinoplasty",
+   "meaning": "nose reconstruction surgery"
+  },
+  {
+   "id": "derived-laryngectomy",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "laryngectomy",
+   "meaning": "larynx removal surgery"
+  },
+  {
+   "id": "derived-bronchiectasis",
+   "kind": "derived",
+   "category": "Respiratory",
+   "term": "bronchiectasis",
+   "meaning": "abnormal bronchial dilation condition"
+  },
+  {
+   "id": "derived-gastritis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "gastritis",
+   "meaning": "stomach inflammation"
+  },
+  {
+   "id": "derived-enteritis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "enteritis",
+   "meaning": "intestine inflammation"
+  },
+  {
+   "id": "derived-hepatitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "hepatitis",
+   "meaning": "liver inflammation"
+  },
+  {
+   "id": "derived-pancreatitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "pancreatitis",
+   "meaning": "pancreas inflammation"
+  },
+  {
+   "id": "derived-cholangitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "cholangitis",
+   "meaning": "bile duct inflammation"
+  },
+  {
+   "id": "derived-proctitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "proctitis",
+   "meaning": "rectum inflammation"
+  },
+  {
+   "id": "derived-glossitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "glossitis",
+   "meaning": "tongue inflammation"
+  },
+  {
+   "id": "derived-odontitis",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "odontitis",
+   "meaning": "tooth inflammation condition"
+  },
+  {
+   "id": "derived-gastroenterology",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "gastroenterology",
+   "meaning": "study of digestive system"
+  },
+  {
+   "id": "derived-hepatectomy",
+   "kind": "derived",
+   "category": "Digestive",
+   "term": "hepatectomy",
+   "meaning": "liver removal surgery"
+  },
+  {
+   "id": "derived-nephritis",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "nephritis",
+   "meaning": "kidney inflammation"
+  },
+  {
+   "id": "derived-cystitis",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "cystitis",
+   "meaning": "bladder inflammation"
+  },
+  {
+   "id": "derived-urethritis",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "urethritis",
+   "meaning": "urethra inflammation"
+  },
+  {
+   "id": "derived-ureteritis",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "ureteritis",
+   "meaning": "ureter inflammation"
+  },
+  {
+   "id": "derived-nephrology",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "nephrology",
+   "meaning": "kidney study field"
+  },
+  {
+   "id": "derived-nephrectomy",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "nephrectomy",
+   "meaning": "kidney removal surgery"
+  },
+  {
+   "id": "derived-cystoscopy",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "cystoscopy",
+   "meaning": "bladder visual examination"
+  },
+  {
+   "id": "derived-urolithiasis",
+   "kind": "derived",
+   "category": "Urinary",
+   "term": "urolithiasis",
+   "meaning": "urinary stone condition"
+  },
+  {
+   "id": "derived-neuritis",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "neuritis",
+   "meaning": "nerve inflammation"
+  },
+  {
+   "id": "derived-encephalitis",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "encephalitis",
+   "meaning": "brain inflammation"
+  },
+  {
+   "id": "derived-encephalopathy",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "encephalopathy",
+   "meaning": "brain disease condition"
+  },
+  {
+   "id": "derived-myelitis",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "myelitis",
+   "meaning": "spinal cord inflammation"
+  },
+  {
+   "id": "derived-psychosis",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "psychosis",
+   "meaning": "mind disorder condition"
+  },
+  {
+   "id": "derived-neurogenesis",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "neurogenesis",
+   "meaning": "nerve formation"
+  },
+  {
+   "id": "derived-neurology",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "neurology",
+   "meaning": "nervous system study"
+  },
+  {
+   "id": "derived-encephalogram",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "encephalogram",
+   "meaning": "brain recording"
+  },
+  {
+   "id": "derived-cerebrospinal",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "cerebrospinal",
+   "meaning": "brain-spine related fluid/system"
+  },
+  {
+   "id": "derived-myelopathy",
+   "kind": "derived",
+   "category": "Nervous System",
+   "term": "myelopathy",
+   "meaning": "spinal cord disease"
+  },
+  {
+   "id": "derived-arthritis",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "arthritis",
+   "meaning": "joint inflammation"
+  },
+  {
+   "id": "derived-osteitis",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "osteitis",
+   "meaning": "bone inflammation"
+  },
+  {
+   "id": "derived-chondritis",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "chondritis",
+   "meaning": "cartilage inflammation"
+  },
+  {
+   "id": "derived-myalgia",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "myalgia",
+   "meaning": "muscle pain"
+  },
+  {
+   "id": "derived-osteology",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "osteology",
+   "meaning": "bone study"
+  },
+  {
+   "id": "derived-orthopedics",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "orthopedics",
+   "meaning": "bone treatment field"
+  },
+  {
+   "id": "derived-arthroplasty",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "arthroplasty",
+   "meaning": "joint reconstruction surgery"
+  },
+  {
+   "id": "derived-myectomy",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "myectomy",
+   "meaning": "muscle removal surgery"
+  },
+  {
+   "id": "derived-osteoporosis",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "osteoporosis",
+   "meaning": "bone weakening condition"
+  },
+  {
+   "id": "derived-osteonecrosis",
+   "kind": "derived",
+   "category": "Muscles & Bones",
+   "term": "osteonecrosis",
+   "meaning": "bone tissue death condition"
+  },
+  {
+   "id": "derived-dermatitis",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "dermatitis",
+   "meaning": "skin inflammation"
+  },
+  {
+   "id": "derived-trichosis",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "trichosis",
+   "meaning": "hair condition disorder"
+  },
+  {
+   "id": "derived-onychitis",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "onychitis",
+   "meaning": "nail inflammation"
+  },
+  {
+   "id": "derived-dermatology",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "dermatology",
+   "meaning": "skin study field"
+  },
+  {
+   "id": "derived-dermoplasty",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "dermoplasty",
+   "meaning": "skin reconstruction surgery"
+  },
+  {
+   "id": "derived-hypertrichosis",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "hypertrichosis",
+   "meaning": "excess hair growth condition"
+  },
+  {
+   "id": "derived-xeroderma",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "xeroderma",
+   "meaning": "dry skin condition"
+  },
+  {
+   "id": "derived-melanoderma",
+   "kind": "derived",
+   "category": "Skin",
+   "term": "melanoderma",
+   "meaning": "dark skin pigmentation condition"
+  },
+  {
+   "id": "derived-orchitis",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "orchitis",
+   "meaning": "testis inflammation"
+  },
+  {
+   "id": "derived-oophoritis",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "oophoritis",
+   "meaning": "ovary inflammation"
+  },
+  {
+   "id": "derived-hysterectomy",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "hysterectomy",
+   "meaning": "uterus removal surgery"
+  },
+  {
+   "id": "derived-mastectomy",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "mastectomy",
+   "meaning": "breast removal surgery"
+  },
+  {
+   "id": "derived-gonaditis",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "gonaditis",
+   "meaning": "sex gland inflammation"
+  },
+  {
+   "id": "derived-andrology",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "andrology",
+   "meaning": "male reproductive study"
+  },
+  {
+   "id": "derived-gynecology",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "gynecology",
+   "meaning": "female reproductive study"
+  },
+  {
+   "id": "derived-sterility",
+   "kind": "derived",
+   "category": "Reproduction",
+   "term": "sterility",
+   "meaning": "infertility condition"
+  },
+  {
+   "id": "derived-ophthalmitis",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "ophthalmitis",
+   "meaning": "eye inflammation"
+  },
+  {
+   "id": "derived-otitis",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "otitis",
+   "meaning": "ear inflammation"
+  },
+  {
+   "id": "derived-acoustics",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "acoustics",
+   "meaning": "hearing science"
+  },
+  {
+   "id": "derived-ophthalmology",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "ophthalmology",
+   "meaning": "eye study field"
+  },
+  {
+   "id": "derived-otoplasty",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "otoplasty",
+   "meaning": "ear reconstruction surgery"
+  },
+  {
+   "id": "derived-photophobia",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "photophobia",
+   "meaning": "light sensitivity condition"
+  },
+  {
+   "id": "derived-cyanopsia",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "cyanopsia",
+   "meaning": "blue-tinged vision condition"
+  },
+  {
+   "id": "derived-anosmia",
+   "kind": "derived",
+   "category": "Senses",
+   "term": "anosmia",
+   "meaning": "loss of smell condition"
+  },
+  {
+   "id": "derived-mycosis",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "mycosis",
+   "meaning": "fungal disease condition"
+  },
+  {
+   "id": "derived-virosis",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "virosis",
+   "meaning": "viral disease condition"
+  },
+  {
+   "id": "derived-helminthiasis",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "helminthiasis",
+   "meaning": "worm infection condition"
+  },
+  {
+   "id": "derived-bacteriology",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "bacteriology",
+   "meaning": "bacteria study"
+  },
+  {
+   "id": "derived-parasitology",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "parasitology",
+   "meaning": "parasite study"
+  },
+  {
+   "id": "derived-mycologist",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "mycologist",
+   "meaning": "fungus specialist"
+  },
+  {
+   "id": "derived-septicaemia",
+   "kind": "derived",
+   "category": "Microbiology",
+   "term": "septicaemia",
+   "meaning": "blood infection condition"
+  },
+  {
+   "id": "derived-embryogenesis",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "embryogenesis",
+   "meaning": "embryo formation process"
+  },
+  {
+   "id": "derived-zygenesis",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "zygenesis",
+   "meaning": "joined formation process"
+  },
+  {
+   "id": "derived-morphogenesis",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "morphogenesis",
+   "meaning": "form development process"
+  },
+  {
+   "id": "derived-blastogenesis",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "blastogenesis",
+   "meaning": "early development formation"
+  },
+  {
+   "id": "derived-fetopathy",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "fetopathy",
+   "meaning": "fetal disease condition"
+  },
+  {
+   "id": "derived-organogenesis",
+   "kind": "derived",
+   "category": "Embryology",
+   "term": "organogenesis",
+   "meaning": "organ formation process"
+  },
+  {
+   "id": "derived-melanosis",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "melanosis",
+   "meaning": "black pigmentation condition"
+  },
+  {
+   "id": "derived-chlorosis",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "chlorosis",
+   "meaning": "greenish/pale condition"
+  },
+  {
+   "id": "derived-xanthosis",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "xanthosis",
+   "meaning": "yellow discoloration condition"
+  },
+  {
+   "id": "derived-cyanosis",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "cyanosis",
+   "meaning": "blue discoloration due to oxygen lack"
+  },
+  {
+   "id": "derived-erythema",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "erythema",
+   "meaning": "skin redness condition"
+  },
+  {
+   "id": "derived-spherocytosis",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "spherocytosis",
+   "meaning": "spherical red blood cell condition"
+  },
+  {
+   "id": "derived-dendrochronology",
+   "kind": "derived",
+   "category": "Color & Shape",
+   "term": "dendrochronology",
+   "meaning": "tree-ring time study (extended form using dendr- root)"
+  },
+  {
+   "id": "derived-pathology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "pathology",
+   "meaning": "study of disease"
+  },
+  {
+   "id": "derived-etiology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "etiology",
+   "meaning": "study of causes (of disease)"
+  },
+  {
+   "id": "derived-diagnosis",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "diagnosis",
+   "meaning": "identification of disease"
+  },
+  {
+   "id": "derived-prognosis",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "prognosis",
+   "meaning": "forecast of disease outcome"
+  },
+  {
+   "id": "derived-therapy",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "therapy",
+   "meaning": "treatment of disease"
+  },
+  {
+   "id": "derived-prophylaxis",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "prophylaxis",
+   "meaning": "prevention of disease"
+  },
+  {
+   "id": "derived-epidemiology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "epidemiology",
+   "meaning": "study of disease patterns in populations"
+  },
+  {
+   "id": "derived-toxicology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "toxicology",
+   "meaning": "study of poisons"
+  },
+  {
+   "id": "derived-pharmacology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "pharmacology",
+   "meaning": "study of drugs"
+  },
+  {
+   "id": "derived-immunology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "immunology",
+   "meaning": "study of immune system"
+  },
+  {
+   "id": "derived-histology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "histology",
+   "meaning": "study of tissues"
+  },
+  {
+   "id": "derived-cytology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "cytology",
+   "meaning": "study of cells"
+  },
+  {
+   "id": "derived-physiology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "physiology",
+   "meaning": "study of body function"
+  },
+  {
+   "id": "derived-anatomy",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "anatomy",
+   "meaning": "study of body structure"
+  },
+  {
+   "id": "derived-geriatrics",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "geriatrics",
+   "meaning": "medicine for elderly"
+  },
+  {
+   "id": "derived-pediatrics",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "pediatrics",
+   "meaning": "medicine for children"
+  },
+  {
+   "id": "derived-obstetrics",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "obstetrics",
+   "meaning": "childbirth and pregnancy care"
+  },
+  {
+   "id": "derived-oncology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "oncology",
+   "meaning": "study of cancer"
+  },
+  {
+   "id": "derived-radiology",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "radiology",
+   "meaning": "use of imaging for diagnosis/treatment"
+  },
+  {
+   "id": "derived-surgery",
+   "kind": "derived",
+   "category": "General Medical",
+   "term": "surgery",
+   "meaning": "operative treatment"
+  },
+  {
+   "id": "derived-fever",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "fever",
+   "meaning": "elevated body temperature"
+  },
+  {
+   "id": "derived-pain",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "pain",
+   "meaning": "unpleasant sensory/emotional experience"
+  },
+  {
+   "id": "derived-edema",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "edema",
+   "meaning": "swelling due to fluid retention"
+  },
+  {
+   "id": "derived-erythema-2",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "erythema",
+   "meaning": "redness of skin"
+  },
+  {
+   "id": "derived-jaundice",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "jaundice",
+   "meaning": "yellowing of skin/eyes"
+  },
+  {
+   "id": "derived-cyanosis-2",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "cyanosis",
+   "meaning": "bluish discoloration of skin"
+  },
+  {
+   "id": "derived-nausea",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "nausea",
+   "meaning": "feeling of sickness with urge to vomit"
+  },
+  {
+   "id": "derived-vomiting",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "vomiting",
+   "meaning": "expulsion of stomach contents"
+  },
+  {
+   "id": "derived-diarrhea",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "diarrhea",
+   "meaning": "frequent loose watery stools"
+  },
+  {
+   "id": "derived-constipation",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "constipation",
+   "meaning": "difficulty in passing stools"
+  },
+  {
+   "id": "derived-cough",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "cough",
+   "meaning": "sudden forceful expulsion of air"
+  },
+  {
+   "id": "derived-dyspnea",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "dyspnea",
+   "meaning": "difficulty breathing"
+  },
+  {
+   "id": "derived-fatigue",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "fatigue",
+   "meaning": "extreme tiredness"
+  },
+  {
+   "id": "derived-malaise",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "malaise",
+   "meaning": "general feeling of discomfort/illness"
+  },
+  {
+   "id": "derived-vertigo",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "vertigo",
+   "meaning": "sensation of spinning or dizziness"
+  },
+  {
+   "id": "derived-syncope",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "syncope",
+   "meaning": "temporary loss of consciousness (fainting)"
+  },
+  {
+   "id": "derived-tremor",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "tremor",
+   "meaning": "involuntary rhythmic muscle contraction"
+  },
+  {
+   "id": "derived-convulsion",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "convulsion",
+   "meaning": "sudden violent irregular movement of limb/body"
+  },
+  {
+   "id": "derived-paresthesia",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "paresthesia",
+   "meaning": "abnormal sensation (tingling, numbness)"
+  },
+  {
+   "id": "derived-tinnitus",
+   "kind": "derived",
+   "category": "Symptoms & Signs",
+   "term": "tinnitus",
+   "meaning": "ringing or buzzing in the ears"
+  },
+  {
+   "id": "derived-biopsy",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "biopsy",
+   "meaning": "tissue sample removal for examination"
+  },
+  {
+   "id": "derived-endoscopy",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "endoscopy",
+   "meaning": "internal organ examination with scope"
+  },
+  {
+   "id": "derived-colonoscopy",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "colonoscopy",
+   "meaning": "colon examination with scope"
+  },
+  {
+   "id": "derived-gastroscopy",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "gastroscopy",
+   "meaning": "stomach examination with scope"
+  },
+  {
+   "id": "derived-radiography",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "radiography",
+   "meaning": "imaging using X-rays"
+  },
+  {
+   "id": "derived-ultrasonography",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "ultrasonography",
+   "meaning": "imaging using sound waves"
+  },
+  {
+   "id": "derived-electrocardiogram-ecg-ekg",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "electrocardiogram (ECG/EKG)",
+   "meaning": "heart electrical activity recording"
+  },
+  {
+   "id": "derived-electroencephalogram-eeg",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "electroencephalogram (EEG)",
+   "meaning": "brain electrical activity recording"
+  },
+  {
+   "id": "derived-magnetic-resonance-imaging-mri",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "magnetic resonance imaging (MRI)",
+   "meaning": "detailed imaging using magnetic fields"
+  },
+  {
+   "id": "derived-computed-tomography-ct-scan",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "computed tomography (CT) scan",
+   "meaning": "detailed imaging using X-rays from multiple angles"
+  },
+  {
+   "id": "derived-urinalysis",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "urinalysis",
+   "meaning": "urine analysis"
+  },
+  {
+   "id": "derived-blood-count",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "blood count",
+   "meaning": "enumeration of blood cells"
+  },
+  {
+   "id": "derived-venipuncture",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "venipuncture",
+   "meaning": "puncture of a vein for blood sampling"
+  },
+  {
+   "id": "derived-catheterization",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "catheterization",
+   "meaning": "insertion of a tube into a body cavity/vessel"
+  },
+  {
+   "id": "derived-dialysis",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "dialysis",
+   "meaning": "artificial filtering of blood"
+  },
+  {
+   "id": "derived-resuscitation",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "resuscitation",
+   "meaning": "restoration of consciousness or life"
+  },
+  {
+   "id": "derived-vaccination",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "vaccination",
+   "meaning": "administration of vaccine to stimulate immunity"
+  },
+  {
+   "id": "derived-acupuncture",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "acupuncture",
+   "meaning": "traditional Chinese medicine with needles"
+  },
+  {
+   "id": "derived-chiropractic",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "chiropractic",
+   "meaning": "spinal manipulation for health"
+  },
+  {
+   "id": "derived-physiotherapy",
+   "kind": "derived",
+   "category": "Procedures & Tests",
+   "term": "physiotherapy",
+   "meaning": "physical therapy for rehabilitation"
+  },
+  {
+   "id": "derived-epidermis",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "epidermis",
+   "meaning": "outermost layer of skin"
+  },
+  {
+   "id": "derived-dermis",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "dermis",
+   "meaning": "layer of skin beneath epidermis"
+  },
+  {
+   "id": "derived-subcutaneous",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "subcutaneous",
+   "meaning": "beneath the skin"
+  },
+  {
+   "id": "derived-neuron",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "neuron",
+   "meaning": "nerve cell"
+  },
+  {
+   "id": "derived-synapse",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "synapse",
+   "meaning": "junction between two nerve cells"
+  },
+  {
+   "id": "derived-ventricle",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "ventricle",
+   "meaning": "heart or brain chamber"
+  },
+  {
+   "id": "derived-atrium",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "atrium",
+   "meaning": "upper heart chamber"
+  },
+  {
+   "id": "derived-artery",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "artery",
+   "meaning": "blood vessel carrying blood away from heart"
+  },
+  {
+   "id": "derived-vein",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "vein",
+   "meaning": "blood vessel carrying blood towards heart"
+  },
+  {
+   "id": "derived-capillary",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "capillary",
+   "meaning": "smallest blood vessel"
+  },
+  {
+   "id": "derived-trachea",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "trachea",
+   "meaning": "windpipe"
+  },
+  {
+   "id": "derived-bronchus",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "bronchus",
+   "meaning": "airway leading into lungs"
+  },
+  {
+   "id": "derived-alveoli",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "alveoli",
+   "meaning": "air sacs in lungs"
+  },
+  {
+   "id": "derived-esophagus",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "esophagus",
+   "meaning": "food pipe"
+  },
+  {
+   "id": "derived-stomach",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "stomach",
+   "meaning": "organ for digestion"
+  },
+  {
+   "id": "derived-intestine",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "intestine",
+   "meaning": "part of digestive tract"
+  },
+  {
+   "id": "derived-liver",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "liver",
+   "meaning": "organ for detoxification and metabolism"
+  },
+  {
+   "id": "derived-pancreas",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "pancreas",
+   "meaning": "organ producing digestive enzymes and hormones"
+  },
+  {
+   "id": "derived-kidney",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "kidney",
+   "meaning": "organ for filtering blood and producing urine"
+  },
+  {
+   "id": "derived-bladder",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "bladder",
+   "meaning": "organ for storing urine"
+  },
+  {
+   "id": "derived-urethra",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "urethra",
+   "meaning": "tube carrying urine out of body"
+  },
+  {
+   "id": "derived-ureter",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "ureter",
+   "meaning": "tube carrying urine from kidney to bladder"
+  },
+  {
+   "id": "derived-femur",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "femur",
+   "meaning": "thigh bone"
+  },
+  {
+   "id": "derived-tibia",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "tibia",
+   "meaning": "shin bone"
+  },
+  {
+   "id": "derived-fibula",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "fibula",
+   "meaning": "calf bone"
+  },
+  {
+   "id": "derived-humerus",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "humerus",
+   "meaning": "upper arm bone"
+  },
+  {
+   "id": "derived-radius",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "radius",
+   "meaning": "forearm bone (thumb side)"
+  },
+  {
+   "id": "derived-ulna",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "ulna",
+   "meaning": "forearm bone (pinky side)"
+  },
+  {
+   "id": "derived-clavicle",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "clavicle",
+   "meaning": "collarbone"
+  },
+  {
+   "id": "derived-scapula",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "scapula",
+   "meaning": "shoulder blade"
+  },
+  {
+   "id": "derived-vertebra",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "vertebra",
+   "meaning": "bone of the spinal column"
+  },
+  {
+   "id": "derived-cranium",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "cranium",
+   "meaning": "skull"
+  },
+  {
+   "id": "derived-sternum",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "sternum",
+   "meaning": "breastbone"
+  },
+  {
+   "id": "derived-ribs",
+   "kind": "derived",
+   "category": "Anatomy",
+   "term": "ribs",
+   "meaning": "bones protecting chest organs"
+  },
+  {
+   "id": "derived-inflammation",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "inflammation",
+   "meaning": "body's response to injury or infection"
+  },
+  {
+   "id": "derived-infection",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "infection",
+   "meaning": "invasion by pathogenic microorganisms"
+  },
+  {
+   "id": "derived-tumor",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "tumor",
+   "meaning": "abnormal growth of tissue"
+  },
+  {
+   "id": "derived-benign",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "benign",
+   "meaning": "not cancerous"
+  },
+  {
+   "id": "derived-malignant",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "malignant",
+   "meaning": "cancerous"
+  },
+  {
+   "id": "derived-metastasis",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "metastasis",
+   "meaning": "spread of cancer cells"
+  },
+  {
+   "id": "derived-atrophy",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "atrophy",
+   "meaning": "wasting away of body tissue or organ"
+  },
+  {
+   "id": "derived-hypertrophy",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "hypertrophy",
+   "meaning": "enlargement of an organ or tissue"
+  },
+  {
+   "id": "derived-necrosis",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "necrosis",
+   "meaning": "death of body tissue"
+  },
+  {
+   "id": "derived-gangrene",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "gangrene",
+   "meaning": "localized tissue death due to lack of blood supply"
+  },
+  {
+   "id": "derived-ischemia",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "ischemia",
+   "meaning": "inadequate blood supply to an organ or part of the body"
+  },
+  {
+   "id": "derived-infarction",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "infarction",
+   "meaning": "tissue death due to obstruction of blood supply"
+  },
+  {
+   "id": "derived-embolism",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "embolism",
+   "meaning": "sudden blocking of an artery by a clot or other obstruction"
+  },
+  {
+   "id": "derived-thrombosis-2",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "thrombosis",
+   "meaning": "local coagulation or clotting of the blood in a part of the circulatory system"
+  },
+  {
+   "id": "derived-hemorrhage",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "hemorrhage",
+   "meaning": "escape of blood from a ruptured blood vessel"
+  },
+  {
+   "id": "derived-edema-2",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "edema",
+   "meaning": "swelling caused by excess fluid trapped in your body's tissues"
+  },
+  {
+   "id": "derived-ulcer",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "ulcer",
+   "meaning": "open sore on an external or internal surface of the body"
+  },
+  {
+   "id": "derived-fistula",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "fistula",
+   "meaning": "abnormal connection between two hollow spaces"
+  },
+  {
+   "id": "derived-stenosis",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "stenosis",
+   "meaning": "abnormal narrowing in a blood vessel or other tubular organ"
+  },
+  {
+   "id": "derived-sclerosis",
+   "kind": "derived",
+   "category": "Pathology",
+   "term": "sclerosis",
+   "meaning": "abnormal hardening of body tissue"
+  },
+  {
+   "id": "derived-analgesic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "analgesic",
+   "meaning": "pain reliever"
+  },
+  {
+   "id": "derived-antibiotic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antibiotic",
+   "meaning": "drug inhibiting growth of microorganisms"
+  },
+  {
+   "id": "derived-antiviral",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antiviral",
+   "meaning": "drug effective against viruses"
+  },
+  {
+   "id": "derived-antifungal",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antifungal",
+   "meaning": "drug effective against fungi"
+  },
+  {
+   "id": "derived-anti-inflammatory",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "anti-inflammatory",
+   "meaning": "drug reducing inflammation"
+  },
+  {
+   "id": "derived-antipyretic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antipyretic",
+   "meaning": "drug reducing fever"
+  },
+  {
+   "id": "derived-antidepressant",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antidepressant",
+   "meaning": "drug for treating depression"
+  },
+  {
+   "id": "derived-antipsychotic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antipsychotic",
+   "meaning": "drug for treating psychosis"
+  },
+  {
+   "id": "derived-anxiolytic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "anxiolytic",
+   "meaning": "drug for reducing anxiety"
+  },
+  {
+   "id": "derived-sedative",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "sedative",
+   "meaning": "drug inducing calm or sleep"
+  },
+  {
+   "id": "derived-hypnotic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "hypnotic",
+   "meaning": "drug inducing sleep"
+  },
+  {
+   "id": "derived-stimulant",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "stimulant",
+   "meaning": "drug increasing activity"
+  },
+  {
+   "id": "derived-diuretic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "diuretic",
+   "meaning": "drug increasing urine excretion"
+  },
+  {
+   "id": "derived-vasoconstrictor",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "vasoconstrictor",
+   "meaning": "drug narrowing blood vessels"
+  },
+  {
+   "id": "derived-vasodilator",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "vasodilator",
+   "meaning": "drug widening blood vessels"
+  },
+  {
+   "id": "derived-anticoagulant",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "anticoagulant",
+   "meaning": "drug preventing blood clotting"
+  },
+  {
+   "id": "derived-thrombolytic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "thrombolytic",
+   "meaning": "drug dissolving blood clots"
+  },
+  {
+   "id": "derived-antihypertensive",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antihypertensive",
+   "meaning": "drug lowering blood pressure"
+  },
+  {
+   "id": "derived-antidiabetic",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "antidiabetic",
+   "meaning": "drug for treating diabetes"
+  },
+  {
+   "id": "derived-bronchodilator",
+   "kind": "derived",
+   "category": "Pharmacology",
+   "term": "bronchodilator",
+   "meaning": "drug widening bronchi"
+  },
+  {
+   "id": "derived-anesthesiology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "anesthesiology",
+   "meaning": "study of anesthesia"
+  },
+  {
+   "id": "derived-dermatology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "dermatology",
+   "meaning": "study of skin"
+  },
+  {
+   "id": "derived-endocrinology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "endocrinology",
+   "meaning": "study of hormones"
+  },
+  {
+   "id": "derived-gastroenterology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "gastroenterology",
+   "meaning": "study of digestive system"
+  },
+  {
+   "id": "derived-hematology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "hematology",
+   "meaning": "study of blood"
+  },
+  {
+   "id": "derived-nephrology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "nephrology",
+   "meaning": "study of kidneys"
+  },
+  {
+   "id": "derived-neurology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "neurology",
+   "meaning": "study of nervous system"
+  },
+  {
+   "id": "derived-oncology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "oncology",
+   "meaning": "study of cancer"
+  },
+  {
+   "id": "derived-ophthalmology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "ophthalmology",
+   "meaning": "study of eyes"
+  },
+  {
+   "id": "derived-orthopedics-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "orthopedics",
+   "meaning": "study of musculoskeletal system"
+  },
+  {
+   "id": "derived-otolaryngology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "otolaryngology",
+   "meaning": "study of ear, nose, throat"
+  },
+  {
+   "id": "derived-pathology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "pathology",
+   "meaning": "study of disease"
+  },
+  {
+   "id": "derived-pediatrics-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "pediatrics",
+   "meaning": "study of children's health"
+  },
+  {
+   "id": "derived-psychiatry",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "psychiatry",
+   "meaning": "study of mental disorders"
+  },
+  {
+   "id": "derived-pulmonology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "pulmonology",
+   "meaning": "study of lungs"
+  },
+  {
+   "id": "derived-radiology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "radiology",
+   "meaning": "study of medical imaging"
+  },
+  {
+   "id": "derived-rheumatology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "rheumatology",
+   "meaning": "study of joints and connective tissue"
+  },
+  {
+   "id": "derived-urology",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "urology",
+   "meaning": "study of urinary system"
+  },
+  {
+   "id": "derived-cardiology-2",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "cardiology",
+   "meaning": "study of heart"
+  },
+  {
+   "id": "derived-general-surgery",
+   "kind": "derived",
+   "category": "Specialties",
+   "term": "general surgery",
+   "meaning": "general operative medicine"
+  },
+  {
+   "id": "derived-stethoscope",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "stethoscope",
+   "meaning": "instrument for listening to internal sounds"
+  },
+  {
+   "id": "derived-sphygmomanometer",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "sphygmomanometer",
+   "meaning": "instrument for measuring blood pressure"
+  },
+  {
+   "id": "derived-thermometer",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "thermometer",
+   "meaning": "instrument for measuring temperature"
+  },
+  {
+   "id": "derived-syringe",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "syringe",
+   "meaning": "instrument for injecting or withdrawing fluids"
+  },
+  {
+   "id": "derived-catheter",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "catheter",
+   "meaning": "tube inserted into body for medical purposes"
+  },
+  {
+   "id": "derived-ventilator",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "ventilator",
+   "meaning": "machine for artificial respiration"
+  },
+  {
+   "id": "derived-defibrillator",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "defibrillator",
+   "meaning": "device for delivering electric shock to heart"
+  },
+  {
+   "id": "derived-pacemaker",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "pacemaker",
+   "meaning": "device regulating heart rhythm"
+  },
+  {
+   "id": "derived-prosthetic",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "prosthetic",
+   "meaning": "artificial body part"
+  },
+  {
+   "id": "derived-orthotic",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "orthotic",
+   "meaning": "device supporting or correcting body part"
+  },
+  {
+   "id": "derived-endoscope",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "endoscope",
+   "meaning": "instrument for viewing inside body"
+  },
+  {
+   "id": "derived-microscope",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "microscope",
+   "meaning": "instrument for viewing small objects"
+  },
+  {
+   "id": "derived-scalpel",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "scalpel",
+   "meaning": "surgical knife"
+  },
+  {
+   "id": "derived-forceps",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "forceps",
+   "meaning": "surgical pincers"
+  },
+  {
+   "id": "derived-clamp",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "clamp",
+   "meaning": "surgical instrument for grasping or compressing"
+  },
+  {
+   "id": "derived-retractor",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "retractor",
+   "meaning": "surgical instrument for holding open an incision"
+  },
+  {
+   "id": "derived-suture",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "suture",
+   "meaning": "surgical stitch"
+  },
+  {
+   "id": "derived-bandage",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "bandage",
+   "meaning": "strip of material used to bind up a wound"
+  },
+  {
+   "id": "derived-cast",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "cast",
+   "meaning": "rigid protective casing for broken bone"
+  },
+  {
+   "id": "derived-crutches",
+   "kind": "derived",
+   "category": "Medical Devices",
+   "term": "crutches",
+   "meaning": "walking aids"
+  },
+  {
+   "id": "derived-hyper",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "hyper-",
+   "meaning": "excessive, above normal"
+  },
+  {
+   "id": "derived-hypo",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "hypo-",
+   "meaning": "deficient, below normal"
+  },
+  {
+   "id": "derived-anti",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "anti-",
+   "meaning": "against"
+  },
+  {
+   "id": "derived-pre",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "pre-",
+   "meaning": "before"
+  },
+  {
+   "id": "derived-post",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "post-",
+   "meaning": "after"
+  },
+  {
+   "id": "derived-intra",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "intra-",
+   "meaning": "within"
+  },
+  {
+   "id": "derived-inter",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "inter-",
+   "meaning": "between"
+  },
+  {
+   "id": "derived-sub",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "sub-",
+   "meaning": "under, below"
+  },
+  {
+   "id": "derived-supra",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "supra-",
+   "meaning": "above, over"
+  },
+  {
+   "id": "derived-peri",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "peri-",
+   "meaning": "around"
+  },
+  {
+   "id": "derived-endo",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "endo-",
+   "meaning": "inside, within"
+  },
+  {
+   "id": "derived-exo",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "exo-",
+   "meaning": "outside, away from"
+  },
+  {
+   "id": "derived-micro",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "micro-",
+   "meaning": "small"
+  },
+  {
+   "id": "derived-macro",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "macro-",
+   "meaning": "large"
+  },
+  {
+   "id": "derived-brady",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "brady-",
+   "meaning": "slow"
+  },
+  {
+   "id": "derived-tachy",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "tachy-",
+   "meaning": "fast"
+  },
+  {
+   "id": "derived-dys",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "dys-",
+   "meaning": "difficult, painful, abnormal"
+  },
+  {
+   "id": "derived-eu",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "eu-",
+   "meaning": "good, normal"
+  },
+  {
+   "id": "derived-mal",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "mal-",
+   "meaning": "bad, ill"
+  },
+  {
+   "id": "derived-neo",
+   "kind": "derived",
+   "category": "Prefixes",
+   "term": "neo-",
+   "meaning": "new"
+  },
+  {
+   "id": "derived-algia",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-algia",
+   "meaning": "pain"
+  },
+  {
+   "id": "derived-ectomy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-ectomy",
+   "meaning": "surgical removal"
+  },
+  {
+   "id": "derived-itis",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-itis",
+   "meaning": "inflammation"
+  },
+  {
+   "id": "derived-oma",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-oma",
+   "meaning": "tumor, mass"
+  },
+  {
+   "id": "derived-opathy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-opathy",
+   "meaning": "disease"
+  },
+  {
+   "id": "derived-oscopy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-oscopy",
+   "meaning": "visual examination"
+  },
+  {
+   "id": "derived-ostomy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-ostomy",
+   "meaning": "surgical creation of opening"
+  },
+  {
+   "id": "derived-otomy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-otomy",
+   "meaning": "surgical incision"
+  },
+  {
+   "id": "derived-plasty",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-plasty",
+   "meaning": "surgical repair"
+  },
+  {
+   "id": "derived-rrhagia",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-rrhagia",
+   "meaning": "excessive flow, hemorrhage"
+  },
+  {
+   "id": "derived-rrhea",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-rrhea",
+   "meaning": "flow, discharge"
+  },
+  {
+   "id": "derived-sclerosis-2",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-sclerosis",
+   "meaning": "hardening"
+  },
+  {
+   "id": "derived-stenosis-2",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-stenosis",
+   "meaning": "narrowing"
+  },
+  {
+   "id": "derived-trophy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-trophy",
+   "meaning": "nourishment, development"
+  },
+  {
+   "id": "derived-uria",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-uria",
+   "meaning": "urine condition"
+  },
+  {
+   "id": "derived-emia",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-emia",
+   "meaning": "blood condition"
+  },
+  {
+   "id": "derived-dynia",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-dynia",
+   "meaning": "pain"
+  },
+  {
+   "id": "derived-genesis",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-genesis",
+   "meaning": "origin, formation"
+  },
+  {
+   "id": "derived-graphy",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-graphy",
+   "meaning": "process of recording"
+  },
+  {
+   "id": "derived-meter",
+   "kind": "derived",
+   "category": "Suffixes",
+   "term": "-meter",
+   "meaning": "instrument for measuring"
+  },
+  {
+   "id": "derived-cytoplasm",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "cytoplasm",
+   "meaning": "cell contents excluding nucleus"
+  },
+  {
+   "id": "derived-nucleus",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "nucleus",
+   "meaning": "cell's control center"
+  },
+  {
+   "id": "derived-mitochondria",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "mitochondria",
+   "meaning": "cell's powerhouses"
+  },
+  {
+   "id": "derived-ribosome",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "ribosome",
+   "meaning": "protein synthesis site"
+  },
+  {
+   "id": "derived-endoplasmic-reticulum",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "endoplasmic reticulum",
+   "meaning": "network of membranes for synthesis/transport"
+  },
+  {
+   "id": "derived-golgi-apparatus",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "Golgi apparatus",
+   "meaning": "modifies, sorts, packages proteins"
+  },
+  {
+   "id": "derived-lysosome",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "lysosome",
+   "meaning": "cell's waste disposal system"
+  },
+  {
+   "id": "derived-cell-membrane",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "cell membrane",
+   "meaning": "outer boundary of cell"
+  },
+  {
+   "id": "derived-dna",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "DNA",
+   "meaning": "deoxyribonucleic acid, genetic material"
+  },
+  {
+   "id": "derived-rna",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "RNA",
+   "meaning": "ribonucleic acid, involved in protein synthesis"
+  },
+  {
+   "id": "derived-mitosis",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "mitosis",
+   "meaning": "cell division for growth and repair"
+  },
+  {
+   "id": "derived-meiosis",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "meiosis",
+   "meaning": "cell division for reproduction"
+  },
+  {
+   "id": "derived-apoptosis",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "apoptosis",
+   "meaning": "programmed cell death"
+  },
+  {
+   "id": "derived-stem-cell",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "stem cell",
+   "meaning": "undifferentiated cell"
+  },
+  {
+   "id": "derived-histology-2",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "histology",
+   "meaning": "study of tissues"
+  },
+  {
+   "id": "derived-cytology-2",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "cytology",
+   "meaning": "study of cells"
+  },
+  {
+   "id": "derived-prokaryote",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "prokaryote",
+   "meaning": "cell without nucleus"
+  },
+  {
+   "id": "derived-eukaryote",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "eukaryote",
+   "meaning": "cell with nucleus"
+  },
+  {
+   "id": "derived-chloroplast",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "chloroplast",
+   "meaning": "site of photosynthesis in plants"
+  },
+  {
+   "id": "derived-vacuole",
+   "kind": "derived",
+   "category": "Cell Biology",
+   "term": "vacuole",
+   "meaning": "storage sac in cell"
+  },
+  {
+   "id": "derived-gene",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "gene",
+   "meaning": "unit of heredity"
+  },
+  {
+   "id": "derived-chromosome",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "chromosome",
+   "meaning": "structure containing genetic material"
+  },
+  {
+   "id": "derived-allele",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "allele",
+   "meaning": "variant form of a gene"
+  },
+  {
+   "id": "derived-genotype",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "genotype",
+   "meaning": "genetic makeup of an organism"
+  },
+  {
+   "id": "derived-phenotype",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "phenotype",
+   "meaning": "observable characteristics"
+  },
+  {
+   "id": "derived-dominant",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "dominant",
+   "meaning": "allele expressed when present"
+  },
+  {
+   "id": "derived-recessive",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "recessive",
+   "meaning": "allele expressed only when dominant is absent"
+  },
+  {
+   "id": "derived-mutation",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "mutation",
+   "meaning": "change in DNA sequence"
+  },
+  {
+   "id": "derived-heredity",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "heredity",
+   "meaning": "passing of traits from parents to offspring"
+  },
+  {
+   "id": "derived-dna-replication",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "DNA replication",
+   "meaning": "process of copying DNA"
+  },
+  {
+   "id": "derived-transcription",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "transcription",
+   "meaning": "DNA to RNA synthesis"
+  },
+  {
+   "id": "derived-translation",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "translation",
+   "meaning": "RNA to protein synthesis"
+  },
+  {
+   "id": "derived-genetic-engineering",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "genetic engineering",
+   "meaning": "manipulation of genes"
+  },
+  {
+   "id": "derived-gene-therapy",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "gene therapy",
+   "meaning": "correcting faulty genes"
+  },
+  {
+   "id": "derived-cloning",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "cloning",
+   "meaning": "creating genetically identical copy"
+  },
+  {
+   "id": "derived-crispr",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "CRISPR",
+   "meaning": "gene editing technology"
+  },
+  {
+   "id": "derived-genomics",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "genomics",
+   "meaning": "study of genomes"
+  },
+  {
+   "id": "derived-proteomics",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "proteomics",
+   "meaning": "study of proteins"
+  },
+  {
+   "id": "derived-bioinformatics",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "bioinformatics",
+   "meaning": "computational analysis of biological data"
+  },
+  {
+   "id": "derived-epigenetics",
+   "kind": "derived",
+   "category": "Genetics",
+   "term": "epigenetics",
+   "meaning": "heritable changes in gene expression without altering DNA sequence"
+  },
+  {
+   "id": "derived-antibody",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "antibody",
+   "meaning": "protein fighting infection"
+  },
+  {
+   "id": "derived-antigen",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "antigen",
+   "meaning": "substance triggering immune response"
+  },
+  {
+   "id": "derived-vaccine",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "vaccine",
+   "meaning": "substance stimulating immunity"
+  },
+  {
+   "id": "derived-immunity",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "immunity",
+   "meaning": "protection from disease"
+  },
+  {
+   "id": "derived-lymphocyte",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "lymphocyte",
+   "meaning": "type of white blood cell"
+  },
+  {
+   "id": "derived-macrophage",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "macrophage",
+   "meaning": "large white blood cell engulfing debris"
+  },
+  {
+   "id": "derived-inflammation-2",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "inflammation",
+   "meaning": "immune response to injury/infection"
+  },
+  {
+   "id": "derived-allergy",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "allergy",
+   "meaning": "exaggerated immune response"
+  },
+  {
+   "id": "derived-autoimmune",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "autoimmune",
+   "meaning": "immune system attacking own body"
+  },
+  {
+   "id": "derived-immunodeficiency",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "immunodeficiency",
+   "meaning": "weakened immune system"
+  },
+  {
+   "id": "derived-transplantation",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "transplantation",
+   "meaning": "moving tissue/organ from one body to another"
+  },
+  {
+   "id": "derived-immunosuppression",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "immunosuppression",
+   "meaning": "reducing immune response"
+  },
+  {
+   "id": "derived-serology",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "serology",
+   "meaning": "study of blood serum"
+  },
+  {
+   "id": "derived-epidemiology-2",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "epidemiology",
+   "meaning": "study of disease patterns"
+  },
+  {
+   "id": "derived-pathogen",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "pathogen",
+   "meaning": "disease-causing organism"
+  },
+  {
+   "id": "derived-virus",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "virus",
+   "meaning": "infectious agent replicating in host cells"
+  },
+  {
+   "id": "derived-bacteria",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "bacteria",
+   "meaning": "single-celled microorganisms"
+  },
+  {
+   "id": "derived-fungus",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "fungus",
+   "meaning": "eukaryotic organism like yeast, mold"
+  },
+  {
+   "id": "derived-parasite",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "parasite",
+   "meaning": "organism living in/on another organism"
+  },
+  {
+   "id": "derived-epidemic",
+   "kind": "derived",
+   "category": "Immunology",
+   "term": "epidemic",
+   "meaning": "widespread occurrence of infectious disease"
+  },
+  {
+   "id": "derived-autonomy",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "autonomy",
+   "meaning": "patient's right to make decisions"
+  },
+  {
+   "id": "derived-beneficence",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "beneficence",
+   "meaning": "acting in patient's best interest"
+  },
+  {
+   "id": "derived-non-maleficence",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "non-maleficence",
+   "meaning": "do no harm"
+  },
+  {
+   "id": "derived-justice",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "justice",
+   "meaning": "fairness in healthcare distribution"
+  },
+  {
+   "id": "derived-confidentiality",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "confidentiality",
+   "meaning": "protecting patient information"
+  },
+  {
+   "id": "derived-informed-consent",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "informed consent",
+   "meaning": "patient's agreement after full disclosure"
+  },
+  {
+   "id": "derived-euthanasia",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "euthanasia",
+   "meaning": "merciful ending of life"
+  },
+  {
+   "id": "derived-palliative-care",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "palliative care",
+   "meaning": "care for serious illness to improve quality of life"
+  },
+  {
+   "id": "derived-sanctity-of-life",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "sanctity of life",
+   "meaning": "belief that life is precious"
+  },
+  {
+   "id": "derived-quality-of-life",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "quality of life",
+   "meaning": "overall well-being"
+  },
+  {
+   "id": "derived-surrogate-decision-maker",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "surrogate decision-maker",
+   "meaning": "person making decisions for incapacitated patient"
+  },
+  {
+   "id": "derived-advance-directive",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "advance directive",
+   "meaning": "patient's wishes for future medical care"
+  },
+  {
+   "id": "derived-hipaa",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "HIPAA",
+   "meaning": "Health Insurance Portability and Accountability Act"
+  },
+  {
+   "id": "derived-medical-malpractice",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "medical malpractice",
+   "meaning": "negligence by healthcare professional"
+  },
+  {
+   "id": "derived-whistleblowing",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "whistleblowing",
+   "meaning": "exposing wrongdoing in healthcare"
+  },
+  {
+   "id": "derived-placebo",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "placebo",
+   "meaning": "inert substance used as control"
+  },
+  {
+   "id": "derived-clinical-trial",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "clinical trial",
+   "meaning": "research study in humans"
+  },
+  {
+   "id": "derived-double-blind-study",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "double-blind study",
+   "meaning": "neither patient nor researcher knows treatment"
+  },
+  {
+   "id": "derived-conflict-of-interest",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "conflict of interest",
+   "meaning": "competing personal/professional interests"
+  },
+  {
+   "id": "derived-professional-boundaries",
+   "kind": "derived",
+   "category": "Medical Ethics",
+   "term": "professional boundaries",
+   "meaning": "limits in doctor-patient relationship"
+  },
+  {
+   "id": "derived-primary-care",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "primary care",
+   "meaning": "first point of contact for health needs"
+  },
+  {
+   "id": "derived-secondary-care",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "secondary care",
+   "meaning": "specialized care by referral"
+  },
+  {
+   "id": "derived-tertiary-care",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "tertiary care",
+   "meaning": "highly specialized, complex care"
+  },
+  {
+   "id": "derived-emergency-medicine",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "emergency medicine",
+   "meaning": "care for acute illnesses/injuries"
+  },
+  {
+   "id": "derived-public-health",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "public health",
+   "meaning": "protecting and improving community health"
+  },
+  {
+   "id": "derived-health-insurance",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "health insurance",
+   "meaning": "financial protection against healthcare costs"
+  },
+  {
+   "id": "derived-medicare",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "Medicare",
+   "meaning": "US federal health insurance for seniors"
+  },
+  {
+   "id": "derived-medicaid",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "Medicaid",
+   "meaning": "US federal and state health insurance for low-income"
+  },
+  {
+   "id": "derived-hmo",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "HMO",
+   "meaning": "Health Maintenance Organization"
+  },
+  {
+   "id": "derived-ppo",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "PPO",
+   "meaning": "Preferred Provider Organization"
+  },
+  {
+   "id": "derived-deductible",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "deductible",
+   "meaning": "amount paid before insurance covers"
+  },
+  {
+   "id": "derived-copayment",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "copayment",
+   "meaning": "fixed amount paid for healthcare service"
+  },
+  {
+   "id": "derived-out-of-pocket-maximum",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "out-of-pocket maximum",
+   "meaning": "limit on annual healthcare spending"
+  },
+  {
+   "id": "derived-managed-care",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "managed care",
+   "meaning": "system coordinating healthcare services"
+  },
+  {
+   "id": "derived-universal-healthcare",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "universal healthcare",
+   "meaning": "healthcare for all citizens"
+  },
+  {
+   "id": "derived-preventative-care",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "preventative care",
+   "meaning": "measures to prevent disease"
+  },
+  {
+   "id": "derived-chronic-disease",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "chronic disease",
+   "meaning": "long-lasting condition"
+  },
+  {
+   "id": "derived-acute-disease",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "acute disease",
+   "meaning": "sudden onset, short-term condition"
+  },
+  {
+   "id": "derived-epidemiology-3",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "epidemiology",
+   "meaning": "study of disease patterns in populations"
+  },
+  {
+   "id": "derived-health-disparity",
+   "kind": "derived",
+   "category": "Healthcare Systems",
+   "term": "health disparity",
+   "meaning": "difference in health outcomes between groups"
+  },
+  {
+   "id": "derived-clinical-trial-2",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "clinical trial",
+   "meaning": "research study involving human volunteers"
+  },
+  {
+   "id": "derived-basic-science",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "basic science",
+   "meaning": "fundamental research to understand biology"
+  },
+  {
+   "id": "derived-translational-research",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "translational research",
+   "meaning": "applying basic science to human health"
+  },
+  {
+   "id": "derived-observational-study",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "observational study",
+   "meaning": "observing participants without intervention"
+  },
+  {
+   "id": "derived-randomized-controlled-trial-rct",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "randomized controlled trial (RCT)",
+   "meaning": "gold standard for clinical research"
+  },
+  {
+   "id": "derived-meta-analysis",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "meta-analysis",
+   "meaning": "statistically combining results of multiple studies"
+  },
+  {
+   "id": "derived-placebo-effect",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "placebo effect",
+   "meaning": "patient improvement due to belief in treatment"
+  },
+  {
+   "id": "derived-blinding",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "blinding",
+   "meaning": "concealing treatment assignment from participants/researchers"
+  },
+  {
+   "id": "derived-institutional-review-board-irb",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "institutional review board (IRB)",
+   "meaning": "committee overseeing research ethics"
+  },
+  {
+   "id": "derived-peer-review",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "peer review",
+   "meaning": "evaluation of research by experts in the field"
+  },
+  {
+   "id": "derived-grant-funding",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "grant funding",
+   "meaning": "financial support for research"
+  },
+  {
+   "id": "derived-scientific-publication",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "scientific publication",
+   "meaning": "disseminating research findings"
+  },
+  {
+   "id": "derived-reproducibility",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "reproducibility",
+   "meaning": "ability to obtain consistent results"
+  },
+  {
+   "id": "derived-statistical-significance",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "statistical significance",
+   "meaning": "likelihood that results are not due to chance"
+  },
+  {
+   "id": "derived-p-value",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "p-value",
+   "meaning": "probability of observing results if null hypothesis is true"
+  },
+  {
+   "id": "derived-null-hypothesis",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "null hypothesis",
+   "meaning": "statement of no effect or relationship"
+  },
+  {
+   "id": "derived-alternative-hypothesis",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "alternative hypothesis",
+   "meaning": "statement of an effect or relationship"
+  },
+  {
+   "id": "derived-cohort-study",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "cohort study",
+   "meaning": "following a group over time"
+  },
+  {
+   "id": "derived-case-control-study",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "case-control study",
+   "meaning": "comparing cases to controls"
+  },
+  {
+   "id": "derived-cross-sectional-study",
+   "kind": "derived",
+   "category": "Medical Research",
+   "term": "cross-sectional study",
+   "meaning": "data collected at a single point in time"
+  },
+  {
+   "id": "derived-vaccination-2",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "vaccination",
+   "meaning": "administration of vaccine to stimulate immunity"
+  },
+  {
+   "id": "derived-sanitation",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "sanitation",
+   "meaning": "public health conditions related to clean drinking water and adequate sewage disposal"
+  },
+  {
+   "id": "derived-epidemiology-4",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "epidemiology",
+   "meaning": "study of disease patterns in populations"
+  },
+  {
+   "id": "derived-pandemic",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "pandemic",
+   "meaning": "widespread global disease outbreak"
+  },
+  {
+   "id": "derived-epidemic-2",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "epidemic",
+   "meaning": "widespread local disease outbreak"
+  },
+  {
+   "id": "derived-endemic",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "endemic",
+   "meaning": "constantly present in a population"
+  },
+  {
+   "id": "derived-quarantine",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "quarantine",
+   "meaning": "isolation to prevent disease spread"
+  },
+  {
+   "id": "derived-isolation",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "isolation",
+   "meaning": "separating sick individuals from healthy ones"
+  },
+  {
+   "id": "derived-contact-tracing",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "contact tracing",
+   "meaning": "identifying and monitoring people who have been in contact with an infected person"
+  },
+  {
+   "id": "derived-herd-immunity",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "herd immunity",
+   "meaning": "protection from disease when a large percentage of population is immune"
+  },
+  {
+   "id": "derived-health-promotion",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "health promotion",
+   "meaning": "process of enabling people to increase control over their health"
+  },
+  {
+   "id": "derived-disease-prevention",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "disease prevention",
+   "meaning": "measures to prevent illness"
+  },
+  {
+   "id": "derived-health-education",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "health education",
+   "meaning": "providing information to help people make healthy choices"
+  },
+  {
+   "id": "derived-environmental-health",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "environmental health",
+   "meaning": "aspects of human health determined by physical, chemical, biological, social, and psychological factors in the environment"
+  },
+  {
+   "id": "derived-occupational-health",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "occupational health",
+   "meaning": "health and safety in the workplace"
+  },
+  {
+   "id": "derived-global-health",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "global health",
+   "meaning": "health problems, issues, and concerns that transcend national boundaries"
+  },
+  {
+   "id": "derived-health-policy",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "health policy",
+   "meaning": "decisions, plans, and actions that are undertaken to achieve specific health care goals within a society"
+  },
+  {
+   "id": "derived-health-disparities",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "health disparities",
+   "meaning": "preventable differences in the burden of disease, injury, violence, or opportunities to achieve optimal health that are experienced by socially disadvantaged populations"
+  },
+  {
+   "id": "derived-social-determinants-of-health",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "social determinants of health",
+   "meaning": "conditions in the environments in which people are born, live, learn, work, play, worship, and age that affect a wide range of health, functioning, and quality-of-life outcomes and risks"
+  },
+  {
+   "id": "derived-health-equity",
+   "kind": "derived",
+   "category": "Public Health",
+   "term": "health equity",
+   "meaning": "attainment of the highest level of health for all people"
+  },
+  {
+   "id": "derived-suffix",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "suffix",
+   "meaning": "word ending"
+  },
+  {
+   "id": "derived-prefix",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "prefix",
+   "meaning": "word beginning"
+  },
+  {
+   "id": "derived-root",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "root",
+   "meaning": "core meaning of word"
+  },
+  {
+   "id": "derived-combining-form",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "combining form",
+   "meaning": "root + vowel"
+  },
+  {
+   "id": "derived-acronym",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "acronym",
+   "meaning": "abbreviation formed from initial letters"
+  },
+  {
+   "id": "derived-eponym",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "eponym",
+   "meaning": "name derived from person or place"
+  },
+  {
+   "id": "derived-diagnosis-2",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "diagnosis",
+   "meaning": "identification of a disease"
+  },
+  {
+   "id": "derived-prognosis-2",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "prognosis",
+   "meaning": "likely course of a disease or ailment"
+  },
+  {
+   "id": "derived-sign",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "sign",
+   "meaning": "objective evidence of disease"
+  },
+  {
+   "id": "derived-symptom",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "symptom",
+   "meaning": "subjective evidence of disease"
+  },
+  {
+   "id": "derived-acute",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "acute",
+   "meaning": "sudden onset, short duration"
+  },
+  {
+   "id": "derived-chronic",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "chronic",
+   "meaning": "long-lasting, recurrent"
+  },
+  {
+   "id": "derived-benign-2",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "benign",
+   "meaning": "not harmful, non-cancerous"
+  },
+  {
+   "id": "derived-malignant-2",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "malignant",
+   "meaning": "harmful, cancerous"
+  },
+  {
+   "id": "derived-idiopathic",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "idiopathic",
+   "meaning": "unknown cause"
+  },
+  {
+   "id": "derived-iatrogenic",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "iatrogenic",
+   "meaning": "caused by medical examination or treatment"
+  },
+  {
+   "id": "derived-nosocomial",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "nosocomial",
+   "meaning": "originating in a hospital"
+  },
+  {
+   "id": "derived-syndrome",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "syndrome",
+   "meaning": "group of symptoms that consistently occur together"
+  },
+  {
+   "id": "derived-pathology-3",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "pathology",
+   "meaning": "study of disease"
+  },
+  {
+   "id": "derived-etiology-2",
+   "kind": "derived",
+   "category": "Medical Terminology",
+   "term": "etiology",
+   "meaning": "study of causes"
+  },
+  {
+   "id": "derived-dental",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "dental",
+   "meaning": "pertaining to teeth"
+  },
+  {
+   "id": "derived-gingivitis",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "gingivitis",
+   "meaning": "inflammation of the gums"
+  },
+  {
+   "id": "derived-periodontitis",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "periodontitis",
+   "meaning": "inflammation of tissues around teeth"
+  },
+  {
+   "id": "derived-caries",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "caries",
+   "meaning": "tooth decay, cavities"
+  },
+  {
+   "id": "derived-orthodontics",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "orthodontics",
+   "meaning": "straightening of teeth"
+  },
+  {
+   "id": "derived-prosthodontics",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "prosthodontics",
+   "meaning": "dental prosthetics"
+  },
+  {
+   "id": "derived-endodontics",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "endodontics",
+   "meaning": "root canal treatment"
+  },
+  {
+   "id": "derived-exodontics",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "exodontics",
+   "meaning": "tooth extraction"
+  },
+  {
+   "id": "derived-oral-surgery",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "oral surgery",
+   "meaning": "surgery of mouth and jaw"
+  },
+  {
+   "id": "derived-dental-implant",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "dental implant",
+   "meaning": "artificial tooth root"
+  },
+  {
+   "id": "derived-crown",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "crown",
+   "meaning": "cap covering a damaged tooth"
+  },
+  {
+   "id": "derived-bridge",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "bridge",
+   "meaning": "dental prosthetic replacing missing teeth"
+  },
+  {
+   "id": "derived-denture",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "denture",
+   "meaning": "removable false teeth"
+  },
+  {
+   "id": "derived-plaque",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "plaque",
+   "meaning": "sticky film of bacteria on teeth"
+  },
+  {
+   "id": "derived-calculus",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "calculus",
+   "meaning": "hardened plaque, tartar"
+  },
+  {
+   "id": "derived-halitosis",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "halitosis",
+   "meaning": "bad breath"
+  },
+  {
+   "id": "derived-malocclusion",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "malocclusion",
+   "meaning": "imperfect bite"
+  },
+  {
+   "id": "derived-bruxism",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "bruxism",
+   "meaning": "teeth grinding"
+  },
+  {
+   "id": "derived-gingivectomy",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "gingivectomy",
+   "meaning": "surgical removal of gum tissue"
+  },
+  {
+   "id": "derived-pulpectomy",
+   "kind": "derived",
+   "category": "Dentistry",
+   "term": "pulpectomy",
+   "meaning": "removal of pulp from tooth"
+  },
+  {
+   "id": "derived-veterinary",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "veterinary",
+   "meaning": "pertaining to animal health"
+  },
+  {
+   "id": "derived-zoology",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "zoology",
+   "meaning": "study of animals"
+  },
+  {
+   "id": "derived-animal-husbandry",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "animal husbandry",
+   "meaning": "care and breeding of animals"
+  },
+  {
+   "id": "derived-zoonosis",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "zoonosis",
+   "meaning": "disease transmissible from animals to humans"
+  },
+  {
+   "id": "derived-vaccination-3",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "vaccination",
+   "meaning": "administering vaccine to animals"
+  },
+  {
+   "id": "derived-neutering",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "neutering",
+   "meaning": "surgical removal of reproductive organs in males"
+  },
+  {
+   "id": "derived-spaying",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "spaying",
+   "meaning": "surgical removal of reproductive organs in females"
+  },
+  {
+   "id": "derived-parasite-2",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "parasite",
+   "meaning": "organism living in/on another animal"
+  },
+  {
+   "id": "derived-deworming",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "deworming",
+   "meaning": "administering medication to kill internal parasites"
+  },
+  {
+   "id": "derived-euthanasia-2",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "euthanasia",
+   "meaning": "humane killing of an animal"
+  },
+  {
+   "id": "derived-kennel-cough",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "kennel cough",
+   "meaning": "respiratory disease in dogs"
+  },
+  {
+   "id": "derived-feline-leukemia",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "feline leukemia",
+   "meaning": "viral disease in cats"
+  },
+  {
+   "id": "derived-canine-distemper",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "canine distemper",
+   "meaning": "viral disease in dogs"
+  },
+  {
+   "id": "derived-rabies",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "rabies",
+   "meaning": "viral disease causing brain inflammation"
+  },
+  {
+   "id": "derived-parvovirus",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "parvovirus",
+   "meaning": "viral disease in dogs affecting intestines"
+  },
+  {
+   "id": "derived-avian-influenza",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "avian influenza",
+   "meaning": "bird flu"
+  },
+  {
+   "id": "derived-bovine-spongiform-encephalopathy-bse",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "bovine spongiform encephalopathy (BSE)",
+   "meaning": "mad cow disease"
+  },
+  {
+   "id": "derived-foot-and-mouth-disease",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "foot-and-mouth disease",
+   "meaning": "viral disease of livestock"
+  },
+  {
+   "id": "derived-animal-welfare",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "animal welfare",
+   "meaning": "well-being of animals"
+  },
+  {
+   "id": "derived-animal-ethics",
+   "kind": "derived",
+   "category": "Veterinary Medicine",
+   "term": "animal ethics",
+   "meaning": "moral considerations for animals"
+  }
+ ]
+}
