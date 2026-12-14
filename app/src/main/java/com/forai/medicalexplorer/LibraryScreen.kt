@@ -1,5 +1,6 @@
 package com.forai.medicalexplorer
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -17,6 +18,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -31,7 +33,6 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -294,30 +295,93 @@ private fun FilterMenu(
         DropdownMenu(
             expanded = expanded,
             onDismissRequest = { expanded = false },
-            modifier = Modifier.heightIn(max = 420.dp)
+            modifier = Modifier
+                .widthIn(min = 240.dp, max = 320.dp)
+                .heightIn(max = 440.dp),
+            shape = RoundedCornerShape(20.dp),
+            containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+            tonalElevation = 0.dp,
+            shadowElevation = 10.dp,
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
         ) {
-            DropdownMenuItem(
-                text = { Text(allLabel) },
-                onClick = {
-                    onSelect(null)
-                    expanded = false
-                },
-                trailingIcon = {
-                    if (selected == null) Icon(Icons.Filled.Check, contentDescription = null)
-                }
+            Text(
+                text = label.uppercase(),
+                style = MaterialTheme.typography.labelMedium,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 8.dp)
             )
-            for ((name, count) in options) {
-                DropdownMenuItem(
-                    text = { Text("$name ($count)") },
+            HorizontalDivider(
+                modifier = Modifier.padding(horizontal = 12.dp),
+                color = MaterialTheme.colorScheme.outlineVariant
+            )
+            Column(
+                modifier = Modifier.padding(8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                MenuRow(
+                    text = allLabel,
+                    count = null,
+                    selected = selected == null,
                     onClick = {
-                        onSelect(name)
+                        onSelect(null)
                         expanded = false
-                    },
-                    trailingIcon = {
-                        if (selected == name) Icon(Icons.Filled.Check, contentDescription = null)
                     }
                 )
+                HorizontalDivider(
+                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 4.dp),
+                    color = MaterialTheme.colorScheme.outlineVariant
+                )
+                for ((name, count) in options) {
+                    MenuRow(
+                        text = name,
+                        count = count,
+                        selected = selected == name,
+                        onClick = {
+                            onSelect(name)
+                            expanded = false
+                        }
+                    )
+                }
             }
+        }
+    }
+}
+
+/** One row of the filter menu: a rounded tile, highlighted when selected. */
+@Composable
+private fun MenuRow(text: String, count: Int?, selected: Boolean, onClick: () -> Unit) {
+    val colors = MaterialTheme.colorScheme
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .background(if (selected) colors.primaryContainer else colors.surfaceContainerHigh)
+            .clickable { onClick() }
+            .padding(horizontal = 14.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        Text(
+            text = text,
+            modifier = Modifier.weight(1f),
+            style = MaterialTheme.typography.bodyMedium,
+            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+            color = if (selected) colors.onPrimaryContainer else colors.onSurface
+        )
+        if (count != null) {
+            Tag(
+                text = count.toString(),
+                background = if (selected) colors.primary else colors.surfaceVariant,
+                foreground = if (selected) colors.onPrimary else colors.onSurfaceVariant
+            )
+        }
+        if (selected) {
+            Icon(
+                imageVector = Icons.Filled.Check,
+                contentDescription = null,
+                tint = colors.onPrimaryContainer
+            )
         }
     }
 }
