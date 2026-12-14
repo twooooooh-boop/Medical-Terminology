@@ -498,7 +498,7 @@ private fun LibraryRow(
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             Text(
-                text = item.title,
+                text = displayTerm(item.title, type),
                 modifier = Modifier.weight(1f),
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
@@ -518,7 +518,7 @@ private fun LibraryRow(
             verticalArrangement = Arrangement.spacedBy(3.dp)
         ) {
             Text(
-                text = item.meaning,
+                text = item.meaning.capFirst(),
                 style = MaterialTheme.typography.bodyMedium,
                 color = c.onSurface,
                 maxLines = 2,

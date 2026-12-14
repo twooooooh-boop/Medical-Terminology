@@ -43,6 +43,14 @@ fun partColors(type: PartType): Pair<Color, Color> {
     }
 }
 
+/** Upper-cases the first letter only. */
+fun String.capFirst(): String =
+    replaceFirstChar { if (it.isLowerCase()) it.titlecase() else it.toString() }
+
+/** Term text as shown on screen: suffixes stay as written, everything else starts with a capital. */
+fun displayTerm(text: String, type: PartType?): String =
+    if (type == PartType.SUFFIX) text else text.capFirst()
+
 /** A calm "paper" background for text areas, a little lighter than the screen in both light and dark mode. */
 @Composable
 fun paperColor(): Color {

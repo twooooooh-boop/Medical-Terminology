@@ -71,7 +71,7 @@ fun DetailSheet(
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Text(
-                    text = info.title,
+                    text = displayTerm(info.title, info.partType),
                     style = MaterialTheme.typography.headlineMedium,
                     fontWeight = FontWeight.Bold,
                     color = c.onPrimaryContainer
@@ -124,7 +124,7 @@ fun DetailSheet(
                 border = BorderStroke(1.dp, c.outlineVariant)
             ) {
                 Text(
-                    text = info.meaning,
+                    text = info.meaning.capFirst(),
                     style = MaterialTheme.typography.titleMedium,
                     color = c.onSurface
                 )
@@ -145,7 +145,7 @@ fun DetailSheet(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = info.origin,
+                        text = info.origin.capFirst(),
                         style = MaterialTheme.typography.bodyMedium,
                         color = c.onSurfaceVariant
                     )
@@ -160,7 +160,7 @@ fun DetailSheet(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = info.example,
+                        text = info.example.capFirst(),
                         style = MaterialTheme.typography.bodyMedium,
                         color = c.onSurface
                     )
@@ -287,7 +287,7 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
 
         if (translation.outcome == Outcome.TRANSLATED) {
             Text(
-                text = "Together: ${translation.headline}",
+                text = "Together: ${translation.headline.capFirst()}",
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.SemiBold,
                 color = c.onSurface
