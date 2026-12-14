@@ -178,7 +178,12 @@ fun AppRoot(vm: AppViewModel) {
     }
 
     val info = vm.detail
-    if (info != null) {
-        DetailSheet(info = info, onDismiss = { vm.detail = null })
+    if (info != null && state is LoadState.Ready) {
+        DetailSheet(
+            info = info,
+            translator = state.translator,
+            onOpen = { vm.detail = it },
+            onDismiss = { vm.detail = null }
+        )
     }
 }

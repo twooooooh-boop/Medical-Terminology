@@ -3,9 +3,12 @@ package com.forai.medicalexplorer
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -21,6 +24,9 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -29,9 +35,22 @@ import androidx.compose.ui.unit.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DetailSheet(info: DetailInfo, onDismiss: () -> Unit) {
+fun DetailSheet(
+    info: DetailInfo,
+    translator: Translator,
+    onOpen: (DetailInfo) -> Unit,
+    onDismiss: () -> Unit
+) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val scroll = rememberScrollState()
     val c = MaterialTheme.colorScheme
+
+    // For a word, work out which terms it is built from.
+    val translation = remember(info, translator) {
+        if (info.partType == null) translator.translate(info.title) else null
+    }
+
+    LaunchedEffect(info) { scroll.scrollTo(0) }
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -41,7 +60,7 @@ fun DetailSheet(info: DetailInfo, onDismiss: () -> Unit) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .verticalScroll(rememberScrollState())
+                .verticalScroll(scroll)
                 .padding(start = 16.dp, end = 16.dp, bottom = 28.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
@@ -110,6 +129,13 @@ fun DetailSheet(info: DetailInfo, onDismiss: () -> Unit) {
                 )
             }
 
+            if (translation != null &&
+                translation.parts.isNotEmpty() &&
+                translation.outcome != Outcome.EXACT
+            ) {
+                BuiltFromCard(translation, onOpen)
+            }
+
             if (info.origin.isNotBlank()) {
                 DetailCard(
                     label = "Origin",
@@ -172,5 +198,107 @@ private fun DetailCard(
             color = foreground.copy(alpha = 0.75f)
         )
         content()
+    }
+}
+
+/** Shows the prefix / root / suffix combination that a word is made of. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit) {
+    val c = MaterialTheme.colorScheme
+    DetailCard(
+        label = "Built from",
+        background = c.secondary,
+        foreground = c.onSecondary,
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            val last = translation.parts.size - 1
+            for ((index, part) in translation.parts.withIndex()) {
+                val colors = partColors(part.type)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(colors.first)
+                            .clickable { onOpen(part.component.toDetail()) }
+                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        Text(
+                            text = part.chunk,
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = colors.second
+                        )
+                        Text(
+                            text = part.type.label,
+                            style = MaterialTheme.typography.labelSmall,
+                            color = colors.second
+                        )
+                    }
+                    if (index < last) {
+                        Text(
+                            text = "+",
+                            style = MaterialTheme.typography.titleLarge,
+                            fontWeight = FontWeight.Bold,
+                            color = c.onSecondary
+                        )
+                    }
+                }
+            }
+        }
+
+        for (part in translation.parts) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(12.dp))
+                    .background(c.onSecondary.copy(alpha = 0.14f))
+                    .clickable { onOpen(part.component.toDetail()) }
+                    .padding(10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                TypeTag(part.type)
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = "${part.chunk} = ${part.component.meaning}",
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.Medium,
+                        color = c.onSecondary
+                    )
+                    Text(
+                        text = part.component.term,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = c.onSecondary.copy(alpha = 0.75f)
+                    )
+                }
+            }
+        }
+
+        if (translation.outcome == Outcome.TRANSLATED) {
+            Text(
+                text = "Together: ${translation.headline}",
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold,
+                color = c.onSecondary
+            )
+        } else {
+            Text(
+                text = "This word does not split cleanly, so only the parts that were recognised are shown.",
+                style = MaterialTheme.typography.bodySmall,
+                color = c.onSecondary.copy(alpha = 0.8f)
+            )
+        }
     }
 }
