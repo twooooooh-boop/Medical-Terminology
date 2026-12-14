@@ -76,7 +76,7 @@ fun AppRoot(vm: AppViewModel) {
         containerColor = MaterialTheme.colorScheme.background,
         bottomBar = {
             if (!imeOpen) {
-                NavigationBar {
+                NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
                     for (item in Screen.values()) {
                         NavigationBarItem(
                             selected = vm.screen == item,

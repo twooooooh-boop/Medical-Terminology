@@ -472,66 +472,64 @@ private fun LibraryRow(
     endPadding: androidx.compose.ui.unit.Dp,
     onOpen: (DetailInfo) -> Unit
 ) {
+    val c = MaterialTheme.colorScheme
     val type = item.detail.partType
     val colors = if (type != null) {
         partColors(type)
     } else {
-        Pair(MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
+        Pair(c.primaryContainer, c.onPrimaryContainer)
     }
+    val shape = RoundedCornerShape(14.dp)
 
     Column(
         modifier = Modifier
             .fillMaxWidth()
+            .padding(start = 16.dp, end = endPadding - 4.dp, top = 3.dp, bottom = 3.dp)
+            .clip(shape)
+            .border(1.dp, c.outlineVariant.copy(alpha = 0.6f), shape)
             .clickable { onOpen(item.detail) }
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(start = 20.dp, end = endPadding, top = 10.dp, bottom = 10.dp),
+                .background(colors.first)
+                .padding(horizontal = 14.dp, vertical = 9.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(14.dp)
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            Box(
-                modifier = Modifier
-                    .size(42.dp)
-                    .clip(CircleShape)
-                    .background(colors.first),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(
-                    text = item.letter.toString(),
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.Bold,
-                    color = colors.second
-                )
-            }
-            Column(
+            Text(
+                text = item.title,
                 modifier = Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(2.dp)
-            ) {
-                Text(
-                    text = item.title,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.SemiBold
-                )
-                Text(
-                    text = item.meaning,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-                Text(
-                    text = if (type != null) "${type.label} \u00B7 ${item.category}" else item.category,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.primary
-                )
-            }
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold,
+                color = colors.second
+            )
+            Text(
+                text = type?.label ?: "Word",
+                style = MaterialTheme.typography.labelSmall,
+                color = colors.second.copy(alpha = 0.7f)
+            )
         }
-        HorizontalDivider(
-            modifier = Modifier.padding(start = 76.dp, end = endPadding),
-            color = MaterialTheme.colorScheme.outlineVariant
-        )
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(paperColor())
+                .padding(horizontal = 14.dp, vertical = 9.dp),
+            verticalArrangement = Arrangement.spacedBy(3.dp)
+        ) {
+            Text(
+                text = item.meaning,
+                style = MaterialTheme.typography.bodyMedium,
+                color = c.onSurface,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+            Text(
+                text = item.category,
+                style = MaterialTheme.typography.labelSmall,
+                color = c.onSurfaceVariant
+            )
+        }
     }
 }
 

@@ -55,26 +55,26 @@ fun DetailSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = c.surfaceContainerLow
+        containerColor = c.surface
     ) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .verticalScroll(scroll)
-                .padding(start = 16.dp, end = 16.dp, bottom = 28.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(start = 16.dp, end = 16.dp, bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             DetailCard(
                 label = "Term",
-                background = c.primary,
-                foreground = c.onPrimary,
+                background = c.primaryContainer,
+                foreground = c.onPrimaryContainer,
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Text(
                     text = info.title,
-                    style = MaterialTheme.typography.headlineLarge,
+                    style = MaterialTheme.typography.headlineMedium,
                     fontWeight = FontWeight.Bold,
-                    color = c.onPrimary
+                    color = c.onPrimaryContainer
                 )
             }
 
@@ -82,7 +82,7 @@ fun DetailSheet(
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(IntrinsicSize.Min),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 DetailCard(
                     label = "Type",
@@ -94,7 +94,7 @@ fun DetailSheet(
                 ) {
                     Text(
                         text = info.kind,
-                        style = MaterialTheme.typography.titleMedium,
+                        style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.SemiBold,
                         color = c.onTertiaryContainer
                     )
@@ -109,7 +109,7 @@ fun DetailSheet(
                 ) {
                     Text(
                         text = info.category,
-                        style = MaterialTheme.typography.titleMedium,
+                        style = MaterialTheme.typography.titleSmall,
                         fontWeight = FontWeight.SemiBold,
                         color = c.onSecondaryContainer
                     )
@@ -118,14 +118,15 @@ fun DetailSheet(
 
             DetailCard(
                 label = "Meaning",
-                background = c.primaryContainer,
-                foreground = c.onPrimaryContainer,
-                modifier = Modifier.fillMaxWidth()
+                background = paperColor(),
+                foreground = c.onSurfaceVariant,
+                modifier = Modifier.fillMaxWidth(),
+                border = BorderStroke(1.dp, c.outlineVariant)
             ) {
                 Text(
                     text = info.meaning,
-                    style = MaterialTheme.typography.titleLarge,
-                    color = c.onPrimaryContainer
+                    style = MaterialTheme.typography.titleMedium,
+                    color = c.onSurface
                 )
             }
 
@@ -145,7 +146,7 @@ fun DetailSheet(
                 ) {
                     Text(
                         text = info.origin,
-                        style = MaterialTheme.typography.bodyLarge,
+                        style = MaterialTheme.typography.bodyMedium,
                         color = c.onSurfaceVariant
                     )
                 }
@@ -154,14 +155,13 @@ fun DetailSheet(
             if (info.example.isNotBlank()) {
                 DetailCard(
                     label = "Example",
-                    background = c.surfaceContainerHighest,
-                    foreground = c.onSurface,
-                    modifier = Modifier.fillMaxWidth(),
-                    border = BorderStroke(1.dp, c.outlineVariant)
+                    background = c.surfaceContainerHigh,
+                    foreground = c.onSurfaceVariant,
+                    modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
                         text = info.example,
-                        style = MaterialTheme.typography.bodyLarge,
+                        style = MaterialTheme.typography.bodyMedium,
                         color = c.onSurface
                     )
                 }
@@ -170,7 +170,7 @@ fun DetailSheet(
     }
 }
 
-/** One section of the detail sheet, with its own background colour. */
+/** One section of the detail sheet, with its own soft background colour. */
 @Composable
 private fun DetailCard(
     label: String,
@@ -180,7 +180,7 @@ private fun DetailCard(
     border: BorderStroke? = null,
     content: @Composable ColumnScope.() -> Unit
 ) {
-    val shape = RoundedCornerShape(18.dp)
+    val shape = RoundedCornerShape(14.dp)
     var cardModifier = modifier
         .clip(shape)
         .background(background)
@@ -188,14 +188,14 @@ private fun DetailCard(
         cardModifier = cardModifier.border(border, shape)
     }
     Column(
-        modifier = cardModifier.padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp)
+        modifier = cardModifier.padding(horizontal = 14.dp, vertical = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(3.dp)
     ) {
         Text(
             text = label.uppercase(),
-            style = MaterialTheme.typography.labelMedium,
-            fontWeight = FontWeight.Bold,
-            color = foreground.copy(alpha = 0.75f)
+            style = MaterialTheme.typography.labelSmall,
+            fontWeight = FontWeight.SemiBold,
+            color = foreground.copy(alpha = 0.65f)
         )
         content()
     }
@@ -208,47 +208,46 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
     val c = MaterialTheme.colorScheme
     DetailCard(
         label = "Built from",
-        background = c.secondary,
-        foreground = c.onSecondary,
+        background = c.surfaceContainerHigh,
+        foreground = c.onSurfaceVariant,
         modifier = Modifier.fillMaxWidth()
     ) {
         FlowRow(
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             val last = translation.parts.size - 1
             for ((index, part) in translation.parts.withIndex()) {
                 val colors = partColors(part.type)
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     Column(
                         modifier = Modifier
-                            .clip(RoundedCornerShape(14.dp))
+                            .clip(RoundedCornerShape(12.dp))
                             .background(colors.first)
                             .clickable { onOpen(part.component.toDetail()) }
-                            .padding(horizontal = 12.dp, vertical = 8.dp),
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Text(
                             text = part.chunk,
-                            style = MaterialTheme.typography.titleLarge,
-                            fontWeight = FontWeight.Bold,
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.SemiBold,
                             color = colors.second
                         )
                         Text(
                             text = part.type.label,
                             style = MaterialTheme.typography.labelSmall,
-                            color = colors.second
+                            color = colors.second.copy(alpha = 0.75f)
                         )
                     }
                     if (index < last) {
                         Text(
                             text = "+",
-                            style = MaterialTheme.typography.titleLarge,
-                            fontWeight = FontWeight.Bold,
-                            color = c.onSecondary
+                            style = MaterialTheme.typography.titleMedium,
+                            color = c.onSurfaceVariant
                         )
                     }
                 }
@@ -259,28 +258,28 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(c.onSecondary.copy(alpha = 0.14f))
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(paperColor())
                     .clickable { onOpen(part.component.toDetail()) }
-                    .padding(10.dp),
+                    .padding(horizontal = 10.dp, vertical = 8.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 TypeTag(part.type)
                 Column(
                     modifier = Modifier.weight(1f),
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                    verticalArrangement = Arrangement.spacedBy(1.dp)
                 ) {
                     Text(
                         text = "${part.chunk} = ${part.component.meaning}",
-                        style = MaterialTheme.typography.bodyLarge,
+                        style = MaterialTheme.typography.bodyMedium,
                         fontWeight = FontWeight.Medium,
-                        color = c.onSecondary
+                        color = c.onSurface
                     )
                     Text(
                         text = part.component.term,
                         style = MaterialTheme.typography.bodySmall,
-                        color = c.onSecondary.copy(alpha = 0.75f)
+                        color = c.onSurfaceVariant
                     )
                 }
             }
@@ -289,15 +288,15 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
         if (translation.outcome == Outcome.TRANSLATED) {
             Text(
                 text = "Together: ${translation.headline}",
-                style = MaterialTheme.typography.titleMedium,
+                style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.SemiBold,
-                color = c.onSecondary
+                color = c.onSurface
             )
         } else {
             Text(
                 text = "This word does not split cleanly, so only the parts that were recognised are shown.",
                 style = MaterialTheme.typography.bodySmall,
-                color = c.onSecondary.copy(alpha = 0.8f)
+                color = c.onSurfaceVariant
             )
         }
     }

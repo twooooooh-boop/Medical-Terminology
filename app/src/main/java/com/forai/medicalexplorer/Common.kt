@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
@@ -40,6 +41,13 @@ fun partColors(type: PartType): Pair<Color, Color> {
         PartType.ROOT -> Pair(c.primaryContainer, c.onPrimaryContainer)
         PartType.SUFFIX -> Pair(c.secondaryContainer, c.onSecondaryContainer)
     }
+}
+
+/** A calm "paper" background for text areas, a little lighter than the screen in both light and dark mode. */
+@Composable
+fun paperColor(): Color {
+    val c = MaterialTheme.colorScheme
+    return if (c.background.luminance() > 0.5f) c.surfaceContainerLowest else c.surfaceContainer
 }
 
 @Composable
