@@ -2,16 +2,16 @@ package com.forai.medicalexplorer
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
@@ -28,7 +28,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -37,21 +40,16 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
-
-private val Examples = listOf(
-    "gastritis",
-    "cardiomegaly",
-    "hyperglycemia",
-    "osteoarthritis",
-    "dermatitis",
-    "arthroplasty"
-)
+import androidx.lifecycle.compose.LifecycleStartEffect
+import kotlin.random.Random
 
 @Composable
 fun TranslateScreen(
     input: String,
     onInput: (String) -> Unit,
     translator: Translator,
+    examples: List<String>,
+    showExamples: Boolean,
     onOpen: (DetailInfo) -> Unit
 ) {
     val translation = remember(translator, input) { translator.translate(input) }
@@ -97,7 +95,9 @@ fun TranslateScreen(
         }
 
         if (translation == null) {
-            item { ExamplesCard(onPick = onInput) }
+            if (showExamples) {
+                item { ExamplesCard(pool = examples, onPick = onInput) }
+            }
             item { HowItWorksCard() }
         } else {
             item { ResultCard(translation, onOpen) }
@@ -115,8 +115,22 @@ fun TranslateScreen(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun ExamplesCard(onPick: (String) -> Unit) {
+private fun ExamplesCard(pool: List<String>, onPick: (String) -> Unit) {
+    // A new set of words is picked every time this screen opens and every time the app comes back to the front.
+    var seed by remember { mutableStateOf(Random.nextInt()) }
+    val firstStart = remember { booleanArrayOf(true) }
+    LifecycleStartEffect(Unit) {
+        if (firstStart[0]) {
+            firstStart[0] = false
+        } else {
+            seed = Random.nextInt()
+        }
+        onStopOrDispose { }
+    }
+    val picks = remember(pool, seed) { pool.shuffled(Random(seed)).take(6) }
+
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.large,
@@ -131,11 +145,11 @@ private fun ExamplesCard(onPick: (String) -> Unit) {
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold
             )
-            Row(
-                modifier = Modifier.horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                for (word in Examples) {
+                for (word in picks) {
                     AssistChip(onClick = { onPick(word) }, label = { Text(word) })
                 }
             }
@@ -242,6 +256,7 @@ private fun ResultCard(translation: Translation, onOpen: (DetailInfo) -> Unit) {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Breakdown(translation: Translation, onOpen: (DetailInfo) -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -251,9 +266,9 @@ private fun Breakdown(translation: Translation, onOpen: (DetailInfo) -> Unit) {
             fontWeight = FontWeight.SemiBold
         )
 
-        Row(
-            modifier = Modifier.horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             for (part in translation.parts) {
                 val colors = partColors(part.type)

@@ -10,7 +10,22 @@ object Repository {
         val components = parseComponents(readAsset(context, "data/components.json"))
         val words = parseWords(readAsset(context, "data/words.json"))
         val rules = parseRules(readAsset(context, "data/rules.json"))
-        return AppData(components, words, rules)
+        val examples = try {
+            parseExamples(readAsset(context, "data/examples.json"))
+        } catch (e: Exception) {
+            emptyList()
+        }
+        return AppData(components, words, rules, examples)
+    }
+
+    private fun parseExamples(text: String): List<String> {
+        val array = JSONObject(text).getJSONArray("words")
+        val list = ArrayList<String>(array.length())
+        for (i in 0 until array.length()) {
+            val word = array.optString(i).trim()
+            if (word.isNotEmpty()) list.add(word)
+        }
+        return list
     }
 
     private fun readAsset(context: Context, path: String): String =

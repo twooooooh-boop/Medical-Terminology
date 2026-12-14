@@ -2,6 +2,7 @@ package com.forai.medicalexplorer
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -24,6 +25,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
@@ -31,20 +33,38 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 
+private val LightScrim = android.graphics.Color.argb(0xe6, 0xFF, 0xFF, 0xFF)
+private val DarkScrim = android.graphics.Color.argb(0x80, 0x1b, 0x1b, 0x1b)
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            MedicalExplorerTheme {
-                AppRoot()
+            val vm: AppViewModel = viewModel()
+            val settings = vm.settings
+            val dark = isDarkTheme(settings.mode)
+
+            DisposableEffect(dark) {
+                enableEdgeToEdge(
+                    statusBarStyle = SystemBarStyle.auto(
+                        android.graphics.Color.TRANSPARENT,
+                        android.graphics.Color.TRANSPARENT
+                    ) { dark },
+                    navigationBarStyle = SystemBarStyle.auto(LightScrim, DarkScrim) { dark }
+                )
+                onDispose { }
+            }
+
+            MedicalExplorerTheme(settings = settings, dark = dark) {
+                AppRoot(vm)
             }
         }
     }
 }
 
 @Composable
-fun AppRoot(vm: AppViewModel = viewModel()) {
+fun AppRoot(vm: AppViewModel) {
     val state = vm.loadState
     val imeOpen = WindowInsets.ime.getBottom(LocalDensity.current) > 0
 
@@ -109,6 +129,8 @@ fun AppRoot(vm: AppViewModel = viewModel()) {
                                 input = vm.translateInput,
                                 onInput = { vm.translateInput = it },
                                 translator = state.translator,
+                                examples = state.examples,
+                                showExamples = vm.settings.showExamples,
                                 onOpen = { vm.detail = it }
                             )
 
@@ -140,6 +162,13 @@ fun AppRoot(vm: AppViewModel = viewModel()) {
                                 badge = vm.termsType,
                                 onBadge = { vm.termsType = it },
                                 onOpen = { vm.detail = it }
+                            )
+
+                            Screen.SETTINGS -> SettingsScreen(
+                                settings = vm.settings,
+                                onChange = { vm.updateSettings(it) },
+                                termCount = state.termItems.size,
+                                wordCount = state.wordItems.size
                             )
                         }
                     }

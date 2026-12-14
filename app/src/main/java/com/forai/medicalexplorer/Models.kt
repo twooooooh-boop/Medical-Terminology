@@ -55,5 +55,6 @@ fun Word.toDetail(): DetailInfo =
 data class AppData(
     val components: List<Component>,
     val words: List<Word>,
-    val rules: Rules
+    val rules: Rules,
+    val examples: List<String> = emptyList()
 )
