@@ -232,7 +232,7 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         Text(
-                            text = part.chunk,
+                            text = displayTerm(part.chunk, part.type),
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.SemiBold,
                             color = colors.second
@@ -271,13 +271,13 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
                     verticalArrangement = Arrangement.spacedBy(1.dp)
                 ) {
                     Text(
-                        text = "${part.chunk} = ${part.component.meaning}",
+                        text = "${displayTerm(part.chunk, part.type)} = ${part.component.meaning.capFirst()}",
                         style = MaterialTheme.typography.bodyMedium,
                         fontWeight = FontWeight.Medium,
                         color = c.onSurface
                     )
                     Text(
-                        text = part.component.term,
+                        text = displayTerm(part.component.term, part.type),
                         style = MaterialTheme.typography.bodySmall,
                         color = c.onSurfaceVariant
                     )

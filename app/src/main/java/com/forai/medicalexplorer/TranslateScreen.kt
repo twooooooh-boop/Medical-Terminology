@@ -150,7 +150,7 @@ private fun ExamplesCard(pool: List<String>, onPick: (String) -> Unit) {
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 for (word in picks) {
-                    AssistChip(onClick = { onPick(word) }, label = { Text(word) })
+                    AssistChip(onClick = { onPick(word) }, label = { Text(word.capFirst()) })
                 }
             }
         }
@@ -224,7 +224,7 @@ private fun ResultCard(translation: Translation, onOpen: (DetailInfo) -> Unit) {
                 fontWeight = FontWeight.SemiBold
             )
             Text(
-                text = translation.headline,
+                text = translation.headline.capFirst(),
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Bold
             )
@@ -235,7 +235,7 @@ private fun ResultCard(translation: Translation, onOpen: (DetailInfo) -> Unit) {
                 ) {
                     TypeTag(exactPart.type)
                     Text(
-                        text = exactPart.component.term,
+                        text = displayTerm(exactPart.component.term, exactPart.type),
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }
@@ -247,7 +247,7 @@ private fun ResultCard(translation: Translation, onOpen: (DetailInfo) -> Unit) {
                 )
                 for (suggestion in translation.suggestions) {
                     Text(
-                        text = "\u2022 $suggestion",
+                        text = "\u2022 ${suggestion.capFirst()}",
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }
@@ -281,7 +281,7 @@ private fun Breakdown(translation: Translation, onOpen: (DetailInfo) -> Unit) {
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Text(
-                        text = part.chunk,
+                        text = displayTerm(part.chunk, part.type),
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold,
                         color = colors.second
@@ -314,12 +314,12 @@ private fun Breakdown(translation: Translation, onOpen: (DetailInfo) -> Unit) {
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
                         Text(
-                            text = "${part.chunk} = ${part.component.meaning}",
+                            text = "${displayTerm(part.chunk, part.type)} = ${part.component.meaning.capFirst()}",
                             style = MaterialTheme.typography.bodyLarge,
                             fontWeight = FontWeight.Medium
                         )
                         Text(
-                            text = part.component.term,
+                            text = displayTerm(part.component.term, part.type),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -350,7 +350,7 @@ private fun KnownWordCard(word: Word, onOpen: (DetailInfo) -> Unit) {
                 color = MaterialTheme.colorScheme.onSecondaryContainer
             )
             Text(
-                text = word.meaning,
+                text = word.meaning.capFirst(),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSecondaryContainer
             )
