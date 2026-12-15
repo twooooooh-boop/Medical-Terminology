@@ -40,18 +40,24 @@ class Translator(
     private val rules: Rules = Rules()
 ) {
     private val dictionary: Map<String, Component>
+    private val byKey: Map<String, List<Component>>
 
     init {
         val map = HashMap<String, Component>()
+        val all = HashMap<String, MutableList<Component>>()
         for (component in components) {
             for (form in component.forms) {
                 val key = keyOf(form)
-                if (key.isNotEmpty() && !map.containsKey(key)) {
+                if (key.isEmpty()) continue
+                if (!map.containsKey(key)) {
                     map[key] = component
                 }
+                val list = all.getOrPut(key) { ArrayList() }
+                if (!list.contains(component)) list.add(component)
             }
         }
         dictionary = map
+        byKey = all
     }
 
     private fun keyOf(form: String): String = form.lowercase().trim().replace("-", "")
@@ -76,6 +82,20 @@ class Translator(
                 outcome = Outcome.EXACT,
                 headline = exact.meaning,
                 parts = listOf(Part(clean, exact, 0, clean.length)),
+                errors = emptyList(),
+                suggestions = emptyList(),
+                knownWord = knownWord
+            )
+        }
+
+        // First look for a complete, valid way to build the word. If there is one, use it.
+        val strict = segment(clean.filter { it.isLetter() })
+        if (strict != null) {
+            return Translation(
+                input = clean,
+                outcome = Outcome.TRANSLATED,
+                headline = headlineOf(strict),
+                parts = strict,
                 errors = emptyList(),
                 suggestions = emptyList(),
                 knownWord = knownWord
@@ -150,6 +170,105 @@ class Translator(
                 knownWord
             )
         }
+    }
+
+    private fun headlineOf(parts: List<Part>): String {
+        val joined = parts.joinToString(", ") { firstMeaning(it.component.meaning) }
+        val capitalised = if (joined.isEmpty()) joined else joined.substring(0, 1).uppercase() + joined.substring(1)
+        return "$capitalised related"
+    }
+
+    private fun typeIndex(type: PartType): Int = when (type) {
+        PartType.PREFIX -> 1
+        PartType.ROOT -> 2
+        PartType.SUFFIX -> 3
+    }
+
+    /**
+     * Whether a component of [type] may follow a part of kind [prev] (0 = start, 1 = prefix, 2 = root, 3 = suffix),
+     * with [gap] combining vowels (0 or 1) in between.
+     */
+    private fun allowed(prev: Int, type: PartType, first: Char, gap: Int): Boolean {
+        return when (prev) {
+            0 -> gap == 0 && (type == PartType.PREFIX || type == PartType.ROOT)
+            1 -> gap == 0 && type == PartType.ROOT
+            2 -> when (type) {
+                PartType.PREFIX -> false
+                PartType.ROOT -> gap == (if (rules.vowelRootToRoot) 1 else 0)
+                PartType.SUFFIX ->
+                    gap == (if (rules.vowelRootToConsonantSuffix && !rules.isVowel(first)) 1 else 0)
+            }
+            else -> false
+        }
+    }
+
+    /**
+     * Finds the best complete way to build [text] as [optional prefix] + roots + [optional suffix],
+     * with combining vowels where the rules ask for them. Returns null when no such way exists.
+     * Fewer, longer components win.
+     */
+    private fun segment(text: String): List<Part>? {
+        val n = text.length
+        if (n == 0) return null
+        val inf = Int.MAX_VALUE / 2
+        val size = (n + 1) * 4
+        // cost[pos * 4 + prev] = cheapest way to finish from pos when the previous part had kind prev.
+        val cost = IntArray(size) { inf }
+        val stepStart = IntArray(size)
+        val stepLength = IntArray(size)
+        val stepComponent = arrayOfNulls<Component>(size)
+        cost[n * 4 + 2] = 0
+        cost[n * 4 + 3] = 0
+
+        for (pos in n - 1 downTo 0) {
+            for (prev in 0..2) {
+                var best = inf
+                var bestStart = 0
+                var bestLength = 0
+                var bestComponent: Component? = null
+                for (gap in 0..1) {
+                    val start = pos + gap
+                    if (start >= n) continue
+                    if (gap == 1 && !rules.isVowel(text[pos])) continue
+                    val maxLength = minOf(n - start, rules.maxComponentLength)
+                    for (length in 1..maxLength) {
+                        val candidates = byKey[text.substring(start, start + length)] ?: continue
+                        for (component in candidates) {
+                            if (!allowed(prev, component.type, text[start], gap)) continue
+                            val rest = cost[(start + length) * 4 + typeIndex(component.type)]
+                            if (rest >= inf) continue
+                            val total = rest + 1000 - length * length
+                            if (total < best) {
+                                best = total
+                                bestStart = start
+                                bestLength = length
+                                bestComponent = component
+                            }
+                        }
+                    }
+                }
+                val index = pos * 4 + prev
+                cost[index] = best
+                stepStart[index] = bestStart
+                stepLength[index] = bestLength
+                stepComponent[index] = bestComponent
+            }
+        }
+
+        if (cost[0] >= inf) return null
+        val parts = ArrayList<Part>()
+        var pos = 0
+        var prev = 0
+        while (pos < n) {
+            val index = pos * 4 + prev
+            val component = stepComponent[index] ?: return null
+            val start = stepStart[index]
+            val end = start + stepLength[index]
+            parts.add(Part(text.substring(start, end), component, start, end))
+            pos = end
+            prev = typeIndex(component.type)
+        }
+        return parts
     }
 
     private fun decompose(input: String): Decomposed {

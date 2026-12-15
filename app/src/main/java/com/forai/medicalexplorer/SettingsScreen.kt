@@ -1,5 +1,15 @@
 package com.forai.medicalexplorer
 
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
 import android.os.Build
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -51,7 +61,11 @@ fun SettingsScreen(
     settings: AppSettings,
     onChange: (AppSettings) -> Unit,
     termCount: Int,
-    wordCount: Int
+    wordCount: Int,
+    customTermCount: Int,
+    customWordCount: Int,
+    onExport: (Uri, DataScope) -> Unit,
+    onImport: (Uri, DataScope) -> Unit
 ) {
     val dark = isDarkTheme(settings.mode)
     val context = LocalContext.current
@@ -61,6 +75,22 @@ fun SettingsScreen(
         } catch (e: Exception) {
             ""
         }
+    }
+
+    var showExportDialog by remember { mutableStateOf(false) }
+    var showImportDialog by remember { mutableStateOf(false) }
+    var exportScope by remember { mutableStateOf(DataScope.FULL) }
+    var importScope by remember { mutableStateOf(DataScope.FULL) }
+
+    val exportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) onExport(uri, exportScope)
+    }
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) onImport(uri, importScope)
     }
 
     val swatches = ArrayList<Swatch>()
@@ -189,6 +219,34 @@ fun SettingsScreen(
         }
 
         item {
+            SectionCard("Your data") {
+                Text(
+                    text = "$customTermCount terms and $customWordCount words added by you",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Text(
+                    text = "Export a backup or share your lists. Import adds entries from a file and never changes existing ones.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Button(
+                        onClick = { showExportDialog = true },
+                        modifier = Modifier.weight(1f)
+                    ) { Text("Export") }
+                    OutlinedButton(
+                        onClick = { showImportDialog = true },
+                        modifier = Modifier.weight(1f)
+                    ) { Text("Import") }
+                }
+            }
+        }
+
+        item {
             SectionCard("About") {
                 Text(
                     text = "Medical Explorer",
@@ -213,6 +271,90 @@ fun SettingsScreen(
             }
         }
     }
+
+    if (showExportDialog) {
+        ScopeDialog(
+            title = "Export",
+            note = "Choose what to put in the file. It includes the built-in entries and the ones you added.",
+            confirmLabel = "Choose location",
+            onConfirm = { scope ->
+                showExportDialog = false
+                exportScope = scope
+                exportLauncher.launch(
+                    "medical-explorer-" + scope.key + "-" + java.time.LocalDate.now().toString() + ".json"
+                )
+            },
+            onDismiss = { showExportDialog = false }
+        )
+    }
+
+    if (showImportDialog) {
+        ScopeDialog(
+            title = "Import",
+            note = "Choose what to take from the file. Entries that already exist are skipped.",
+            confirmLabel = "Choose file",
+            onConfirm = { scope ->
+                showImportDialog = false
+                importScope = scope
+                importLauncher.launch(arrayOf("*/*"))
+            },
+            onDismiss = { showImportDialog = false }
+        )
+    }
+}
+
+@Composable
+private fun ScopeDialog(
+    title: String,
+    note: String,
+    confirmLabel: String,
+    onConfirm: (DataScope) -> Unit,
+    onDismiss: () -> Unit
+) {
+    var scope by remember { mutableStateOf(DataScope.FULL) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(
+                    text = note,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                for (option in DataScope.values()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(MaterialTheme.shapes.small)
+                            .clickable { scope = option }
+                            .padding(vertical = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = scope == option, onClick = { scope = option })
+                        Column {
+                            Text(
+                                text = option.label,
+                                style = MaterialTheme.typography.bodyLarge,
+                                fontWeight = FontWeight.Medium
+                            )
+                            Text(
+                                text = option.detail,
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = { onConfirm(scope) }) { Text(confirmLabel) }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) { Text("Cancel") }
+        }
+    )
 }
 
 @Composable

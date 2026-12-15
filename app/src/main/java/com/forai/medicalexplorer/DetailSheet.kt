@@ -1,5 +1,11 @@
 package com.forai.medicalexplorer
 
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -39,6 +45,7 @@ fun DetailSheet(
     info: DetailInfo,
     translator: Translator,
     onOpen: (DetailInfo) -> Unit,
+    onDelete: (DetailInfo) -> Unit,
     onDismiss: () -> Unit
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -47,7 +54,11 @@ fun DetailSheet(
 
     // For a word, work out which terms it is built from.
     val translation = remember(info, translator) {
-        if (info.partType == null) translator.translate(info.title) else null
+        if (info.partType == null && info.title.all { it.isLetter() }) {
+            translator.translate(info.title)
+        } else {
+            null
+        }
     }
 
     LaunchedEffect(info) { scroll.scrollTo(0) }
@@ -130,9 +141,10 @@ fun DetailSheet(
                 )
             }
 
+            // Only show a breakdown when the whole word is built from at least two known parts.
             if (translation != null &&
-                translation.parts.isNotEmpty() &&
-                translation.outcome != Outcome.EXACT
+                translation.outcome == Outcome.TRANSLATED &&
+                translation.parts.size >= 2
             ) {
                 BuiltFromCard(translation, onOpen)
             }
@@ -166,7 +178,53 @@ fun DetailSheet(
                     )
                 }
             }
+
+            if (info.custom) {
+                CustomEntryFooter(onDelete = {
+                    onDelete(info)
+                    onDismiss()
+                })
+            }
         }
+    }
+}
+
+/** Shown for entries the user added: lets the person remove them again. */
+@Composable
+private fun CustomEntryFooter(onDelete: () -> Unit) {
+    var confirming by remember { mutableStateOf(false) }
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(
+            text = "Added by you",
+            modifier = Modifier.weight(1f),
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        OutlinedButton(onClick = { confirming = true }) {
+            Text("Delete")
+        }
+    }
+    if (confirming) {
+        AlertDialog(
+            onDismissRequest = { confirming = false },
+            title = { Text("Delete this entry?") },
+            text = { Text("It will be removed from your lists. Built-in entries are not affected.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    confirming = false
+                    onDelete()
+                }) { Text("Delete") }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirming = false }) { Text("Cancel") }
+            }
+        )
     }
 }
 
@@ -283,21 +341,6 @@ private fun BuiltFromCard(translation: Translation, onOpen: (DetailInfo) -> Unit
                     )
                 }
             }
-        }
-
-        if (translation.outcome == Outcome.TRANSLATED) {
-            Text(
-                text = "Together: ${translation.headline.capFirst()}",
-                style = MaterialTheme.typography.titleSmall,
-                fontWeight = FontWeight.SemiBold,
-                color = c.onSurface
-            )
-        } else {
-            Text(
-                text = "This word does not split cleanly, so only the parts that were recognised are shown.",
-                style = MaterialTheme.typography.bodySmall,
-                color = c.onSurfaceVariant
-            )
         }
     }
 }

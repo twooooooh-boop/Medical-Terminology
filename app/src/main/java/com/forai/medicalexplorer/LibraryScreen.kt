@@ -1,5 +1,8 @@
 package com.forai.medicalexplorer
 
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -74,7 +77,8 @@ fun LibraryScreen(
     badges: List<String>,
     badge: String?,
     onBadge: (String?) -> Unit,
-    onOpen: (DetailInfo) -> Unit
+    onOpen: (DetailInfo) -> Unit,
+    onAdd: () -> Unit
 ) {
     val results = remember(items, query, category, badge) {
         Library.filter(items, query, badge, category)
@@ -117,11 +121,30 @@ fun LibraryScreen(
     }
 
     Column(Modifier.fillMaxSize()) {
-        ScreenHeader(
-            title = title,
-            subtitle = subtitle,
-            modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 16.dp)
-        )
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = 20.dp, end = 20.dp, top = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            ScreenHeader(
+                title = title,
+                subtitle = subtitle,
+                modifier = Modifier.weight(1f)
+            )
+            FilledTonalButton(
+                onClick = onAdd,
+                contentPadding = PaddingValues(start = 12.dp, end = 16.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Add,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(Modifier.width(6.dp))
+                Text("Add")
+            }
+        }
 
         OutlinedTextField(
             value = query,
@@ -505,7 +528,7 @@ private fun LibraryRow(
                 color = colors.second
             )
             Text(
-                text = type?.label ?: "Word",
+                text = (type?.label ?: "Word") + if (item.detail.custom) " \u00B7 Custom" else "",
                 style = MaterialTheme.typography.labelSmall,
                 color = colors.second.copy(alpha = 0.7f)
             )

@@ -1,5 +1,11 @@
 package com.forai.medicalexplorer
 
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -67,6 +73,9 @@ class MainActivity : ComponentActivity() {
 fun AppRoot(vm: AppViewModel) {
     val state = vm.loadState
     val imeOpen = WindowInsets.ime.getBottom(LocalDensity.current) > 0
+
+    // null = no dialog, true = adding a term, false = adding a word
+    var adding by remember { mutableStateOf<Boolean?>(null) }
 
     BackHandler(enabled = vm.detail == null && vm.screen != Screen.TRANSLATE) {
         vm.screen = Screen.TRANSLATE
@@ -146,7 +155,8 @@ fun AppRoot(vm: AppViewModel) {
                                 badges = emptyList(),
                                 badge = null,
                                 onBadge = {},
-                                onOpen = { vm.detail = it }
+                                onOpen = { vm.detail = it },
+                                onAdd = { adding = false }
                             )
 
                             Screen.TERMS -> LibraryScreen(
@@ -161,14 +171,19 @@ fun AppRoot(vm: AppViewModel) {
                                 badges = listOf("Prefix", "Root", "Suffix"),
                                 badge = vm.termsType,
                                 onBadge = { vm.termsType = it },
-                                onOpen = { vm.detail = it }
+                                onOpen = { vm.detail = it },
+                                onAdd = { adding = true }
                             )
 
                             Screen.SETTINGS -> SettingsScreen(
                                 settings = vm.settings,
                                 onChange = { vm.updateSettings(it) },
                                 termCount = state.termItems.size,
-                                wordCount = state.wordItems.size
+                                wordCount = state.wordItems.size,
+                                customTermCount = state.data.components.count { it.custom },
+                                customWordCount = state.data.words.count { it.custom },
+                                onExport = { uri, scope -> vm.exportTo(uri, scope) },
+                                onImport = { uri, scope -> vm.importFrom(uri, scope) }
                             )
                         }
                     }
@@ -183,7 +198,29 @@ fun AppRoot(vm: AppViewModel) {
             info = info,
             translator = state.translator,
             onOpen = { vm.detail = it },
+            onDelete = { vm.deleteCustom(it) },
             onDismiss = { vm.detail = null }
+        )
+    }
+
+    val addingTerm = adding
+    if (addingTerm != null && state is LoadState.Ready) {
+        AddEntryDialog(
+            isTerm = addingTerm,
+            categories = if (addingTerm) state.termCategories else state.wordCategories,
+            onSubmit = { vm.addEntry(it) },
+            onDismiss = { adding = null }
+        )
+    }
+
+    val notice = vm.notice
+    if (notice != null) {
+        AlertDialog(
+            onDismissRequest = { vm.notice = null },
+            text = { Text(notice) },
+            confirmButton = {
+                TextButton(onClick = { vm.notice = null }) { Text("OK") }
+            }
         )
     }
 }

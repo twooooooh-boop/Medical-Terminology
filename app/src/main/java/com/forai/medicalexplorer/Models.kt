@@ -19,7 +19,8 @@ data class Component(
     val forms: List<String>,
     val meaning: String,
     val origin: String = "",
-    val example: String = ""
+    val example: String = "",
+    val custom: Boolean = false
 ) {
     val term: String = forms.joinToString(", ")
 }
@@ -32,7 +33,8 @@ data class Word(
     val term: String,
     val meaning: String,
     val origin: String = "",
-    val example: String = ""
+    val example: String = "",
+    val custom: Boolean = false
 )
 
 /** Everything the detail sheet needs to show one entry. */
@@ -43,14 +45,16 @@ data class DetailInfo(
     val meaning: String,
     val origin: String,
     val example: String,
-    val partType: PartType?
+    val partType: PartType?,
+    val id: String = "",
+    val custom: Boolean = false
 )
 
 fun Component.toDetail(): DetailInfo =
-    DetailInfo(term, type.label, category, meaning, origin, example, type)
+    DetailInfo(term, type.label, category, meaning, origin, example, type, id, custom)
 
 fun Word.toDetail(): DetailInfo =
-    DetailInfo(term, "Word", category, meaning, origin, example, null)
+    DetailInfo(term, "Word", category, meaning, origin, example, null, id, custom)
 
 data class AppData(
     val components: List<Component>,

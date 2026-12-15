@@ -15,7 +15,8 @@ object Repository {
         } catch (e: Exception) {
             emptyList()
         }
-        return AppData(components, words, rules, examples)
+        val user = UserStore.load(context)
+        return AppData(components + user.components, words + user.words, rules, examples)
     }
 
     private fun parseExamples(text: String): List<String> {
